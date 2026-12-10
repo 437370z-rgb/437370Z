@@ -1,0 +1,67 @@
+{
+
+  "mm_tire_protector_F": {
+    "name": "mm_tire_protector_F",
+    "mapTo": "mm_tire_protector_F",
+    "class": "Material",
+    "persistentId": "7cb2dcc5-c348-4153-bbb1-388c514278eb",
+    "Stages": [
+      {
+        "ambientOcclusionMap": "/vehicles/common/tires/mm_txt/mm_tire_protector_type_a_AmbientOcclusion.png",
+		"baseColorFactor": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "baseColorMap": "/vehicles/common/tires/mm_txt/mm_tire_BaseColor.png",
+        "metallicFactor": 0,
+        "metallicMap": "/vehicles/common/tires/mm_txt/mm_tire_Metallic.png",
+        "normalMap": "/vehicles/common/tires/mm_txt/mm_tire_protector_type_a_Normal.png",
+	"normalMapStrength": -1,
+        "opacityMap": "/vehicles/common/tires/mm_txt/mm_tire_Opacity.png",
+		"roughnessFactor": 0.60,
+        "roughnessMap": "/vehicles/common/tires/mm_txt/mm_tire_Roughness.png"
+      },
+    ],
+	"alphaRef": 0,
+    "alphaTest": null,
+    "doubleSided": true,
+    "dynamicCubemap": true,
+    "translucentBlendOp": "None",
+    "translucentRecvShadows": "None",
+    "version": 1.5
+  },
+  
+  "mm_tire_sidewall_F": {
+    "name": "mm_tire_sidewall_F",
+    "mapTo": "mm_tire_sidewall_F",
+    "class": "Material",
+    "persistentId": "76f4fdf5-ffbb-4400-a779-98454ad339b9",
+    "Stages": [
+      {
+        "ambientOcclusionMap": "/vehicles/common/tires/mm_txt/mm_tire_sidewall_continental_AmbientOcclusion.png",
+		"baseColorFactor": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "baseColorMap": "/vehicles/common/tires/mm_txt/mm_tire_BaseColor.png",
+        "metallicFactor": 0,
+        "metallicMap": "/vehicles/common/tires/mm_txt/mm_tire_Metallic.png",
+        "normalMap": "/vehicles/common/tires/mm_txt/mm_tire_sidewall_continental_Normal.png",
+        "opacityMap": "/vehicles/common/tires/mm_txt/mm_tire_Opacity.png",
+		"roughnessFactor": 0.60,
+        "roughnessMap": "/vehicles/common/tires/mm_txt/mm_tire_Roughness.png"
+      },
+    ],
+	"alphaRef": 0,
+    "alphaTest": null,
+    "doubleSided": true,
+    "dynamicCubemap": true,
+    "translucentBlendOp": "None",
+    "translucentRecvShadows": "None",
+    "version": 1.5
+  },
+}

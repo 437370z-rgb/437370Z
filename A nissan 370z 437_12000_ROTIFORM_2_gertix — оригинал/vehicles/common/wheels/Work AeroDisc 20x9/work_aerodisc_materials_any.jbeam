@@ -1,0 +1,111 @@
+{
+"ae_ahcolor_any_F_a": {
+    "information":{
+        "authors":"MM",
+        "name":"Pizza",
+        "value":100,
+    },
+    "slotType" : "skin_ahcolor_any_F",	
+	"skinName" : "Pizza",
+  },
+  
+  "ae_ahcolor_any_F_b": {
+    "information":{
+        "authors":"MM",
+        "name":"Hamster",
+        "value":100,
+    },
+    "slotType" : "skin_ahcolor_any_F",	
+	"skinName" : "Hamster",
+  },
+  
+  "ae_ahcolor_any_F_c": {
+    "information":{
+        "authors":"MM",
+        "name":"Waveform",
+        "value":100,
+    },
+    "slotType" : "skin_ahcolor_any_F",	
+	"skinName" : "Waveform",
+  },
+  
+  "ae_ahcolor_any_F_d": {
+    "information":{
+        "authors":"MM",
+        "name":"BubbleScribble",
+        "value":100,
+    },
+    "slotType" : "skin_ahcolor_any_F",	
+	"skinName" : "BubbleScribble",
+  },
+  
+  "ae_ahcolor_any_F_e": {
+    "information":{
+        "authors":"MM",
+        "name":"Jungle",
+        "value":100,
+    },
+    "slotType" : "skin_ahcolor_any_F",	
+	"skinName" : "Jungle",
+  },
+  
+  "ae_ahcolor_any_F_f": {
+    "information":{
+        "authors":"MM",
+        "name":"Galaxy",
+        "value":100,
+    },
+    "slotType" : "skin_ahcolor_any_F",	
+	"skinName" : "Galaxy",
+  },
+  
+  "ae_ahcolor_any_F_g": {
+    "information":{
+        "authors":"MM",
+        "name":"Carbon",
+        "value":100,
+    },
+    "slotType" : "skin_ahcolor_any_F",	
+	"skinName" : "Carbon",
+  },
+  
+  "ae_ahcolor_any_F_h": {
+    "information":{
+        "authors":"MM",
+        "name":"Cubic",
+        "value":100,
+    },
+    "slotType" : "skin_ahcolor_any_F",	
+	"skinName" : "Cubic",
+  },
+  
+  "ae_ahcolor_any_F_i": {
+    "information":{
+        "authors":"MM",
+        "name":"Graphic",
+        "value":100,
+    },
+    "slotType" : "skin_ahcolor_any_F",	
+	"skinName" : "Graphic",
+  },
+  
+  "ae_ahcolor_any_F_j": {
+    "information":{
+        "authors":"MM",
+        "name":"AeroDisc",
+        "value":100,
+    },
+    "slotType" : "skin_ahcolor_any_F",	
+	"skinName" : "AeroDisc",
+  },
+  
+"ae_ahcolor_any_F_x": {
+    "information":{
+        "authors":"MM",
+        "name":"Old",
+        "value":100,
+    },
+    "slotType" : "skin_ahcolor_any_F",	
+	"skinName" : "Old",
+  }
+}

@@ -1,0 +1,662 @@
+{
+  "work_aerodisc_main_color_22x10": {
+    "name": "work_aerodisc_main_color_22x10",
+    "mapTo": "work_aerodisc_main_color_22x10",
+    "class": "Material",
+    "persistentId": "56bea4c1-6818-4baa-b14d-0765885f0fb7",
+    "Stages": [
+      {
+        "baseColorFactor": [0.4, 0.4, 0.4, 1],
+        "baseColorMap": "/vehicles/common/wheels/Work AeroDisc 22x10/ambientoclsion.png",
+        "clearCoatFactor": 1,
+        "clearCoatRoughnessFactor": 0.200000003,
+        "emissive": true,
+        "metallicFactor": 1,
+        "normalMap": "/vehicles/common/wheels/Work AeroDisc 22x10/normalmap.dds",
+        "pixelSpecular": true,
+        "roughnessFactor": 0.470999986
+      },
+      {
+        "baseColorFactor": null,
+        "clearCoatFactor": null,
+        "clearCoatRoughnessFactor": null,
+        "emissive": null,
+        "metallicFactor": null,
+        "pixelSpecular": null,
+        "roughnessFactor": null
+      },
+      {
+        "baseColorFactor": null,
+        "clearCoatFactor": null,
+        "clearCoatRoughnessFactor": null,
+        "emissive": null,
+        "metallicFactor": null,
+        "pixelSpecular": null,
+        "roughnessFactor": null
+      },
+      {
+        "baseColorFactor": null,
+        "clearCoatFactor": null,
+        "clearCoatRoughnessFactor": null,
+        "emissive": null,
+        "metallicFactor": null,
+        "pixelSpecular": null,
+        "roughnessFactor": null
+      }
+    ],
+    "alphaRef": 0,
+    "doubleSided": true,
+    "dynamicCubemap": true,
+    "materialTag0": "Phaien",
+    "materialTag1": "vehicle",
+    "translucent": true,
+    "translucentBlendOp": "None",
+    "version": 1.5
+  },
+
+  "work_aerodisc_fan_color_22x10.skin_bhcolor_any_F.Pizza": {
+    "name": "work_aerodisc_fan_color_22x10.skin_bhcolor_any_F.Pizza",
+    "mapTo": "work_aerodisc_fan_color_22x10.skin_bhcolor_any_F.Pizza",
+    "class": "Material",
+    "persistentId": "56bea4c1-6818-4baa-b14d-0765885f0fb7",
+    "Stages": [
+      {
+        "baseColorFactor": [1, 1, 1, 1],
+        "baseColorMap": "/vehicles/common/wheels/Work AeroDisc 22x10/Turbofan_Pizza_01_D.png",
+        "clearCoatFactor": 1,
+        "clearCoatRoughnessFactor": 0.200000003,
+        "emissive": true,
+        "metallicFactor": 1,
+        "pixelSpecular": true,
+        "roughnessFactor": 1
+      },
+      {
+        "baseColorFactor": null,
+        "clearCoatFactor": null,
+        "clearCoatRoughnessFactor": null,
+        "emissive": null,
+        "metallicFactor": null,
+        "pixelSpecular": null,
+        "roughnessFactor": null
+      },
+      {
+        "baseColorFactor": null,
+        "clearCoatFactor": null,
+        "clearCoatRoughnessFactor": null,
+        "emissive": null,
+        "metallicFactor": null,
+        "pixelSpecular": null,
+        "roughnessFactor": null
+      },
+      {
+        "baseColorFactor": null,
+        "clearCoatFactor": null,
+        "clearCoatRoughnessFactor": null,
+        "emissive": null,
+        "metallicFactor": null,
+        "pixelSpecular": null,
+        "roughnessFactor": null
+      }
+    ],
+    "alphaRef": 0,
+    "doubleSided": true,
+    "dynamicCubemap": true,
+    "materialTag0": "Phaien",
+    "materialTag1": "vehicle",
+    "translucent": true,
+    "translucentBlendOp": "None",
+    "version": 1.5
+  },
+
+  "work_aerodisc_fan_color_22x10.skin_bhcolor_any_F.Old": {
+    "name": "work_aerodisc_fan_color_22x10.skin_bhcolor_any_F.Old",
+    "mapTo": "work_aerodisc_fan_color_22x10.skin_bhcolor_any_F.Old",
+    "class": "Material",
+    "persistentId": "56bea4c1-6818-4baa-b14d-0765885f0fb7",
+    "Stages": [
+      {
+        "baseColorFactor": [1, 1, 1, 1],
+        "baseColorMap": "/vehicles/common/wheels/Work AeroDisc 22x10/Turbofan_Old_01_D.jpeg",
+
+        "emissive": true,
+        "emissiveMap": "/vehicles/common/wheels/Work AeroDisc 22x10/Turbofan_Old_01_D.jpeg",
+        "emissiveFactor": [6, 6, 6],
+
+        "clearCoatFactor": 1,
+        "clearCoatRoughnessFactor": 0.200000003,
+        "metallicFactor": 1,
+        "pixelSpecular": true,
+        "roughnessFactor": 1
+      },
+      {
+        "baseColorFactor": null,
+        "clearCoatFactor": null,
+        "clearCoatRoughnessFactor": null,
+        "emissive": null,
+        "metallicFactor": null,
+        "pixelSpecular": null,
+        "roughnessFactor": null
+      },
+      {
+        "baseColorFactor": null,
+        "clearCoatFactor": null,
+        "clearCoatRoughnessFactor": null,
+        "emissive": null,
+        "metallicFactor": null,
+        "pixelSpecular": null,
+        "roughnessFactor": null
+      },
+      {
+        "baseColorFactor": null,
+        "clearCoatFactor": null,
+        "clearCoatRoughnessFactor": null,
+        "emissive": null,
+        "metallicFactor": null,
+        "pixelSpecular": null,
+        "roughnessFactor": null
+      }
+    ],
+    "alphaRef": 0,
+    "doubleSided": true,
+    "dynamicCubemap": true,
+    "materialTag0": "Phaien",
+    "materialTag1": "vehicle",
+    "translucent": true,
+    "translucentBlendOp": "None",
+    "version": 1.5
+  },
+
+  "work_aerodisc_fan_color_22x10.skin_bhcolor_any_F.Hamster": {
+    "name": "work_aerodisc_fan_color_22x10.skin_bhcolor_any_F.Hamster",
+    "mapTo": "work_aerodisc_fan_color_22x10.skin_bhcolor_any_F.Hamster",
+    "class": "Material",
+    "persistentId": "56bea4c1-6818-4baa-b14d-0765885f0fb7",
+    "Stages": [
+      {
+        "baseColorFactor": [1, 1, 1, 1],
+        "baseColorMap": "/vehicles/common/wheels/Work AeroDisc 22x10/Turbofan_Hamster_01_D.png",
+        "clearCoatFactor": 1,
+        "clearCoatRoughnessFactor": 0.200000003,
+        "emissive": true,
+        "metallicFactor": 1,
+        "pixelSpecular": true,
+        "roughnessFactor": 1
+      },
+      {
+        "baseColorFactor": null,
+        "clearCoatFactor": null,
+        "clearCoatRoughnessFactor": null,
+        "emissive": null,
+        "metallicFactor": null,
+        "pixelSpecular": null,
+        "roughnessFactor": null
+      },
+      {
+        "baseColorFactor": null,
+        "clearCoatFactor": null,
+        "clearCoatRoughnessFactor": null,
+        "emissive": null,
+        "metallicFactor": null,
+        "pixelSpecular": null,
+        "roughnessFactor": null
+      },
+      {
+        "baseColorFactor": null,
+        "clearCoatFactor": null,
+        "clearCoatRoughnessFactor": null,
+        "emissive": null,
+        "metallicFactor": null,
+        "pixelSpecular": null,
+        "roughnessFactor": null
+      }
+    ],
+    "alphaRef": 0,
+    "doubleSided": true,
+    "dynamicCubemap": true,
+    "materialTag0": "Phaien",
+    "materialTag1": "vehicle",
+    "translucent": true,
+    "translucentBlendOp": "None",
+    "version": 1.5
+  },
+
+  "work_aerodisc_fan_color_22x10.skin_bhcolor_any_F.Waveform": {
+    "name": "work_aerodisc_fan_color_22x10.skin_bhcolor_any_F.Waveform",
+    "mapTo": "work_aerodisc_fan_color_22x10.skin_bhcolor_any_F.Waveform",
+    "class": "Material",
+    "persistentId": "56bea4c1-6818-4baa-b14d-0765885f0fb7",
+    "Stages": [
+      {
+        "baseColorFactor": [1, 1, 1, 1],
+        "baseColorMap": "/vehicles/common/wheels/Work AeroDisc 22x10/Turbofan_Waveform_01_D.png",
+        "clearCoatFactor": 1,
+        "clearCoatRoughnessFactor": 0.200000003,
+        "emissive": true,
+        "metallicFactor": 1,
+        "pixelSpecular": true,
+        "roughnessFactor": 1
+      },
+      {
+        "baseColorFactor": null,
+        "clearCoatFactor": null,
+        "clearCoatRoughnessFactor": null,
+        "emissive": null,
+        "metallicFactor": null,
+        "pixelSpecular": null,
+        "roughnessFactor": null
+      },
+      {
+        "baseColorFactor": null,
+        "clearCoatFactor": null,
+        "clearCoatRoughnessFactor": null,
+        "emissive": null,
+        "metallicFactor": null,
+        "pixelSpecular": null,
+        "roughnessFactor": null
+      },
+      {
+        "baseColorFactor": null,
+        "clearCoatFactor": null,
+        "clearCoatRoughnessFactor": null,
+        "emissive": null,
+        "metallicFactor": null,
+        "pixelSpecular": null,
+        "roughnessFactor": null
+      }
+    ],
+    "alphaRef": 0,
+    "doubleSided": true,
+    "dynamicCubemap": true,
+    "materialTag0": "Phaien",
+    "materialTag1": "vehicle",
+    "translucent": true,
+    "translucentBlendOp": "None",
+    "version": 1.5
+  },
+
+  "work_aerodisc_fan_color_22x10.skin_bhcolor_any_F.BubbleScribble": {
+    "name": "work_aerodisc_fan_color_22x10.skin_bhcolor_any_F.BubbleScribble",
+    "mapTo": "work_aerodisc_fan_color_22x10.skin_bhcolor_any_F.BubbleScribble",
+    "class": "Material",
+    "persistentId": "56bea4c1-6818-4baa-b14d-0765885f0fb7",
+    "Stages": [
+      {
+        "baseColorFactor": [1, 1, 1, 1],
+        "baseColorMap": "/vehicles/common/wheels/Work AeroDisc 22x10/Turbofan_BubbleScribble_01_D.png",
+        "clearCoatFactor": 1,
+        "clearCoatRoughnessFactor": 0.200000003,
+        "emissive": true,
+        "metallicFactor": 1,
+        "pixelSpecular": true,
+        "roughnessFactor": 1
+      },
+      {
+        "baseColorFactor": null,
+        "clearCoatFactor": null,
+        "clearCoatRoughnessFactor": null,
+        "emissive": null,
+        "metallicFactor": null,
+        "pixelSpecular": null,
+        "roughnessFactor": null
+      },
+      {
+        "baseColorFactor": null,
+        "clearCoatFactor": null,
+        "clearCoatRoughnessFactor": null,
+        "emissive": null,
+        "metallicFactor": null,
+        "pixelSpecular": null,
+        "roughnessFactor": null
+      },
+      {
+        "baseColorFactor": null,
+        "clearCoatFactor": null,
+        "clearCoatRoughnessFactor": null,
+        "emissive": null,
+        "metallicFactor": null,
+        "pixelSpecular": null,
+        "roughnessFactor": null
+      }
+    ],
+    "alphaRef": 0,
+    "doubleSided": true,
+    "dynamicCubemap": true,
+    "materialTag0": "Phaien",
+    "materialTag1": "vehicle",
+    "translucent": true,
+    "translucentBlendOp": "None",
+    "version": 1.5
+  },
+
+  "work_aerodisc_fan_color_22x10.skin_bhcolor_any_F.Jungle": {
+    "name": "work_aerodisc_fan_color_22x10.skin_bhcolor_any_F.Jungle",
+    "mapTo": "work_aerodisc_fan_color_22x10.skin_bhcolor_any_F.Jungle",
+    "class": "Material",
+    "persistentId": "56bea4c1-6818-4baa-b14d-0765885f0fb7",
+    "Stages": [
+      {
+        "baseColorFactor": [1, 1, 1, 1],
+        "baseColorMap": "/vehicles/common/wheels/Work AeroDisc 22x10/Turbofan_Jungle_01_D.png",
+        "clearCoatFactor": 1,
+        "clearCoatRoughnessFactor": 0.200000003,
+        "emissive": true,
+        "metallicFactor": 1,
+        "pixelSpecular": true,
+        "roughnessFactor": 1
+      },
+      {
+        "baseColorFactor": null,
+        "clearCoatFactor": null,
+        "clearCoatRoughnessFactor": null,
+        "emissive": null,
+        "metallicFactor": null,
+        "pixelSpecular": null,
+        "roughnessFactor": null
+      },
+      {
+        "baseColorFactor": null,
+        "clearCoatFactor": null,
+        "clearCoatRoughnessFactor": null,
+        "emissive": null,
+        "metallicFactor": null,
+        "pixelSpecular": null,
+        "roughnessFactor": null
+      },
+      {
+        "baseColorFactor": null,
+        "clearCoatFactor": null,
+        "clearCoatRoughnessFactor": null,
+        "emissive": null,
+        "metallicFactor": null,
+        "pixelSpecular": null,
+        "roughnessFactor": null
+      }
+    ],
+    "alphaRef": 0,
+    "doubleSided": true,
+    "dynamicCubemap": true,
+    "materialTag0": "Phaien",
+    "materialTag1": "vehicle",
+    "translucent": true,
+    "translucentBlendOp": "None",
+    "version": 1.5
+  },
+
+  "work_aerodisc_fan_color_22x10.skin_bhcolor_any_F.Galaxy": {
+    "name": "work_aerodisc_fan_color_22x10.skin_bhcolor_any_F.Galaxy",
+    "mapTo": "work_aerodisc_fan_color_22x10.skin_bhcolor_any_F.Galaxy",
+    "class": "Material",
+    "persistentId": "56bea4c1-6818-4baa-b14d-0765885f0fb7",
+    "Stages": [
+      {
+        "baseColorFactor": [1, 1, 1, 1],
+        "baseColorMap": "/vehicles/common/wheels/Work AeroDisc 22x10/Turbofan_Galaxy_01_D.png",
+        "clearCoatFactor": 1,
+        "clearCoatRoughnessFactor": 0.200000003,
+        "emissive": true,
+        "metallicFactor": 1,
+        "pixelSpecular": true,
+        "roughnessFactor": 1
+      },
+      {
+        "baseColorFactor": null,
+        "clearCoatFactor": null,
+        "clearCoatRoughnessFactor": null,
+        "emissive": null,
+        "metallicFactor": null,
+        "pixelSpecular": null,
+        "roughnessFactor": null
+      },
+      {
+        "baseColorFactor": null,
+        "clearCoatFactor": null,
+        "clearCoatRoughnessFactor": null,
+        "emissive": null,
+        "metallicFactor": null,
+        "pixelSpecular": null,
+        "roughnessFactor": null
+      },
+      {
+        "baseColorFactor": null,
+        "clearCoatFactor": null,
+        "clearCoatRoughnessFactor": null,
+        "emissive": null,
+        "metallicFactor": null,
+        "pixelSpecular": null,
+        "roughnessFactor": null
+      }
+    ],
+    "alphaRef": 0,
+    "doubleSided": true,
+    "dynamicCubemap": true,
+    "materialTag0": "Phaien",
+    "materialTag1": "vehicle",
+    "translucent": true,
+    "translucentBlendOp": "None",
+    "version": 1.5
+  },
+
+  "work_aerodisc_fan_color_22x10.skin_bhcolor_any_F.Carbon": {
+    "name": "work_aerodisc_fan_color_22x10.skin_bhcolor_any_F.Carbon",
+    "mapTo": "work_aerodisc_fan_color_22x10.skin_bhcolor_any_F.Carbon",
+    "class": "Material",
+    "persistentId": "56bea4c1-6818-4baa-b14d-0765885f0fb7",
+    "Stages": [
+      {
+        "baseColorFactor": [1, 1, 1, 1],
+        "baseColorMap": "/vehicles/common/wheels/Work AeroDisc 22x10/Turbofan_Carbon_01_D.jpeg",
+        "clearCoatFactor": 1,
+        "clearCoatRoughnessFactor": 0.200000003,
+        "emissive": true,
+        "metallicFactor": 1,
+        "pixelSpecular": true,
+        "roughnessFactor": 1
+      },
+      {
+        "baseColorFactor": null,
+        "clearCoatFactor": null,
+        "clearCoatRoughnessFactor": null,
+        "emissive": null,
+        "metallicFactor": null,
+        "pixelSpecular": null,
+        "roughnessFactor": null
+      },
+      {
+        "baseColorFactor": null,
+        "clearCoatFactor": null,
+        "clearCoatRoughnessFactor": null,
+        "emissive": null,
+        "metallicFactor": null,
+        "pixelSpecular": null,
+        "roughnessFactor": null
+      },
+      {
+        "baseColorFactor": null,
+        "clearCoatFactor": null,
+        "clearCoatRoughnessFactor": null,
+        "emissive": null,
+        "metallicFactor": null,
+        "pixelSpecular": null,
+        "roughnessFactor": null
+      }
+    ],
+    "alphaRef": 0,
+    "doubleSided": true,
+    "dynamicCubemap": true,
+    "materialTag0": "Phaien",
+    "materialTag1": "vehicle",
+    "translucent": true,
+    "translucentBlendOp": "None",
+    "version": 1.5
+  },
+
+  "work_aerodisc_fan_color_22x10.skin_bhcolor_any_F.Cubic": {
+    "name": "work_aerodisc_fan_color_22x10.skin_bhcolor_any_F.Cubic",
+    "mapTo": "work_aerodisc_fan_color_22x10.skin_bhcolor_any_F.Cubic",
+    "class": "Material",
+    "persistentId": "56bea4c1-6818-4baa-b14d-0765885f0fb7",
+    "Stages": [
+      {
+        "baseColorFactor": [1, 1, 1, 1],
+        "baseColorMap": "/vehicles/common/wheels/Work AeroDisc 22x10/Turbofan_Cubic_01_D.jpeg",
+
+        "emissive": true,
+        "emissiveMap": "/vehicles/common/wheels/Work AeroDisc 22x10/Turbofan_Cubic_01_D.jpeg",
+        "emissiveFactor": [4, 4, 4],
+
+        "clearCoatFactor": 1,
+        "clearCoatRoughnessFactor": 0.200000003,
+        "metallicFactor": 1,
+        "pixelSpecular": true,
+        "roughnessFactor": 1
+      },
+      {
+        "baseColorFactor": null,
+        "clearCoatFactor": null,
+        "clearCoatRoughnessFactor": null,
+        "emissive": null,
+        "metallicFactor": null,
+        "pixelSpecular": null,
+        "roughnessFactor": null
+      },
+      {
+        "baseColorFactor": null,
+        "clearCoatFactor": null,
+        "clearCoatRoughnessFactor": null,
+        "emissive": null,
+        "metallicFactor": null,
+        "pixelSpecular": null,
+        "roughnessFactor": null
+      },
+      {
+        "baseColorFactor": null,
+        "clearCoatFactor": null,
+        "clearCoatRoughnessFactor": null,
+        "emissive": null,
+        "metallicFactor": null,
+        "pixelSpecular": null,
+        "roughnessFactor": null
+      }
+    ],
+    "alphaRef": 0,
+    "doubleSided": true,
+    "dynamicCubemap": true,
+    "materialTag0": "Phaien",
+    "materialTag1": "vehicle",
+    "translucent": true,
+    "translucentBlendOp": "None",
+    "version": 1.5
+  },
+
+  "work_aerodisc_fan_color_22x10.skin_bhcolor_any_F.Graphic": {
+    "name": "work_aerodisc_fan_color_22x10.skin_bhcolor_any_F.Graphic",
+    "mapTo": "work_aerodisc_fan_color_22x10.skin_bhcolor_any_F.Graphic",
+    "class": "Material",
+    "persistentId": "56bea4c1-6818-4baa-b14d-0765885f0fb7",
+    "Stages": [
+      {
+        "baseColorFactor": [1, 1, 1, 1],
+        "baseColorMap": "/vehicles/common/wheels/Work AeroDisc 22x10/Turbofan_Graphic_01_D.png",
+        "clearCoatFactor": 1,
+        "clearCoatRoughnessFactor": 0.200000003,
+        "emissive": true,
+        "metallicFactor": 1,
+        "pixelSpecular": true,
+        "roughnessFactor": 1
+      },
+      {
+        "baseColorFactor": null,
+        "clearCoatFactor": null,
+        "clearCoatRoughnessFactor": null,
+        "emissive": null,
+        "metallicFactor": null,
+        "pixelSpecular": null,
+        "roughnessFactor": null
+      },
+      {
+        "baseColorFactor": null,
+        "clearCoatFactor": null,
+        "clearCoatRoughnessFactor": null,
+        "emissive": null,
+        "metallicFactor": null,
+        "pixelSpecular": null,
+        "roughnessFactor": null
+      },
+      {
+        "baseColorFactor": null,
+        "clearCoatFactor": null,
+        "clearCoatRoughnessFactor": null,
+        "emissive": null,
+        "metallicFactor": null,
+        "pixelSpecular": null,
+        "roughnessFactor": null
+      }
+    ],
+    "alphaRef": 0,
+    "doubleSided": true,
+    "dynamicCubemap": true,
+    "materialTag0": "Phaien",
+    "materialTag1": "vehicle",
+    "translucent": true,
+    "translucentBlendOp": "None",
+    "version": 1.5
+  },
+
+  "work_aerodisc_fan_color_22x10.skin_bhcolor_any_F.AeroDisc": {
+    "name": "work_aerodisc_fan_color_22x10.skin_bhcolor_any_F.AeroDisc",
+    "mapTo": "work_aerodisc_fan_color_22x10.skin_bhcolor_any_F.AeroDisc",
+    "class": "Material",
+    "persistentId": "56bea4c1-6818-4baa-b14d-0765885f0fb7",
+    "Stages": [
+      {
+        "baseColorFactor": [1, 1, 1, 1],
+        "baseColorMap": "/vehicles/common/wheels/Work AeroDisc 22x10/Turbofan_AeroDisc_01_D.jpg",
+
+        "emissive": true,
+        "emissiveMap": "/vehicles/common/wheels/Work AeroDisc 22x10/Turbofan_AeroDisc_01_D.jpg",
+        "emissiveFactor": [5, 5, 5],
+
+        "clearCoatFactor": 1,
+        "clearCoatRoughnessFactor": 0.200000003,
+        "metallicFactor": 1,
+        "pixelSpecular": true,
+        "roughnessFactor": 1
+      },
+      {
+        "baseColorFactor": null,
+        "clearCoatFactor": null,
+        "clearCoatRoughnessFactor": null,
+        "emissive": null,
+        "metallicFactor": null,
+        "pixelSpecular": null,
+        "roughnessFactor": null
+      },
+      {
+        "baseColorFactor": null,
+        "clearCoatFactor": null,
+        "clearCoatRoughnessFactor": null,
+        "emissive": null,
+        "metallicFactor": null,
+        "pixelSpecular": null,
+        "roughnessFactor": null
+      },
+      {
+        "baseColorFactor": null,
+        "clearCoatFactor": null,
+        "clearCoatRoughnessFactor": null,
+        "emissive": null,
+        "metallicFactor": null,
+        "pixelSpecular": null,
+        "roughnessFactor": null
+      }
+    ],
+    "alphaRef": 0,
+    "doubleSided": true,
+    "dynamicCubemap": true,
+    "materialTag0": "Phaien",
+    "materialTag1": "vehicle",
+    "translucent": true,
+    "translucentBlendOp": "None",
+    "version": 1.5
+  }
+}

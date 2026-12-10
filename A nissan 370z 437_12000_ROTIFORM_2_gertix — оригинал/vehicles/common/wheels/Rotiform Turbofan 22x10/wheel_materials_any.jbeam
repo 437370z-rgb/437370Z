@@ -1,0 +1,22 @@
+{
+"rfx22_pocolor_any_F_a": {
+    "information":{
+        "authors":"Moosbach",
+        "name":"Black",
+        "value":100,
+    },
+    "slotType" : "skin_pocolor_any_F",	
+	"skinName" : "pocoloranytypea",
+  },
+  
+"rfx22_pocolor_any_F_b": {
+    "information":{
+        "authors":"Moosbach",
+        "name":"White",
+        "value":100,
+    },
+    "slotType" : "skin_pocolor_any_F",	
+	"skinName" : "pocoloranytypeb",
+	
+  },
+}

@@ -1,0 +1,91 @@
+{
+"ae_mhcolor_any_F_a": {
+    "information":{
+        "authors":"MM",
+        "name":"Donut",
+        "value":100,
+    },
+    "slotType" : "skin_mhcolor_any_F",	
+	"skinName" : "fan_donut",
+  },
+  
+  "ae_mhcolor_any_F_b": {
+    "information":{
+        "authors":"MM",
+        "name":"Spin",
+        "value":100,
+    },
+    "slotType" : "skin_mhcolor_any_F",	
+	"skinName" : "turbof_spin",
+  },
+  
+  "ae_mhcolor_any_F_c": {
+    "information":{
+        "authors":"MM",
+        "name":"Turbo",
+        "value":100,
+    },
+    "slotType" : "skin_mhcolor_any_F",	
+	"skinName" : "turbof_turbo",
+  },
+  
+  "ae_mhcolor_any_F_d": {
+    "information":{
+        "authors":"MM",
+        "name":"Martini",
+        "value":100,
+    },
+    "slotType" : "skin_mhcolor_any_F",	
+	"skinName" : "turbof_matrini",
+  },
+  
+  "ae_mhcolor_any_F_e": {
+    "information":{
+        "authors":"MM",
+        "name":"Shape",
+        "value":100,
+    },
+    "slotType" : "skin_mhcolor_any_F",	
+	"skinName" : "turbof_shape",
+  },
+  
+  "ae_mhcolor_any_F_f": {
+    "information":{
+        "authors":"MM",
+        "name":"Camo",
+        "value":100,
+    },
+    "slotType" : "skin_mhcolor_any_F",	
+	"skinName" : "turbof_camo",
+  },
+  
+  "ae_mhcolor_any_F_g": {
+    "information":{
+        "authors":"MM",
+        "name":"RKC",
+        "value":100,
+    },
+    "slotType" : "skin_mhcolor_any_F",	
+	"skinName" : "turbof_rkc",
+  },
+  
+  "ae_mhcolor_any_F_h": {
+    "information":{
+        "authors":"MM",
+        "name":"V1",
+        "value":100,
+    },
+    "slotType" : "skin_mhcolor_any_F",	
+	"skinName" : "turbof_v1",
+  },
+  
+  "ae_mhcolor_any_F_i": {
+    "information":{
+        "authors":"MM",
+        "name":"V2",
+        "value":100,
+    },
+    "slotType" : "skin_mhcolor_any_F",	
+	"skinName" : "turbof_v2",
+  }
+}

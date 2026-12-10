@@ -1,0 +1,103 @@
+<div class="dah-overlay">
+  <link type="text/css" rel="stylesheet" href="/ui/modules/apps/driftAngleHud/app.css" />
+  <div
+    class="dah-popup"
+    ng-class="{'dah-pop-in': popupPhase === 'show', 'dah-fade-out': popupPhase === 'fade'}"
+    ng-if="popup"
+  >
+    <div class="dah-popup-label">ОЧКИ ДРИФТА</div>
+    <div class="dah-popup-score" ng-style="popupGlow ? {'text-shadow': popupGlow} : {}">
+      {{popup.finalScoreFormatted}}
+    </div>
+    <div class="dah-popup-breakdown">
+      <span class="dah-popup-raw">{{popup.rawFormatted}}</span>
+      <span class="dah-popup-x">x</span>
+      <span class="dah-popup-mult" ng-style="popup.baseMult ? {'color': multColor(popup.baseMult)} : {}">
+        {{popup.multDisplay}}
+      </span>
+      <span class="dah-popup-bonus" ng-if="popup.bonus > 0">(+{{popup.bonus}}%)</span>
+    </div>
+  </div>
+
+  <div class="dah-hud" ng-class="{'dah-hud-active': isCombo}">
+    <div class="dah-top-stats">
+      <span class="dah-stat-label">TOTAL</span>
+      <span class="dah-stat-value">{{totalFormatted}}</span>
+      <span class="dah-stat-label">DRIFTS</span>
+      <span class="dah-stat-value">{{driftsCount}}</span>
+    </div>
+
+    <div class="dah-mult-row">
+      <span
+        class="dah-mult-value"
+        ng-style="{'color': multColor(data.baseMult)}"
+        ng-class="{'dah-mult-pulse': isCombo && data.baseMult > 1}"
+      >
+        x{{data.baseMult}}
+      </span>
+      <span class="dah-bonus-badge" ng-if="isCombo && data.bonus > 0">+{{data.bonus}}%</span>
+    </div>
+
+    <div class="dah-next-info" ng-if="isCombo && data.baseMult < 200">
+      <span ng-if="data.baseMult >= 100">МАКС. ИНТЕРВАЛ</span>
+      <span ng-if="data.baseMult < 100">x{{data.baseMult + 1}} через {{data.nextInFormatted}}</span>
+    </div>
+
+    <div class="dah-avg-line">
+      <div class="dah-avg-center-tick"></div>
+      <div class="dah-avg-dot-area" ng-if="isCombo && showAvg" ng-style="{'left': avgDotLeft}">
+        <div class="dah-avg-label">ср. угол {{data.avgAngleFormatted}}</div>
+        <div class="dah-avg-dot"></div>
+      </div>
+    </div>
+
+    <div class="dah-bar-track">
+      <div class="dah-bar-tick" ng-repeat="t in ticks track by $index" ng-style="{'left': t}"></div>
+      <div class="dah-bar-fill" ng-style="fillStyle"></div>
+      <div class="dah-bar-center"></div>
+    </div>
+
+    <div class="dah-bottom-row">
+      <div class="dah-bottom-left">
+        <div class="dah-section-label">POINTS</div>
+        <div
+          class="dah-points"
+          ng-class="{'dah-points-kick': pointsKick, 'dah-points-million': isMillionPlus}"
+          ng-style="pointsStyle"
+        >
+          {{data.rawPointsFormatted}}
+        </div>
+      </div>
+
+      <div class="dah-bottom-right">
+        <div ng-if="data.phase === 'cooldown'">
+          <div class="dah-section-label dah-cooldown-label">ОТКАТ</div>
+          <div class="dah-cooldown-val">{{data.cooldownFormatted}}</div>
+        </div>
+        <div ng-if="data.phase !== 'cooldown'">
+          <div class="dah-angle-head">
+            <span class="dah-time-inline">{{data.activeTimeFormatted}}</span>
+            <span class="dah-section-label">УГОЛ</span>
+          </div>
+          <div class="dah-angle-val" ng-style="{'color': angleColor}">{{data.absAngleFormatted}} угол</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="dah-dirs">
+    <span
+      class="dah-dir-l"
+      ng-style="{'color': data.angle < -5 ? '#a855f7' : '#333', 'background': data.angle < -5 ? 'rgba(108,0,255,.12)' : 'transparent'}"
+    >
+      ЛЕВО
+    </span>
+    <span class="dah-dir-sep">|</span>
+    <span
+      class="dah-dir-r"
+      ng-style="{'color': data.angle > 5 ? '#a855f7' : '#333', 'background': data.angle > 5 ? 'rgba(108,0,255,.12)' : 'transparent'}"
+    >
+      ПРАВО
+    </span>
+  </div>
+</div>

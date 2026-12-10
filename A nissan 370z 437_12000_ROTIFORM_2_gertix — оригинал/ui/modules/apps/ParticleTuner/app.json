@@ -1,0 +1,14 @@
+{
+  "name" : "Particle Tuner",
+  "version": "2.0",
+  "description": "Fine-tune smoke & sparks",
+  "directive": "particleTuner",
+  "domElement": "<particle-tuner></particle-tuner>",
+  "css": { 
+    "width": "280px",
+    "height": "320px",
+    "min-width": "200px",
+    "min-height": "200px"
+  },
+  "resizable": true
+}

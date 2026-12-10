@@ -1,0 +1,19 @@
+{
+  "n370z_lasercam_toggle": {
+    "title": "Toggle V.S.E.M Camera",
+    "desc": "Toggle V.S.E.M_P.I.Z.D.A camera (free fly + laser)",
+    "cat": "gameplay",
+    "order": 1,
+    "ctx": "elua",
+    "onDown": "extensions.n370zLaserCamera.toggleCamera()"
+  },
+  "n370z_lasercam_fire": {
+    "title": "V.S.E.M Laser Fire",
+    "desc": "Fire laser from V.S.E.M_P.I.Z.D.A camera (hold)",
+    "cat": "gameplay",
+    "order": 2,
+    "ctx": "elua",
+    "onDown": "extensions.n370zLaserCamera.startFire()",
+    "onUp": "extensions.n370zLaserCamera.stopFire()"
+  }
+}

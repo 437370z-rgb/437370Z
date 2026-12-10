@@ -1,0 +1,29 @@
+{
+"n370z_ledwhip": {
+    "information":{
+        "authors":"Assimp / BeamNG",
+        "name":"LED Whip Antenna Professional",
+        "value":250
+    },
+    "slotType" : "n370z_ledwhip_slot",
+    "variables": [
+        ["name", "type", "unit", "category", "default", "min", "max", "title", "description"],
+        ["$whip_pos_x", "range", "m", "LED Whip", 0.0, -2.0, 2.0, "Position X", "Влево/Вправо" ],
+        ["$whip_pos_y", "range", "m", "LED Whip", 1.2, -4.0, 4.0, "Position Y", "Вперед/Назад" ],
+        ["$whip_pos_z", "range", "m", "LED Whip", 2.0, -2.0, 4.0, "Position Z", "Высота" ],
+        ["$whip_rot_x", "range", "deg", "LED Whip", 0.0, -180, 180, "Rotation X", "Наклон X" ],
+        ["$whip_rot_y", "range", "deg", "LED Whip", 0.0, -180, 180, "Rotation Y", "Наклон Y" ],
+        ["$whip_rot_z", "range", "deg", "LED Whip", 0.0, -180, 180, "Rotation Z", "Поворот Z" ]
+    ],
+    "flexbodies": [
+         ["mesh", "[group]:", "nonFlexMaterials"],
+         // Мы вызываем именно ГРУППУ n370z_ledwhip. 
+         // Это заставит JBeam загрузить ВЕСЬ DAE файл целиком, как твоя команда в консоли.
+         ["n370z_ledwhip", ["n370z_body"], [], {
+            "pos":{"x":"$whip_pos_x", "y":"$whip_pos_y", "z":"$whip_pos_z"}, 
+            "rot":{"x":"$whip_rot_x", "y":"$whip_rot_y", "z":"$whip_rot_z"}, 
+            "scale":{"x":1, "y":1, "z":1}
+         }]
+    ]
+}
+}

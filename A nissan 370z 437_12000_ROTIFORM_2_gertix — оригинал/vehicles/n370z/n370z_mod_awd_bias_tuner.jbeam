@@ -1,0 +1,19 @@
+{
+"n370z_mod_awd_bias_tuner": {
+  "information": {
+    "authors": "gertix",
+    "name": "AWD Front/Rear Ratio Tuner",
+    "value": 850
+  },
+  "slotType": "n370z_mod",
+  "variables": [
+    ["name", "type", "unit", "category", "default", "min", "max", "title", "description"],
+    ["$awdFrontRatio", "range", "ratio", "AWD", 0.50, 0.00, 1.00, "AWD Front Ratio", "Front torque ratio (normalized with rear)", {"stepDis":0.01}],
+    ["$awdRearRatio", "range", "ratio", "AWD", 0.50, 0.00, 1.00, "AWD Rear Ratio", "Rear torque ratio (normalized with front)", {"stepDis":0.01}]
+  ],
+  "controller": [
+    ["fileName"],
+    ["n370zAwdBias", {"frontRatio":"$awdFrontRatio", "rearRatio":"$awdRearRatio"}]
+  ]
+}
+}

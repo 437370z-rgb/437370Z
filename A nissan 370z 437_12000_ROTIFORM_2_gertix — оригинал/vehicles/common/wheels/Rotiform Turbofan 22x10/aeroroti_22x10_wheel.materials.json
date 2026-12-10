@@ -1,0 +1,355 @@
+{
+  "roti_wheelcolor_22x10" : {
+    "name" : "roti_wheelcolor_22x10",
+    "mapTo" : "roti_wheelcolor_22x10",
+    "class": "Material",
+    "persistentId": "56bea4c1-6818-4baa-b14d-0765885f0fb7",
+    "Stages": [
+      {
+        "baseColorFactor": [
+          0.1,
+          0.1,
+          0.1,
+          1
+        ],
+        "baseColorMap": "/vehicles/common/wheels/Rotiform Turbofan 22x10/ambientclosion.png",
+        "clearCoatFactor": 1,
+        "clearCoatRoughnessFactor": 0.200000003,
+        "emissive": true,
+        "metallicFactor": 1,
+        "normalMap": "/vehicles/common/wheels/Rotiform Turbofan 22x10/normalmap.dds",
+        "pixelSpecular": true,
+        "roughnessFactor": 0.299
+      },
+      {
+        "baseColorFactor": null,
+        "clearCoatFactor": null,
+        "clearCoatRoughnessFactor": null,
+        "emissive": null,
+        "metallicFactor": null,
+        "pixelSpecular": null,
+        "roughnessFactor": null
+      },
+      {
+        "baseColorFactor": null,
+        "clearCoatFactor": null,
+        "clearCoatRoughnessFactor": null,
+        "emissive": null,
+        "metallicFactor": null,
+        "pixelSpecular": null,
+        "roughnessFactor": null
+      },
+      {
+        "baseColorFactor": null,
+        "clearCoatFactor": null,
+        "clearCoatRoughnessFactor": null,
+        "emissive": null,
+        "metallicFactor": null,
+        "pixelSpecular": null,
+        "roughnessFactor": null
+      }
+    ],
+    "alphaRef": 0,
+    "doubleSided": true,
+    "dynamicCubemap": true,
+    "materialTag0": "Moosbach",
+    "materialTag1": "vehicle",
+    "translucent": true,
+    "translucentBlendOp": "None",
+    "version": 1.5
+  },
+"Centerlock_22x10" : {
+    "name" : "Centerlock_22x10",
+    "mapTo" : "Centerlock_22x10",
+    "class": "Material",
+    "persistentId": "56bea4c1-6818-4baa-b14d-0765885f0fb7",
+    "Stages": [
+      {
+        "baseColorFactor": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "baseColorMap": "/vehicles/common/wheels/Rotiform Turbofan 22x10/ambientclosion.png",
+        "clearCoatFactor": 1,
+        "clearCoatRoughnessFactor": 0.200000003,
+        "emissive": true,
+        "metallicFactor": 1,
+        "normalMap": "/vehicles/common/wheels/Rotiform Turbofan 22x10/normalmap.dds",
+        "pixelSpecular": true,
+        "roughnessFactor": 0.470999986
+      },
+      {
+        "baseColorFactor": null,
+        "clearCoatFactor": null,
+        "clearCoatRoughnessFactor": null,
+        "emissive": null,
+        "metallicFactor": null,
+        "pixelSpecular": null,
+        "roughnessFactor": null
+      },
+      {
+        "baseColorFactor": null,
+        "clearCoatFactor": null,
+        "clearCoatRoughnessFactor": null,
+        "emissive": null,
+        "metallicFactor": null,
+        "pixelSpecular": null,
+        "roughnessFactor": null
+      },
+      {
+        "baseColorFactor": null,
+        "clearCoatFactor": null,
+        "clearCoatRoughnessFactor": null,
+        "emissive": null,
+        "metallicFactor": null,
+        "pixelSpecular": null,
+        "roughnessFactor": null
+      }
+    ],
+    "alphaRef": 0,
+    "doubleSided": true,
+    "dynamicCubemap": true,
+    "materialTag0": "Moosbach",
+    "materialTag1": "vehicle",
+    "translucent": true,
+    "translucentBlendOp": "None",
+    "version": 1.5
+  },
+"ROTIFORMLOGO_22x10" : {
+    "name" : "ROTIFORMLOGO_22x10",
+    "mapTo" : "ROTIFORMLOGO_22x10",
+    "class": "Material",
+    "persistentId": "56bea4c1-6818-4baa-b14d-0765885f0fb7",
+    "Stages": [
+      {
+        "baseColorFactor": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "baseColorMap": "/vehicles/common/wheels/Rotiform Turbofan 22x10/rotiform_logo.png",
+        "clearCoatFactor": 1,
+        "clearCoatRoughnessFactor": 0.200000003,
+        "emissive": true,
+        "metallicFactor": 1,
+        "pixelSpecular": true,
+        "roughnessFactor": 0.470999986
+      },
+      {
+        "baseColorFactor": null,
+        "clearCoatFactor": null,
+        "clearCoatRoughnessFactor": null,
+        "emissive": null,
+        "metallicFactor": null,
+        "pixelSpecular": null,
+        "roughnessFactor": null
+      },
+      {
+        "baseColorFactor": null,
+        "clearCoatFactor": null,
+        "clearCoatRoughnessFactor": null,
+        "emissive": null,
+        "metallicFactor": null,
+        "pixelSpecular": null,
+        "roughnessFactor": null
+      },
+      {
+        "baseColorFactor": null,
+        "clearCoatFactor": null,
+        "clearCoatRoughnessFactor": null,
+        "emissive": null,
+        "metallicFactor": null,
+        "pixelSpecular": null,
+        "roughnessFactor": null
+      }
+    ],
+    "alphaRef": 0,
+    "doubleSided": true,
+    "dynamicCubemap": true,
+    "materialTag0": "Moosbach",
+    "materialTag1": "vehicle",
+    "translucent": true,
+    "translucentBlendOp": "None",
+    "version": 1.5
+  },
+"turbofan_skin_22x10" : {
+    "name" : "turbofan_skin_22x10",
+    "mapTo" : "turbofan_skin_22x10",
+    "class": "Material",
+    "persistentId": "56bea4c1-6818-4baa-b14d-0765885f0fb7",
+    "Stages": [
+      {
+        "baseColorFactor": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "baseColorMap": "/vehicles/common/wheels/Rotiform Turbofan 22x10/ambientclosion.png",
+        "clearCoatFactor": 1,
+        "clearCoatRoughnessFactor": 0.200000003,
+        "emissive": true,
+        "metallicFactor": 1,
+        "normalMap": "/vehicles/common/wheels/Rotiform Turbofan 22x10/normalmap.dds",
+        "pixelSpecular": true,
+        "roughnessFactor": 1
+      },
+      {
+        "baseColorFactor": null,
+        "clearCoatFactor": null,
+        "clearCoatRoughnessFactor": null,
+        "emissive": null,
+        "metallicFactor": null,
+        "pixelSpecular": null,
+        "roughnessFactor": null
+      },
+      {
+        "baseColorFactor": null,
+        "clearCoatFactor": null,
+        "clearCoatRoughnessFactor": null,
+        "emissive": null,
+        "metallicFactor": null,
+        "pixelSpecular": null,
+        "roughnessFactor": null
+      },
+      {
+        "baseColorFactor": null,
+        "clearCoatFactor": null,
+        "clearCoatRoughnessFactor": null,
+        "emissive": null,
+        "metallicFactor": null,
+        "pixelSpecular": null,
+        "roughnessFactor": null
+      }
+    ],
+    "alphaRef": 0,
+    "doubleSided": true,
+    "dynamicCubemap": true,
+    "materialTag0": "Moosbach",
+    "materialTag1": "vehicle",
+    "translucent": true,
+    "translucentBlendOp": "None",
+    "version": 1.5
+   },
+"turbofan_skin_22x10.skin_pocolor_any_F.pocoloranytypea": {
+    "name": "turbofan_skin_22x10.skin_pocolor_any_F.pocoloranytypea",
+    "mapTo": "turbofan_skin_22x10.skin_pocolor_any_F.pocoloranytypea",
+    "class": "Material",
+    "persistentId": "6b6c8be2-aa0e-4b41-8fb8-7c527fd46c59",
+    "Stages": [
+      {
+        "baseColorFactor": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "baseColorMap": "/vehicles/common/wheels/Rotiform Turbofan 22x10/ambientclosion.png",
+        "clearCoatFactor": 1,
+        "clearCoatRoughnessFactor": 0.200000003,
+        "emissive": true,
+        "metallicFactor": 1,
+        "normalMap": "/vehicles/common/wheels/Rotiform Turbofan 22x10/normalmap.dds",
+        "pixelSpecular": true,
+        "roughnessFactor": 1
+      },
+      {
+        "baseColorFactor": null,
+        "clearCoatFactor": null,
+        "clearCoatRoughnessFactor": null,
+        "emissive": null,
+        "metallicFactor": null,
+        "pixelSpecular": null,
+        "roughnessFactor": null
+      },
+      {
+        "baseColorFactor": null,
+        "clearCoatFactor": null,
+        "clearCoatRoughnessFactor": null,
+        "emissive": null,
+        "metallicFactor": null,
+        "pixelSpecular": null,
+        "roughnessFactor": null
+      },
+      {
+        "baseColorFactor": null,
+        "clearCoatFactor": null,
+        "clearCoatRoughnessFactor": null,
+        "emissive": null,
+        "metallicFactor": null,
+        "pixelSpecular": null,
+        "roughnessFactor": null
+      }
+    ],
+    "alphaRef": 0,
+    "doubleSided": true,
+    "dynamicCubemap": true,
+    "materialTag0": "Moosbach",
+    "materialTag1": "vehicle",
+    "translucent": true,
+    "translucentBlendOp": "None",
+    "version": 1.5
+  },
+  "turbofan_skin_22x10.skin_pocolor_any_F.pocoloranytypeb": {
+    "name": "turbofan_skin_22x10.skin_pocolor_any_F.pocoloranytypeb",
+    "mapTo": "turbofan_skin_22x10.skin_pocolor_any_F.pocoloranytypeb",
+    "class": "Material",
+    "persistentId": "dfa302f6-4520-4b90-969a-a036cf407ba4",
+    "Stages": [
+      {
+        "baseColorFactor": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "baseColorMap": "/vehicles/common/wheels/Rotiform Turbofan 22x10/ambientclosion.png",
+        "clearCoatFactor": 1,
+        "clearCoatRoughnessFactor": 0.200000003,
+        "emissive": true,
+        "metallicFactor": 1,
+        "normalMap": "/vehicles/common/wheels/Rotiform Turbofan 22x10/normalmap.dds",
+        "pixelSpecular": true,
+        "roughnessFactor": 1
+      },
+      {
+        "baseColorFactor": null,
+        "clearCoatFactor": null,
+        "clearCoatRoughnessFactor": null,
+        "emissive": null,
+        "metallicFactor": null,
+        "pixelSpecular": null,
+        "roughnessFactor": null
+      },
+      {
+        "baseColorFactor": null,
+        "clearCoatFactor": null,
+        "clearCoatRoughnessFactor": null,
+        "emissive": null,
+        "metallicFactor": null,
+        "pixelSpecular": null,
+        "roughnessFactor": null
+      },
+      {
+        "baseColorFactor": null,
+        "clearCoatFactor": null,
+        "clearCoatRoughnessFactor": null,
+        "emissive": null,
+        "metallicFactor": null,
+        "pixelSpecular": null,
+        "roughnessFactor": null
+      }
+    ],
+    "alphaRef": 0,
+    "doubleSided": true,
+    "dynamicCubemap": true,
+    "materialTag0": "Moosbach",
+    "materialTag1": "vehicle",
+    "translucent": true,
+    "translucentBlendOp": "None",
+    "version": 1.5
+  },
+}
