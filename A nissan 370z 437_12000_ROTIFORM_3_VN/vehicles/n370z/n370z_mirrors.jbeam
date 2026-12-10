@@ -33,12 +33,11 @@
     ],
     "beams": [
           ["id1:", "id2:"],
-          {"beamStrength":"FLT_MAX","beamDeform":1000000000000000},
           {"beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
           //--MIRRORS--
           {"deformGroup":"mirrorsignal_L_break", "deformationTriggerRatio":0.1},
-          {"beamSpring":348008.109196,"beamDamp":21.696266},
-          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
+          {"beamSpring":348008.10919644,"beamDamp":21.696266159},
+          {"beamDeform":4000,"beamStrength":62500},
           //mirror
           {"deformLimitExpansion":1.1},
           //l
@@ -55,7 +54,7 @@
 
           //attach
           {"deformLimitExpansion":""},
-          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
+          {"beamDeform":3000,"beamStrength":7000},
           {"breakGroup":"mirror_L"},
           ["mi1l","mi7l"],
           ["mi2l","mi7l"],
@@ -69,8 +68,8 @@
           ["mi4l","mi6l"],
           ["mi5l","mi6l"],
 
-          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
-          {"beamSpring":87652.915284,"beamDamp":104.142078},
+          {"beamDeform":2000,"beamStrength":6000},
+          {"beamSpring":87652.915283891,"beamDamp":104.142077565},
           {"breakGroupType":1},
           ["mi2l","d8l"],
           ["mi4l","d8l"],
@@ -92,8 +91,8 @@
           {"breakGroupType":0},
           {"breakGroup":""},
 
-          {"beamSpring":521578.238471,"beamDamp":26.035519},
-          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
+          {"beamSpring":521578.238471472,"beamDamp":26.035519391},
+          {"beamDeform":12000,"beamStrength":"FLT_MAX"},
           ["mi6l","mi7l"],
           ["mi6l","d4l"],
           ["mi7l","d4l"],
@@ -160,12 +159,11 @@
     ],
     "beams": [
           ["id1:", "id2:"],
-          {"beamStrength":"FLT_MAX","beamDeform":1000000000000000},
           {"beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
           //--MIRRORS--
-          {"beamSpring":348008.109196,"beamDamp":21.696266},
+          {"beamSpring":348008.10919644,"beamDamp":21.696266159},
           {"deformGroup":"mirrorsignal_R_break", "deformationTriggerRatio":0.1},
-          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
+          {"beamDeform":4000,"beamStrength":62500},
           //mirror
           {"deformLimitExpansion":1.1},
           //r
@@ -182,7 +180,7 @@
 
           //attach
           {"deformLimitExpansion":""},
-          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
+          {"beamDeform":3000,"beamStrength":7000},
           {"breakGroup":"mirror_R"},
           ["mi1r","mi7r"],
           ["mi2r","mi7r"],
@@ -196,8 +194,8 @@
           ["mi4r","mi6r"],
           ["mi5r","mi6r"],
 
-          {"beamSpring":87652.915284,"beamDamp":104.142078},
-          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
+          {"beamSpring":87652.915283891,"beamDamp":104.142077565},
+          {"beamDeform":2000,"beamStrength":6000},
           {"breakGroupType":1},
           ["mi2r","d8r"],
           ["mi4r","d8r"],
@@ -219,8 +217,8 @@
           {"breakGroupType":0},
           {"breakGroup":""},
 
-          {"beamSpring":521578.238471,"beamDamp":26.035519},
-          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
+          {"beamSpring":521578.238471472,"beamDamp":26.035519391},
+          {"beamDeform":12000,"beamStrength":"FLT_MAX"},
           ["mi6r","mi7r"],
           ["mi6r","d4r"],
           ["mi7r","d4r"],
@@ -289,12 +287,11 @@
     ],
     "beams": [
           ["id1:", "id2:"],
-          {"beamStrength":"FLT_MAX","beamDeform":1000000000000000},
           {"beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
           //--MIRRORS--
           {"deformGroup":"mirrorsignal_L_break", "deformationTriggerRatio":0.1},
-          {"beamSpring":348008.109196,"beamDamp":21.696266},
-          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
+          {"beamSpring":348008.10919644,"beamDamp":21.696266159},
+          {"beamDeform":4000,"beamStrength":62500},
           //mirror
           {"deformLimitExpansion":1.1},
           //l
@@ -311,7 +308,7 @@
 
           //attach
           {"deformLimitExpansion":""},
-          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
+          {"beamDeform":3000,"beamStrength":7000},
           {"breakGroup":"mirror_L"},
           ["mi1l","mi7l"],
           ["mi2l","mi7l"],
@@ -325,8 +322,8 @@
           ["mi4l","mi6l"],
           ["mi5l","mi6l"],
 
-          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
-          {"beamSpring":87652.915284,"beamDamp":104.142078},
+          {"beamDeform":2000,"beamStrength":6000},
+          {"beamSpring":87652.915283891,"beamDamp":104.142077565},
           {"breakGroupType":1},
           ["mi2l","d8l"],
           ["mi4l","d8l"],
@@ -348,8 +345,8 @@
           {"breakGroupType":0},
           {"breakGroup":""},
 
-          {"beamSpring":521578.238471,"beamDamp":26.035519},
-          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
+          {"beamSpring":521578.238471472,"beamDamp":26.035519391},
+          {"beamDeform":12000,"beamStrength":"FLT_MAX"},
           ["mi6l","mi7l"],
           ["mi6l","d4l"],
           ["mi7l","d4l"],
@@ -418,12 +415,11 @@
     ],
     "beams": [
           ["id1:", "id2:"],
-          {"beamStrength":"FLT_MAX","beamDeform":1000000000000000},
           {"beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
           //--MIRRORS--
-          {"beamSpring":348008.109196,"beamDamp":21.696266},
+          {"beamSpring":348008.10919644,"beamDamp":21.696266159},
           {"deformGroup":"mirrorsignal_R_break", "deformationTriggerRatio":0.1},
-          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
+          {"beamDeform":4000,"beamStrength":62500},
           //mirror
           {"deformLimitExpansion":1.1},
           //r
@@ -440,7 +436,7 @@
 
           //attach
           {"deformLimitExpansion":""},
-          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
+          {"beamDeform":3000,"beamStrength":7000},
           {"breakGroup":"mirror_R"},
           ["mi1r","mi7r"],
           ["mi2r","mi7r"],
@@ -454,8 +450,8 @@
           ["mi4r","mi6r"],
           ["mi5r","mi6r"],
 
-          {"beamSpring":87652.915284,"beamDamp":104.142078},
-          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
+          {"beamSpring":87652.915283891,"beamDamp":104.142077565},
+          {"beamDeform":2000,"beamStrength":6000},
           {"breakGroupType":1},
           ["mi2r","d8r"],
           ["mi4r","d8r"],
@@ -477,8 +473,8 @@
           {"breakGroupType":0},
           {"breakGroup":""},
 
-          {"beamSpring":521578.238471,"beamDamp":26.035519},
-          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
+          {"beamSpring":521578.238471472,"beamDamp":26.035519391},
+          {"beamDeform":12000,"beamStrength":"FLT_MAX"},
           ["mi6r","mi7r"],
           ["mi6r","d4r"],
           ["mi7r","d4r"],

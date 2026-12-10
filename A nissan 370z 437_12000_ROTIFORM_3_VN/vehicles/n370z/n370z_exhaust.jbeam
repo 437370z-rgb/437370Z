@@ -69,11 +69,10 @@
     ],
     "beams": [
           ["id1:", "id2:"],
-          {"beamStrength":"FLT_MAX","beamDeform":1000000000000000},
           //--EXHAUST--
           {"beamPrecompression":1, "beamType":"|NORMAL", "beamLongBound":1, "beamShortBound":1},
-          {"beamSpring":1302643.820209,"beamDamp":173.570129},
-          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
+          {"beamSpring":1302643.820209117,"beamDamp":173.570129275},
+          {"beamDeform":13800,"beamStrength":"FLT_MAX"},
           //r
           {"deformLimitExpansion":""},
           ["ex1r","ex2r", {"isExhaust":"mainEngine", "deformLimitExpansion":1.1}],
@@ -103,7 +102,7 @@
           ["ex5l","ex5ll"],
 
           //r
-          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
+          {"beamDeform":3600,"beamStrength":"FLT_MAX"},
           ["ex1r","ex3r"],
           ["ex1rr","ex3r"],
           ["ex2r","ex4r", {"isExhaust":"mainEngine", "deformLimitExpansion":1.1}],
@@ -147,7 +146,7 @@
           ["ex6ll", "ex9r"],
 
           //crossover
-          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
+          {"beamDeform":3600,"beamStrength":"FLT_MAX"},
           //["ex5rr","ex5ll"],
           ["ex5r","ex5ll"],
           ["ex5l","ex5rr"],
@@ -161,8 +160,8 @@
           ["ex5l", "ex5r"],
 
           //flexbody node
-          {"beamSpring":1302643.820209,"beamDamp":86.785065},
-          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
+          {"beamSpring":1302643.820209117,"beamDamp":86.785064638},
+          {"beamDeform":2500,"beamStrength":"FLT_MAX"},
           //["ex1rr","ex9r"],
           //["ex1r","ex9r"],
           ["ex2rr","ex9r"],
@@ -177,8 +176,8 @@
           ["ex9r", "ex5rr"],
 
           //attach
-          {"beamSpring":1302643.820209,"beamDamp":130.177597},
-          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
+          {"beamSpring":1302643.820209117,"beamDamp":130.177596956},
+          {"beamDeform":25000,"beamStrength":75000},
           //r
           {"breakGroup":"exhaust_a_R"},
           ["ex1r","exm1r", {"isExhaust":"mainEngine"}],
@@ -193,13 +192,13 @@
           ["ex2r","f1r"],
           ["ex2r","f1l"],
 
-          {"beamSpring":87652.915284,"beamDamp":130.177597},
+          {"beamSpring":87652.915283891,"beamDamp":130.177596956},
           //{"breakGroup":"exhaust_d_R"},
           ["ex1r","f1r"],
           ["ex1rr","f1r"],
           ["ex2r","f2l"],
 
-          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
+          {"beamDeform":3800,"beamStrength":32000},
           {"breakGroup":"exhaust_b_R"},
           ["ex2r","f2r"],
           ["ex2r","f3r"],
@@ -207,7 +206,7 @@
           ["ex7r","f2r"],
           ["ex7r","f3r"],
 
-          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
+          {"beamDeform":3800,"beamStrength":32000},
           {"breakGroup":"exhaust_c_R"},
           ["ex3r","f4r"],
           ["ex8r","f4r"],
@@ -217,12 +216,12 @@
           ["ex5r","r2rr"],
 
           {"breakGroup":"exhausttip_R"},
-          ["ex6r","q13r", {"beamSpring":286911.423692,"beamDamp":104.142078}],
-          ["ex8r","q13r", {"beamSpring":286911.423692,"beamDamp":104.142078}],
+          ["ex6r","q13r", {"beamSpring":286911.423691628,"beamDamp":104.142077565}],
+          ["ex8r","q13r", {"beamSpring":286911.423691628,"beamDamp":104.142077565}],
           {"breakGroup":""},
 
           //attach
-          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
+          {"beamDeform":3800,"beamStrength":32000},
           //l
           {"breakGroup":"exhaust_a_L"},
           ["ex8l","f4l"],
@@ -230,14 +229,14 @@
           ["ex5l","r2ll"],
 
           {"breakGroup":"exhausttip_l"},
-          ["ex6l","q13l", {"beamSpring":286911.423692,"beamDamp":104.142078}],
-          ["ex8l","q13l", {"beamSpring":286911.423692,"beamDamp":104.142078}],
+          ["ex6l","q13l", {"beamSpring":286911.423691628,"beamDamp":104.142077565}],
+          ["ex8l","q13l", {"beamSpring":286911.423691628,"beamDamp":104.142077565}],
           {"breakGroup":""},
 
           //support beams
           {"beamPrecompression":1, "beamType":"|SUPPORT", "beamLongBound":4, "beamShortBound":0},
-          {"beamSpring":868718.497022,"beamDamp":8.678506},
-          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
+          {"beamSpring":868718.497021537,"beamDamp":8.678506464},
+          {"beamDeform":20800,"beamStrength":151000},
           ["ex5rr","r5"],
           ["ex5ll","r5"],
 
@@ -353,11 +352,10 @@
     ],
     "beams": [
           ["id1:", "id2:"],
-          {"beamStrength":"FLT_MAX","beamDeform":1000000000000000},
           //--EXHAUST--
           {"beamPrecompression":1, "beamType":"|NORMAL", "beamLongBound":1, "beamShortBound":1},
-          {"beamSpring":1302643.820209,"beamDamp":173.570129},
-          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
+          {"beamSpring":1302643.820209117,"beamDamp":173.570129275},
+          {"beamDeform":13800,"beamStrength":"FLT_MAX"},
           //r
           {"deformLimitExpansion":""},
           ["ex1r","ex2r", {"isExhaust":"mainEngine", "deformLimitExpansion":1.1}],
@@ -387,7 +385,7 @@
           ["ex5l","ex5ll"],
 
           //r
-          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
+          {"beamDeform":3600,"beamStrength":"FLT_MAX"},
           ["ex1r","ex3r"],
           ["ex1rr","ex3r"],
           ["ex2r","ex4r", {"isExhaust":"mainEngine", "deformLimitExpansion":1.1}],
@@ -431,7 +429,7 @@
           ["ex6ll", "ex9r"],
 
           //crossover
-          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
+          {"beamDeform":3600,"beamStrength":"FLT_MAX"},
           //["ex5rr","ex5ll"],
           ["ex5r","ex5ll"],
           ["ex5l","ex5rr"],
@@ -445,8 +443,8 @@
           ["ex5l", "ex5r"],
 
           //flexbody node
-          {"beamSpring":1302643.820209,"beamDamp":86.785065},
-          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
+          {"beamSpring":1302643.820209117,"beamDamp":86.785064638},
+          {"beamDeform":2500,"beamStrength":"FLT_MAX"},
           //["ex1rr","ex9r"],
           //["ex1r","ex9r"],
           ["ex2rr","ex9r"],
@@ -461,8 +459,8 @@
           ["ex9r", "ex5rr"],
 
           //attach
-          {"beamSpring":1302643.820209,"beamDamp":130.177597},
-          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
+          {"beamSpring":1302643.820209117,"beamDamp":130.177596956},
+          {"beamDeform":25000,"beamStrength":75000},
           //r
           {"breakGroup":"exhaust_a_R"},
           ["ex1r","exm1r", {"isExhaust":"mainEngine"}],
@@ -477,13 +475,13 @@
           ["ex2r","f1r"],
           ["ex2r","f1l"],
 
-          {"beamSpring":87652.915284,"beamDamp":130.177597},
+          {"beamSpring":87652.915283891,"beamDamp":130.177596956},
           //{"breakGroup":"exhaust_d_R"},
           ["ex1r","f1r"],
           ["ex1rr","f1r"],
           ["ex2r","f2l"],
 
-          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
+          {"beamDeform":3800,"beamStrength":32000},
           {"breakGroup":"exhaust_b_R"},
           ["ex2r","f2r"],
           ["ex2r","f3r"],
@@ -491,7 +489,7 @@
           ["ex7r","f2r"],
           ["ex7r","f3r"],
 
-          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
+          {"beamDeform":3800,"beamStrength":32000},
           {"breakGroup":"exhaust_c_R"},
           ["ex3r","f4r"],
           ["ex8r","f4r"],
@@ -501,12 +499,12 @@
           ["ex5r","r2rr"],
 
           {"breakGroup":"exhausttip_R"},
-          ["ex6r","q13r", {"beamSpring":286911.423692,"beamDamp":104.142078}],
-          ["ex8r","q13r", {"beamSpring":286911.423692,"beamDamp":104.142078}],
+          ["ex6r","q13r", {"beamSpring":286911.423691628,"beamDamp":104.142077565}],
+          ["ex8r","q13r", {"beamSpring":286911.423691628,"beamDamp":104.142077565}],
           {"breakGroup":""},
 
           //attach
-          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
+          {"beamDeform":3800,"beamStrength":32000},
           //l
           {"breakGroup":"exhaust_a_L"},
           ["ex8l","f4l"],
@@ -514,14 +512,14 @@
           ["ex5l","r2ll"],
 
           {"breakGroup":"exhausttip_l"},
-          ["ex6l","q13l", {"beamSpring":286911.423692,"beamDamp":104.142078}],
-          ["ex8l","q13l", {"beamSpring":286911.423692,"beamDamp":104.142078}],
+          ["ex6l","q13l", {"beamSpring":286911.423691628,"beamDamp":104.142077565}],
+          ["ex8l","q13l", {"beamSpring":286911.423691628,"beamDamp":104.142077565}],
           {"breakGroup":""},
 
           //support beams
           {"beamPrecompression":1, "beamType":"|SUPPORT", "beamLongBound":4, "beamShortBound":0},
-          {"beamSpring":868718.497022,"beamDamp":8.678506},
-          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
+          {"beamSpring":868718.497021537,"beamDamp":8.678506464},
+          {"beamDeform":20800,"beamStrength":151000},
           ["ex5rr","r5"],
           ["ex5ll","r5"],
 
@@ -637,11 +635,10 @@
     ],
     "beams": [
           ["id1:", "id2:"],
-          {"beamStrength":"FLT_MAX","beamDeform":1000000000000000},
           //--EXHAUST--
           {"beamPrecompression":1, "beamType":"|NORMAL", "beamLongBound":1, "beamShortBound":1},
-          {"beamSpring":1302643.820209,"beamDamp":173.570129},
-          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
+          {"beamSpring":1302643.820209117,"beamDamp":173.570129275},
+          {"beamDeform":13800,"beamStrength":"FLT_MAX"},
           //r
           {"deformLimitExpansion":""},
           ["ex1r","ex2r", {"isExhaust":"mainEngine", "deformLimitExpansion":1.1}],
@@ -671,7 +668,7 @@
           ["ex5l","ex5ll"],
 
           //r
-          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
+          {"beamDeform":3600,"beamStrength":"FLT_MAX"},
           ["ex1r","ex3r"],
           ["ex1rr","ex3r"],
           ["ex2r","ex4r", {"isExhaust":"mainEngine", "deformLimitExpansion":1.1}],
@@ -715,7 +712,7 @@
           ["ex6ll", "ex9r"],
 
           //crossover
-          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
+          {"beamDeform":3600,"beamStrength":"FLT_MAX"},
           //["ex5rr","ex5ll"],
           ["ex5r","ex5ll"],
           ["ex5l","ex5rr"],
@@ -729,8 +726,8 @@
           ["ex5l", "ex5r"],
 
           //flexbody node
-          {"beamSpring":1302643.820209,"beamDamp":86.785065},
-          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
+          {"beamSpring":1302643.820209117,"beamDamp":86.785064638},
+          {"beamDeform":2500,"beamStrength":"FLT_MAX"},
           //["ex1rr","ex9r"],
           //["ex1r","ex9r"],
           ["ex2rr","ex9r"],
@@ -745,8 +742,8 @@
           ["ex9r", "ex5rr"],
 
           //attach
-          {"beamSpring":1302643.820209,"beamDamp":130.177597},
-          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
+          {"beamSpring":1302643.820209117,"beamDamp":130.177596956},
+          {"beamDeform":25000,"beamStrength":75000},
           //r
           {"breakGroup":"exhaust_a_R"},
           ["ex1r","exm1r", {"isExhaust":"mainEngine"}],
@@ -761,13 +758,13 @@
           ["ex2r","f1r"],
           ["ex2r","f1l"],
 
-          {"beamSpring":87652.915284,"beamDamp":130.177597},
+          {"beamSpring":87652.915283891,"beamDamp":130.177596956},
           //{"breakGroup":"exhaust_d_R"},
           ["ex1r","f1r"],
           ["ex1rr","f1r"],
           ["ex2r","f2l"],
 
-          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
+          {"beamDeform":3800,"beamStrength":32000},
           {"breakGroup":"exhaust_b_R"},
           ["ex2r","f2r"],
           ["ex2r","f3r"],
@@ -775,7 +772,7 @@
           ["ex7r","f2r"],
           ["ex7r","f3r"],
 
-          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
+          {"beamDeform":3800,"beamStrength":32000},
           {"breakGroup":"exhaust_c_R"},
           ["ex3r","f4r"],
           ["ex8r","f4r"],
@@ -785,12 +782,12 @@
           ["ex5r","r2rr"],
 
           {"breakGroup":"exhausttip_R"},
-          ["ex6r","q13r", {"beamSpring":286911.423692,"beamDamp":104.142078}],
-          ["ex8r","q13r", {"beamSpring":286911.423692,"beamDamp":104.142078}],
+          ["ex6r","q13r", {"beamSpring":286911.423691628,"beamDamp":104.142077565}],
+          ["ex8r","q13r", {"beamSpring":286911.423691628,"beamDamp":104.142077565}],
           {"breakGroup":""},
 
           //attach
-          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
+          {"beamDeform":3800,"beamStrength":32000},
           //l
           {"breakGroup":"exhaust_a_L"},
           ["ex8l","f4l"],
@@ -798,14 +795,14 @@
           ["ex5l","r2ll"],
 
           {"breakGroup":"exhausttip_l"},
-          ["ex6l","q13l", {"beamSpring":286911.423692,"beamDamp":104.142078}],
-          ["ex8l","q13l", {"beamSpring":286911.423692,"beamDamp":104.142078}],
+          ["ex6l","q13l", {"beamSpring":286911.423691628,"beamDamp":104.142077565}],
+          ["ex8l","q13l", {"beamSpring":286911.423691628,"beamDamp":104.142077565}],
           {"breakGroup":""},
 
           //support beams
           {"beamPrecompression":1, "beamType":"|SUPPORT", "beamLongBound":4, "beamShortBound":0},
-          {"beamSpring":868718.497022,"beamDamp":8.678506},
-          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
+          {"beamSpring":868718.497021537,"beamDamp":8.678506464},
+          {"beamDeform":20800,"beamStrength":151000},
           ["ex5rr","r5"],
           ["ex5ll","r5"],
 
@@ -921,11 +918,10 @@
     ],
     "beams": [
           ["id1:", "id2:"],
-          {"beamStrength":"FLT_MAX","beamDeform":1000000000000000},
           //--EXHAUST--
           {"beamPrecompression":1, "beamType":"|NORMAL", "beamLongBound":1, "beamShortBound":1},
-          {"beamSpring":1302643.820209,"beamDamp":173.570129},
-          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
+          {"beamSpring":1302643.820209117,"beamDamp":173.570129275},
+          {"beamDeform":13800,"beamStrength":"FLT_MAX"},
           //r
           {"deformLimitExpansion":""},
           ["ex1r","ex2r", {"isExhaust":"mainEngine", "deformLimitExpansion":1.1}],
@@ -955,7 +951,7 @@
           ["ex5l","ex5ll"],
 
           //r
-          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
+          {"beamDeform":3600,"beamStrength":"FLT_MAX"},
           ["ex1r","ex3r"],
           ["ex1rr","ex3r"],
           ["ex2r","ex4r", {"isExhaust":"mainEngine", "deformLimitExpansion":1.1}],
@@ -999,7 +995,7 @@
           ["ex6ll", "ex9r"],
 
           //crossover
-          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
+          {"beamDeform":3600,"beamStrength":"FLT_MAX"},
           //["ex5rr","ex5ll"],
           ["ex5r","ex5ll"],
           ["ex5l","ex5rr"],
@@ -1013,8 +1009,8 @@
           ["ex5l", "ex5r"],
 
           //flexbody node
-          {"beamSpring":1302643.820209,"beamDamp":86.785065},
-          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
+          {"beamSpring":1302643.820209117,"beamDamp":86.785064638},
+          {"beamDeform":2500,"beamStrength":"FLT_MAX"},
           //["ex1rr","ex9r"],
           //["ex1r","ex9r"],
           ["ex2rr","ex9r"],
@@ -1029,8 +1025,8 @@
           ["ex9r", "ex5rr"],
 
           //attach
-          {"beamSpring":1302643.820209,"beamDamp":130.177597},
-          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
+          {"beamSpring":1302643.820209117,"beamDamp":130.177596956},
+          {"beamDeform":25000,"beamStrength":75000},
           //r
           {"breakGroup":"exhaust_a_R"},
           ["ex1r","exm1r", {"isExhaust":"mainEngine"}],
@@ -1045,13 +1041,13 @@
           ["ex2r","f1r"],
           ["ex2r","f1l"],
 
-          {"beamSpring":87652.915284,"beamDamp":130.177597},
+          {"beamSpring":87652.915283891,"beamDamp":130.177596956},
           //{"breakGroup":"exhaust_d_R"},
           ["ex1r","f1r"],
           ["ex1rr","f1r"],
           ["ex2r","f2l"],
 
-          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
+          {"beamDeform":3800,"beamStrength":32000},
           {"breakGroup":"exhaust_b_R"},
           ["ex2r","f2r"],
           ["ex2r","f3r"],
@@ -1059,7 +1055,7 @@
           ["ex7r","f2r"],
           ["ex7r","f3r"],
 
-          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
+          {"beamDeform":3800,"beamStrength":32000},
           {"breakGroup":"exhaust_c_R"},
           ["ex3r","f4r"],
           ["ex8r","f4r"],
@@ -1069,12 +1065,12 @@
           ["ex5r","r2rr"],
 
           {"breakGroup":"exhausttip_R"},
-          ["ex6r","q13r", {"beamSpring":286911.423692,"beamDamp":104.142078}],
-          ["ex8r","q13r", {"beamSpring":286911.423692,"beamDamp":104.142078}],
+          ["ex6r","q13r", {"beamSpring":286911.423691628,"beamDamp":104.142077565}],
+          ["ex8r","q13r", {"beamSpring":286911.423691628,"beamDamp":104.142077565}],
           {"breakGroup":""},
 
           //attach
-          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
+          {"beamDeform":3800,"beamStrength":32000},
           //l
           {"breakGroup":"exhaust_a_L"},
           ["ex8l","f4l"],
@@ -1082,14 +1078,14 @@
           ["ex5l","r2ll"],
 
           {"breakGroup":"exhausttip_l"},
-          ["ex6l","q13l", {"beamSpring":286911.423692,"beamDamp":104.142078}],
-          ["ex8l","q13l", {"beamSpring":286911.423692,"beamDamp":104.142078}],
+          ["ex6l","q13l", {"beamSpring":286911.423691628,"beamDamp":104.142077565}],
+          ["ex8l","q13l", {"beamSpring":286911.423691628,"beamDamp":104.142077565}],
           {"breakGroup":""},
 
           //support beams
           {"beamPrecompression":1, "beamType":"|SUPPORT", "beamLongBound":4, "beamShortBound":0},
-          {"beamSpring":868718.497022,"beamDamp":8.678506},
-          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
+          {"beamSpring":868718.497021537,"beamDamp":8.678506464},
+          {"beamDeform":20800,"beamStrength":151000},
           ["ex5rr","r5"],
           ["ex5ll","r5"],
 
@@ -1190,9 +1186,8 @@
 
     "beams": [
         ["id1:", "id2:"],
-        {"beamStrength":"FLT_MAX","beamDeform":1000000000000000},
-        {"beamSpring":434793.173834,"beamDamp":173.570129},
-        {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
+        {"beamSpring":434793.173833956,"beamDamp":173.570129275},
+        {"beamDeform":8000,"beamStrength":"FLT_MAX"},
         {"beamPrecompression":1, "beamType":"|NORMAL", "beamLongBound":1, "beamShortBound":1},
         //main shape
         {"deformLimitExpansion":""},
@@ -1204,7 +1199,7 @@
         ["exh10","exh7", {"isExhaust":"mainEngine", "deformLimitExpansion":1.1}],
 
         //lengthwise rigids
-        {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
+        {"beamDeform":6000,"beamStrength":"FLT_MAX"},
         ["exh10","exh9"],
         ["exh3","exh1"],
         ["exh7","exh6"],
@@ -1222,7 +1217,7 @@
         ["exh8", "exh5"],
 
         //rigidifiers
-        {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
+        {"beamDeform":2000,"beamStrength":"FLT_MAX"},
         ["exh2","exh1"],
         ["exh2","exh3"],
         ["exh6","exh2"],
@@ -1248,8 +1243,8 @@
         //connecting beams
         //front
         {"breakGroup":"exhaust_a"},
-        {"beamSpring":868718.497022,"beamDamp":86.785065},
-        {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
+        {"beamSpring":868718.497021537,"beamDamp":86.785064638},
+        {"beamDeform":12000,"beamStrength":30000},
         ["exh0","e2l"],
         ["exh0","exm1r", {"isExhaust":"mainEngine", "deformLimitExpansion":1.1}],
         ["exh0","e3l"],
@@ -1262,8 +1257,8 @@
         ["exh1","e4l"],
         ["exh1","tra1", {"optional":true}],
 
-        {"beamSpring":52071.038783,"beamDamp":86.785065},
-        {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
+        {"beamSpring":52071.03878251,"beamDamp":86.785064638},
+        {"beamDeform":2500,"beamStrength":11000},
         ["exh1", "e1r"],
         ["e1r", "exh0"],
         ["e1r", "exh2"],
@@ -1283,7 +1278,7 @@
         ["exh6","f9l"],
 
         //rear
-        {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
+        {"beamDeform":2800,"beamStrength":13000},
         {"breakGroup":"exhaust_c"},
         ["exh7","r2ll"],
         ["exh7","r3ll"],
@@ -1294,7 +1289,7 @@
         ["exh8","r3ll"],
         ["exh8","r5ll"],
 
-        {"beamSpring":4773.178555,"beamDamp":216.962662},
+        {"beamSpring":4773.178555063,"beamDamp":216.962661594},
         {"breakGroupType":1},
         //["exh10","r7ll"],
         //["exh10","r4ll"],
@@ -1303,8 +1298,8 @@
 
         //support beams
         {"beamPrecompression":1, "beamType":"|SUPPORT", "beamLongBound":4, "beamShortBound":0},
-        {"beamSpring":434793.173834,"beamDamp":43.392532},
-        {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
+        {"beamSpring":434793.173833956,"beamDamp":43.392532319},
+        {"beamDeform":20000,"beamStrength":75000},
         {"beamPrecompression":0.85},
         ["exh7","r2"],
         ["exh8","r3"],

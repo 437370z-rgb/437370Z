@@ -23,10 +23,9 @@
     ],
     "beams": [
           ["id1:", "id2:"],
-          {"beamStrength":"FLT_MAX","beamDeform":1000000000000000},
           {"beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
-          {"beamSpring":1129073.690934,"beamDamp":43.392532},
-          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
+          {"beamSpring":1129073.690934085,"beamDamp":43.392532319},
+          {"beamDeform":180000,"beamStrength":"FLT_MAX"},
           ["rc1","rf3r"],
           ["rc1","rf3l"],
           ["rc1","f3rr"],

@@ -65,11 +65,10 @@
     ],
     "beams": [
           ["id1:", "id2:"],
-          {"beamStrength":"FLT_MAX","beamDeform":1000000000000000},
           //--taillight--
           {"beamPrecompression":1, "beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
-          {"beamSpring":608363.303109,"beamDamp":17.357013},
-          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
+          {"beamSpring":608363.303108988,"beamDamp":17.357012928},
+          {"beamDeform":10000,"beamStrength":60000},
           //taillight main shape
           {"deformGroup":"taillightglass_R_break", "deformationTriggerRatio":0.01},
           //r
@@ -89,8 +88,8 @@
 
           //attach
           {"deformLimitExpansion":""},
-          {"beamSpring":695148.367747,"beamDamp":17.357013},
-          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
+          {"beamSpring":695148.367746504,"beamDamp":17.357012928},
+          {"beamDeform":4000,"beamStrength":12000},
           //r
           {"breakGroup":"taillight_a_R"},
           ["tl2r","q5r"],
@@ -108,14 +107,14 @@
           ["tl3r","q13r"],
           ["tl2r","q6r"],
           ["tl3r", "q12r"],
-          ["tl3r", "r6rr", {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"}],
+          ["tl3r", "r6rr", {"beamDeform":2000,"beamStrength":22000}],
           {"breakGroup":""},
           {"deformGroup":""},
 
           //taillight support beams
           {"beamType":"|SUPPORT", "beamLongBound":4},
-          {"beamSpring":348008.109196,"beamDamp":17.357013},
-          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
+          {"beamSpring":348008.10919644,"beamDamp":17.357012928},
+          {"beamDeform":5000,"beamStrength":330000},
           ["tl2r","q10r"],
           ["tl4r","q10r"],
           ["tl2r","q4r"],
@@ -200,11 +199,10 @@
     ],
     "beams": [
           ["id1:", "id2:"],
-          {"beamStrength":"FLT_MAX","beamDeform":1000000000000000},
           //--taillight--
           {"beamPrecompression":1, "beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
-          {"beamSpring":608363.303109,"beamDamp":17.357013},
-          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
+          {"beamSpring":608363.303108988,"beamDamp":17.357012928},
+          {"beamDeform":10000,"beamStrength":60000},
           //taillight main shape
           {"deformLimitExpansion":1.1},
           {"deformGroup":"taillightglass_L_break", "deformationTriggerRatio":0.01},
@@ -224,8 +222,8 @@
 
           //attach
           {"deformLimitExpansion":""},
-          {"beamSpring":695148.367747,"beamDamp":17.357013},
-          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
+          {"beamSpring":695148.367746504,"beamDamp":17.357012928},
+          {"beamDeform":4000,"beamStrength":12000},
           //l
           {"breakGroup":"taillight_a_L"},
           ["tl2l","q5l"],
@@ -244,14 +242,14 @@
           ["tl3l","q13l"],
           ["tl2l","q6l"],
           ["tl3l", "q12l"],
-          ["tl3l", "r6ll", {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"}],
+          ["tl3l", "r6ll", {"beamDeform":2000,"beamStrength":22000}],
           {"breakGroup":""},
           {"deformGroup":""},
 
           //taillight support beams
           {"beamType":"|SUPPORT", "beamLongBound":4},
-          {"beamSpring":348008.109196,"beamDamp":17.357013},
-          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
+          {"beamSpring":348008.10919644,"beamDamp":17.357012928},
+          {"beamDeform":5000,"beamStrength":330000},
           ["tl2l","q10l"],
           ["tl4l","q10l"],
           ["tl2l","q4l"],

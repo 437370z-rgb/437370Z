@@ -63,17 +63,16 @@
          {"nodeMaterial":"|NM_METAL"},
          {"frictionCoef":0.5},
          {"group":"n370z_transmission"},
-         {"nodeWeight":28.639071330},
+         {"nodeWeight":28.63907133},
          ["tra1", 0.0, -0.36, 0.375],
          {"group":""},
     ],
     "beams": [
           ["id1:", "id2:"],
-          {"beamStrength":"FLT_MAX","beamDeform":1000000000000000},
           //--TRANSMISSION CONE--
           {"beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
-          {"beamSpring":13018627.546274,"beamDamp":433.925323},
-          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
+          {"beamSpring":13018627.546273798,"beamDamp":433.925323188},
+          {"beamDeform":250000,"beamStrength":"FLT_MAX"},
           ["tra1","e1r"],
           ["tra1","e1l"],
           ["tra1","e3r"],
@@ -154,11 +153,10 @@
     ],
     "beams": [
           ["id1:", "id2:"],
-          {"beamStrength":"FLT_MAX","beamDeform":1000000000000000},
           //--TRANSMISSION CONE--
           {"beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
-          {"beamSpring":13018627.546274,"beamDamp":433.925323},
-          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
+          {"beamSpring":13018627.546273798,"beamDamp":433.925323188},
+          {"beamDeform":250000,"beamStrength":"FLT_MAX"},
           ["tra1","e1r"],
           ["tra1","e1l"],
           ["tra1","e3r"],
@@ -256,11 +254,10 @@
     ],
     "beams": [
           ["id1:", "id2:"],
-          {"beamStrength":"FLT_MAX","beamDeform":1000000000000000},
           //--TRANSMISSION--
           {"beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
-          {"beamSpring":10415075.607148,"beamDamp":347.140259},
-          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
+          {"beamSpring":10415075.607148314,"beamDamp":347.14025855},
+          {"beamDeform":250000,"beamStrength":"FLT_MAX"},
           ["tra1l","e2r"],
           ["tra1l","e4r"],
           ["tra1l","e2l"],
@@ -353,10 +350,9 @@
   ],
   "beams": [
     ["id1:", "id2:"],
-    {"beamStrength":"FLT_MAX","beamDeform":1000000000000000},
     {"beamType": "|NORMAL", "beamLongBound": 1.0, "beamShortBound": 1.0},
-    {"beamSpring":15622179.485399, "beamDamp":520.710388},  // Увеличено с 12001000 и 400 — жёстче связь
-    {"beamDeform":1000000000000000, "beamStrength":"FLT_MAX"}, // Увеличено с 250000 — выше предел деформации
+    {"beamSpring":15622179.485399282, "beamDamp":520.710387825},  // Увеличено с 12001000 и 400 — жёстче связь
+    {"beamDeform": 300000, "beamStrength": "FLT_MAX"}, // Увеличено с 250000 — выше предел деформации
     ["tra1l","e2r"],
     ["tra1l","e4r"],
     ["tra1l","e2l"],
@@ -439,11 +435,10 @@
     ],
     "beams": [
           ["id1:", "id2:"],
-          {"beamStrength":"FLT_MAX","beamDeform":1000000000000000},
           //--TRANSMISSION CONE--
           {"beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
-          {"beamSpring":13018627.546274,"beamDamp":433.925323},
-          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
+          {"beamSpring":13018627.546273798,"beamDamp":433.925323188},
+          {"beamDeform":250000,"beamStrength":"FLT_MAX"},
           ["tra1","e1r"],
           ["tra1","e1l"],
           ["tra1","e3r"],
@@ -515,11 +510,10 @@
     ],
     "beams": [
           ["id1:", "id2:"],
-          {"beamStrength":"FLT_MAX","beamDeform":1000000000000000},
           //--TRANSMISSION CONE--
           {"beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
-          {"beamSpring":13018627.546274,"beamDamp":433.925323},
-          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
+          {"beamSpring":13018627.546273798,"beamDamp":433.925323188},
+          {"beamDeform":250000,"beamStrength":"FLT_MAX"},
           ["tra1","e1r"],
           ["tra1","e1l"],
           ["tra1","e3r"],
@@ -604,10 +598,9 @@
     ],
     "beams": [
           ["id1:", "id2:"],
-          {"beamStrength":"FLT_MAX","beamDeform":1000000000000000},
           {"beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
-          {"beamSpring":1302296.679951,"beamDamp":52.071039},
-          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
+          {"beamSpring":1302296.679950567,"beamDamp":52.071038783},
+          {"beamDeform":30000,"beamStrength":"FLT_MAX"},
           ["tcase","e1r"],
           ["tcase","e3r"],
           ["tcase","e1l"],

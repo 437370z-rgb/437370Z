@@ -42,7 +42,7 @@
          //rigidifier
          {"selfCollision":false},
          {"collision":false},
-         {"nodeWeight":1.301775970},
+         {"nodeWeight":1.30177597},
          //{"group":""},
          ["d14r", -0.70000, -0.30000, 0.65000],
          ["d15r", -0.72500, 0.50000, 0.70000],
@@ -50,11 +50,10 @@
     ],
     "beams": [
           ["id1:", "id2:"],
-          {"beamStrength":"FLT_MAX","beamDeform":1000000000000000},
           //--DOORS--
           {"beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
-          {"beamSpring":1302643.820209,"beamDamp":130.177597},
-          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
+          {"beamSpring":1302643.820209117,"beamDamp":130.177596956},
+          {"beamDeform":38000,"beamStrength":"FLT_MAX"},
           //door main shape
           {"deformLimitExpansion":1.1},
           ["d1r","d2r"],
@@ -73,7 +72,7 @@
 
           //surficial crossing
           {"deformLimitExpansion":""},
-          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
+          {"beamDeform":7500,"beamStrength":"FLT_MAX"},
           ["d1r","d5r"],
           ["d2r","d4r"],
           ["d2r","d6r"],
@@ -84,8 +83,8 @@
           ["d6r","d8r"],
 
           //corner rigids
-          {"beamSpring":868718.497022,"beamDamp":104.142078},
-          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
+          {"beamSpring":868718.497021537,"beamDamp":104.142077565},
+          {"beamDeform":5500,"beamStrength":"FLT_MAX"},
           ["d1r","d7r"],
           ["d2r","d8r"],
           ["d3r","d9r"],
@@ -98,8 +97,8 @@
 
           //rigidifier
           {"deformGroup":"doorglass_R_break","deformationTriggerRatio":0.05},
-          {"beamSpring":868718.497022,"beamDamp":130.177597},
-          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
+          {"beamSpring":868718.497021537,"beamDamp":130.177596956},
+          {"beamDeform":2000,"beamStrength":"FLT_MAX"},
           ["d1r","d14r"],
           ["d2r","d14r"],
           ["d3r","d14r"],
@@ -125,8 +124,8 @@
 
           //door hinge
           {"disableTriangleBreaking":true},
-          {"beamSpring":1302643.820209,"beamDamp":130.177597},
-          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
+          {"beamSpring":1302643.820209117,"beamDamp":130.177596956},
+          {"beamDeform":33000,"beamStrength":93000},
           {"breakGroup":"doorhinge_a_R"},
           ["d1r","f1rr"],
           ["d1r","f6rr"],
@@ -145,8 +144,8 @@
           {"breakGroup":""},
 
           //--LATCH--
-          {"beamSpring":1736569.143397,"beamDamp":104.142078},
-          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
+          {"beamSpring":1736569.143396698,"beamDamp":104.142077565},
+          {"beamDeform":25000,"beamStrength":50000},
           {"breakGroup":"doorlatch_R"},
           ["d14r","f8r"],
           ["d6r","f8r"],
@@ -157,8 +156,8 @@
           {"breakGroup":""},
 
           //damping
-          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
-          {"beamSpring":0,"beamDamp":15.187386},
+          {"beamDeform":27600,"beamStrength":225000},
+          {"beamSpring":0,"beamDamp":15.187386312},
           {"breakGroup":"doorhinge_a_R"},
           ["d3r","f3r"],
           {"breakGroup":"doorhinge_b_R"},
@@ -167,8 +166,8 @@
 
           //door support beams
           {"beamType":"|SUPPORT","beamLongBound":6},
-          {"beamSpring":868718.497022,"beamDamp":52.071039},
-          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
+          {"beamSpring":868718.497021537,"beamDamp":52.071038783},
+          {"beamDeform":10000,"beamStrength":200000},
           ["d7r","f14rr"],
           ["d7r","f14r"],
 
@@ -296,11 +295,10 @@
     ],
     "beams": [
           ["id1:", "id2:"],
-          {"beamStrength":"FLT_MAX","beamDeform":1000000000000000},
           //--DOORS--
           {"beamPrecompression":1, "beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
-          {"beamSpring":1302643.820209,"beamDamp":130.177597},
-          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
+          {"beamSpring":1302643.820209117,"beamDamp":130.177596956},
+          {"beamDeform":38000,"beamStrength":"FLT_MAX"},
           //door main shape
           {"deformLimitExpansion":1.1},
           ["d1l","d2l"],
@@ -319,7 +317,7 @@
 
           //surficial crossing
           {"deformLimitExpansion":""},
-          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
+          {"beamDeform":7500,"beamStrength":"FLT_MAX"},
           ["d1l","d5l"],
           ["d2l","d4l"],
           ["d2l","d6l"],
@@ -330,8 +328,8 @@
           ["d6l","d8l"],
 
           //corner rigids
-          {"beamSpring":1042288.626297,"beamDamp":104.142078},
-          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
+          {"beamSpring":1042288.626296569,"beamDamp":104.142077565},
+          {"beamDeform":5500,"beamStrength":"FLT_MAX"},
           ["d1l","d7l"],
           ["d2l","d8l"],
           ["d3l","d9l"],
@@ -344,8 +342,8 @@
 
           //rigidifier
           {"deformGroup":"doorglass_L_break","deformationTriggerRatio":0.05},
-          {"beamSpring":868718.497022,"beamDamp":130.177597},
-          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
+          {"beamSpring":868718.497021537,"beamDamp":130.177596956},
+          {"beamDeform":2000,"beamStrength":"FLT_MAX"},
           ["d1l","d14l"],
           ["d2l","d14l"],
           ["d3l","d14l"],
@@ -371,8 +369,8 @@
 
           //door hinge
           {"disableTriangleBreaking":true},
-          {"beamSpring":1302643.820209,"beamDamp":130.177597},
-          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
+          {"beamSpring":1302643.820209117,"beamDamp":130.177596956},
+          {"beamDeform":33000,"beamStrength":93000},
           {"breakGroup":"doorhinge_a_L"},
           ["d1l","f1ll"],
           ["d1l","f6ll"],
@@ -391,8 +389,8 @@
           {"breakGroup":""},
 
           //--LATCH--
-          {"beamSpring":1736569.143397,"beamDamp":104.142078},
-          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
+          {"beamSpring":1736569.143396698,"beamDamp":104.142077565},
+          {"beamDeform":25000,"beamStrength":50000},
           {"breakGroup":"doorlatch_L"},
           ["d14l","f8l"],
           ["d6l","f8l"],
@@ -403,8 +401,8 @@
           {"breakGroup":""},
 
           //damping
-          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
-          {"beamSpring":0,"beamDamp":15.187386},
+          {"beamDeform":27600,"beamStrength":225000},
+          {"beamSpring":0,"beamDamp":15.187386312},
           {"breakGroup":"doorhinge_a_L"},
           ["d3l","f3l"],
           {"breakGroup":"doorhinge_b_L"},
@@ -413,8 +411,8 @@
 
           //door support beams
           {"beamType":"|SUPPORT","beamLongBound":6},
-          {"beamSpring":868718.497022,"beamDamp":52.071039},
-          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
+          {"beamSpring":868718.497021537,"beamDamp":52.071038783},
+          {"beamDeform":10000,"beamStrength":200000},
           ["d7l","f14ll"],
           ["d7l","f14l"],
 

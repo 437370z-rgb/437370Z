@@ -51,10 +51,9 @@
     ],
     "beams": [
           ["id1:", "id2:"],
-          {"beamStrength":"FLT_MAX","beamDeform":1000000000000000},
           {"beamPrecompression":1, "beamType":"|NORMAL", "beamLongBound":1, "beamShortBound":1},
-          {"beamSpring":174047.447131,"beamDamp":43.392532},
-          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
+          {"beamSpring":174047.447130539,"beamDamp":43.392532319},
+          {"beamDeform":"FLT_MAX","beamStrength":"FLT_MAX"},
           {"disableMeshBreaking":true,"disableTriangleBreaking":true},
           //connect fuel particles to tank
           {"breakGroupType":1},
@@ -103,8 +102,8 @@
           ["ft3r","f4r"],
 
           {"breakGroupType":0},
-          {"beamSpring":867.850646,"beamDamp":17.357013},
-          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
+          {"beamSpring":867.850646375,"beamDamp":17.357012928},
+          {"beamDeform":"FLT_MAX","beamStrength":240},
           {"optional":true},
           ["f4l","f4r", {"name":"fuelTank","containerBeam": "fuelTank"}],
           ["f4l","r5"],
@@ -167,10 +166,9 @@
     ],
     "beams": [
           ["id1:", "id2:"],
-          {"beamStrength":"FLT_MAX","beamDeform":1000000000000000},
           {"beamPrecompression":1, "beamType":"|NORMAL", "beamLongBound":1, "beamShortBound":1},
-          {"beamSpring":174047.447131,"beamDamp":43.392532},
-          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
+          {"beamSpring":174047.447130539,"beamDamp":43.392532319},
+          {"beamDeform":"FLT_MAX","beamStrength":"FLT_MAX"},
           {"disableMeshBreaking":true,"disableTriangleBreaking":true},
           //connect fuel particles to tank
           {"breakGroupType":1},
@@ -219,8 +217,8 @@
           ["ft3r","f4r"],
 
           {"breakGroupType":0},
-          {"beamSpring":867.850646,"beamDamp":17.357013},
-          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
+          {"beamSpring":867.850646375,"beamDamp":17.357012928},
+          {"beamDeform":"FLT_MAX","beamStrength":240},
           {"optional":true},
           ["f4l","f4r", {"name":"fuelTank","containerBeam": "fuelTank"}],
           ["f4l","r5"],

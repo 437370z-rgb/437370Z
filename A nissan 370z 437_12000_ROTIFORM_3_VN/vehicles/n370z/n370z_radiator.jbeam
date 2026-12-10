@@ -38,10 +38,9 @@
     ],
     "beams": [
         ["id1:", "id2:"],
-        {"beamStrength":"FLT_MAX","beamDeform":1000000000000000},
         {"beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
-        {"beamSpring":867850.646375,"beamDamp":130.177597},
-        {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
+        {"beamSpring":867850.646375161,"beamDamp":130.177596956},
+        {"beamDeform":7500,"beamStrength":"FLT_MAX"},
         {"deformGroup":"radiator_damage","deformationTriggerRatio":0.05},
         //radiator
         {"deformLimitExpansion":""},
@@ -61,8 +60,8 @@
         ["rad2", "f11ll"],
         ["rad2", "f13ll"],
         //to Engine
-        {"beamSpring":12149.909049,"beamDamp":260.355194},
-        {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
+        {"beamSpring":12149.909049252,"beamDamp":260.355193913},
+        {"beamDeform":1450,"beamStrength":3600},
         {"optional":true},
         //duplicate beams for better flexbody breaking
         ["rad1","e4r"],
@@ -115,10 +114,9 @@
     ],
     "beams": [
         ["id1:", "id2:"],
-        {"beamStrength":"FLT_MAX","beamDeform":1000000000000000},
         {"beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
-        {"beamSpring":867850.646375,"beamDamp":130.177597},
-        {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
+        {"beamSpring":867850.646375161,"beamDamp":130.177596956},
+        {"beamDeform":7500,"beamStrength":"FLT_MAX"},
         {"deformGroup":"radiator_damage","deformationTriggerRatio":0.05},
         //radiator
         {"deformLimitExpansion":""},
@@ -138,8 +136,8 @@
         ["rad2", "f11ll"],
         ["rad2", "f13ll"],
         //to Engine
-        {"beamSpring":12149.909049,"beamDamp":260.355194},
-        {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
+        {"beamSpring":12149.909049252,"beamDamp":260.355193913},
+        {"beamDeform":1450,"beamStrength":3600},
         {"optional":true},
         //duplicate beams for better flexbody breaking
         ["rad1","e4r"],
@@ -192,10 +190,9 @@
     ],
     "beams": [
         ["id1:", "id2:"],
-        {"beamStrength":"FLT_MAX","beamDeform":1000000000000000},
         {"beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
-        {"beamSpring":867850.646375,"beamDamp":130.177597},
-        {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
+        {"beamSpring":867850.646375161,"beamDamp":130.177596956},
+        {"beamDeform":7500,"beamStrength":"FLT_MAX"},
         {"deformGroup":"radiator_damage","deformationTriggerRatio":0.05},
         //radiator
         {"deformLimitExpansion":""},
@@ -215,8 +212,8 @@
         ["rad2", "f11ll"],
         ["rad2", "f13ll"],
         //to Engine
-        {"beamSpring":12149.909049,"beamDamp":260.355194},
-        {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
+        {"beamSpring":12149.909049252,"beamDamp":260.355193913},
+        {"beamDeform":1450,"beamStrength":3600},
         {"optional":true},
         //duplicate beams for better flexbody breaking
         ["rad1","e4r"],
@@ -269,10 +266,9 @@
     ],
     "beams": [
         ["id1:", "id2:"],
-        {"beamStrength":"FLT_MAX","beamDeform":1000000000000000},
         {"beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
-        {"beamSpring":867850.646375,"beamDamp":130.177597},
-        {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
+        {"beamSpring":867850.646375161,"beamDamp":130.177596956},
+        {"beamDeform":7500,"beamStrength":"FLT_MAX"},
         {"deformGroup":"radiator_damage","deformationTriggerRatio":0.05},
         //radiator
         {"deformLimitExpansion":""},
@@ -292,8 +288,8 @@
         ["rad2", "f11ll"],
         ["rad2", "f13ll"],
         //to Engine
-        {"beamSpring":12149.909049,"beamDamp":260.355194},
-        {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
+        {"beamSpring":12149.909049252,"beamDamp":260.355193913},
+        {"beamDeform":1450,"beamStrength":3600},
         {"optional":true},
         //duplicate beams for better flexbody breaking
         ["rad1","e4r"],

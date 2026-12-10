@@ -34,11 +34,10 @@
     ],
     "beams": [
           ["id1:", "id2:"],
-          {"beamStrength":"FLT_MAX","beamDeform":1000000000000000},
           //differential node
           {"beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
-          {"beamSpring":4166203.812989,"beamDamp":119.763389},
-          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
+          {"beamSpring":4166203.8129886,"beamDamp":119.7633892},
+          {"beamDeform":27000,"beamStrength":"FLT_MAX"},
           //["rdiff","r2"],
           ["rdiff","rx1"],
           ["rdiff","r1"],
@@ -52,8 +51,8 @@
           ["rdiff","rx5l"],
           //halfshafts
           {"beamPrecompression":1, "beamType":"|BOUNDED", "beamLongBound":0.02, "beamShortBound":0.02},
-          {"beamSpring":0,"beamDamp":0,"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
-          {"beamLimitSpring":6509747.69846,"beamLimitDamp":199.605649},
+          {"beamSpring":0,"beamDamp":0,"beamDeform":3600,"beamStrength":9500},
+          {"beamLimitSpring":6509747.698460086,"beamLimitDamp":199.605648666},
           {"breakGroupType":1},
           {"optional":true},
           {"breakGroup":"wheel_RR"},
@@ -101,11 +100,10 @@
     ],
     "beams": [
           ["id1:", "id2:"],
-          {"beamStrength":"FLT_MAX","beamDeform":1000000000000000},
           //differential node
           {"beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
-          {"beamSpring":4166203.812989,"beamDamp":119.763389},
-          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
+          {"beamSpring":4166203.8129886,"beamDamp":119.7633892},
+          {"beamDeform":27000,"beamStrength":"FLT_MAX"},
           //["rdiff","r2"],
           ["rdiff","rx1"],
           ["rdiff","r1"],
@@ -119,8 +117,8 @@
           ["rdiff","rx5l"],
           //halfshafts
           {"beamPrecompression":1, "beamType":"|BOUNDED", "beamLongBound":0.02, "beamShortBound":0.02},
-          {"beamSpring":0,"beamDamp":0,"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
-          {"beamLimitSpring":6509747.69846,"beamLimitDamp":199.605649},
+          {"beamSpring":0,"beamDamp":0,"beamDeform":3600,"beamStrength":9500},
+          {"beamLimitSpring":6509747.698460086,"beamLimitDamp":199.605648666},
           {"breakGroupType":1},
           {"optional":true},
           {"breakGroup":"wheel_RR"},
@@ -173,11 +171,10 @@
     ],
     "beams": [
           ["id1:", "id2:"],
-          {"beamStrength":"FLT_MAX","beamDeform":1000000000000000},
           //differential node
           {"beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
-          {"beamSpring":4166203.812989,"beamDamp":119.763389},
-          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
+          {"beamSpring":4166203.8129886,"beamDamp":119.7633892},
+          {"beamDeform":27000,"beamStrength":"FLT_MAX"},
           //["rdiff","r2"],
           ["rdiff","rx1"],
           ["rdiff","r1"],
@@ -191,8 +188,8 @@
           ["rdiff","rx5l"],
           //halfshafts
           {"beamPrecompression":1, "beamType":"|BOUNDED", "beamLongBound":0.02, "beamShortBound":0.02},
-          {"beamSpring":0,"beamDamp":0,"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
-          {"beamLimitSpring":6509747.69846,"beamLimitDamp":199.605649},
+          {"beamSpring":0,"beamDamp":0,"beamDeform":3600,"beamStrength":9500},
+          {"beamLimitSpring":6509747.698460086,"beamLimitDamp":199.605648666},
           {"breakGroupType":1},
           {"optional":true},
           {"breakGroup":"wheel_RR"},
@@ -247,11 +244,10 @@
     ],
     "beams": [
           ["id1:", "id2:"],
-          {"beamStrength":"FLT_MAX","beamDeform":1000000000000000},
           //differential node
           {"beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
-          {"beamSpring":4166203.812989,"beamDamp":119.763389},
-          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
+          {"beamSpring":4166203.8129886,"beamDamp":119.7633892},
+          {"beamDeform":27000,"beamStrength":"FLT_MAX"},
           //["rdiff","r2"],
           ["rdiff","rx1"],
           ["rdiff","r1"],
@@ -265,8 +261,8 @@
           ["rdiff","rx5l"],
           //halfshafts
           {"beamPrecompression":1, "beamType":"|BOUNDED", "beamLongBound":0.02, "beamShortBound":0.02},
-          {"beamSpring":0,"beamDamp":0,"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
-          {"beamLimitSpring":6509747.69846,"beamLimitDamp":199.605649},
+          {"beamSpring":0,"beamDamp":0,"beamDeform":3600,"beamStrength":9500},
+          {"beamLimitSpring":6509747.698460086,"beamLimitDamp":199.605648666},
           {"breakGroupType":1},
           {"optional":true},
           {"breakGroup":"wheel_RR"},
@@ -345,11 +341,10 @@
     ],
     "beams": [
           ["id1:", "id2:"],
-          {"beamStrength":"FLT_MAX","beamDeform":1000000000000000},
           //rear driveshaft
           {"beamPrecompression":1, "beamType":"|BOUNDED", "beamLongBound":0.01, "beamShortBound":0.01},
-          {"beamSpring":0,"beamDamp":0,"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
-          {"beamLimitSpring":8679374.314398,"beamLimitDamp":216.962662},
+          {"beamSpring":0,"beamDamp":0,"beamDeform":1500,"beamStrength":350000000},
+          {"beamLimitSpring":8679374.314397991,"beamLimitDamp":216.962661594},
           ["rdiff","tra1", {"name":"driveshaft","breakGroup":"driveshaft","optional":true,"deformGroup":"driveshaft"}],
           {"beamPrecompression":1, "beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
     ],

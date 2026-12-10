@@ -203,10 +203,9 @@
     ],
     "beams": [
           ["id1:", "id2:"],
-          {"beamStrength":"FLT_MAX","beamDeform":1000000000000000},
           {"beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
-          {"beamSpring":17357880.77815,"beamDamp":433.925323},
-          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
+          {"beamSpring":17357880.778149605,"beamDamp":433.925323188},
+          {"beamDeform":250000,"beamStrength":"FLT_MAX"},
           //engine
           {"deformGroup":"mainEngine", "deformationTriggerRatio":0.001}
           ["e1r","e1l"],
@@ -247,8 +246,8 @@
           {"breakGroup":""},
 
           //radhose and intake breaking beams
-          {"beamSpring":3471.402586,"beamDamp":17.357013},
-          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
+          {"beamSpring":3471.402585501,"beamDamp":17.357012928},
+          {"beamDeform":1000,"beamStrength":2000},
           {"deformGroup":"radtube_break","deformationTriggerRatio":0.01},
           ["f15", "e4l"],
           ["f15r", "e4l"],
@@ -259,8 +258,8 @@
           {"deformGroup":""},
 
           //engine mount nodes
-          {"beamSpring":2950692.197676,"beamDamp":130.177597},
-          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
+          {"beamSpring":2950692.197675549,"beamDamp":130.177596956},
+          {"beamDeform":90000,"beamStrength":"FLT_MAX"},
           ["em1r","e3l"],
           ["em1r","e3r"],
           ["em1r","e4l"],
