@@ -60,7 +60,6 @@
     ],
 	"nodes": [
          ["id", "posX", "posY", "posZ"],
-         {"nodeWeight":21.696266159},
          //--TRUNK--
          {"nodeMaterial":"|NM_PLASTIC"},
          {"frictionCoef":0.5},
@@ -114,7 +113,6 @@
          {"group":""},
          ["wing0", 0, 1.75, 1.1],
          {"group":""},
-    {"nodeWeight":25},
     ],
     "beams": [
           ["id1:", "id2:"],
@@ -439,7 +437,6 @@
     ],
 	"nodes": [
          ["id", "posX", "posY", "posZ"],
-         {"nodeWeight":21.696266159},
          //--TRUNK--
          {"nodeMaterial":"|NM_PLASTIC"},
          {"frictionCoef":0.5},
@@ -493,7 +490,6 @@
          {"group":""},
          ["wing0", 0, 1.75, 1.0],
          {"group":""},
-    {"nodeWeight":25},
     ],
     "beams": [
           ["id1:", "id2:"],
@@ -818,7 +814,6 @@
     ],
 	"nodes": [
          ["id", "posX", "posY", "posZ"],
-         {"nodeWeight":21.696266159},
          //--TRUNK--
          {"nodeMaterial":"|NM_PLASTIC"},
          {"frictionCoef":0.5},
@@ -872,7 +867,6 @@
          {"group":""},
          ["wing0", 0, 1.75, 1.0],
          {"group":""},
-    {"nodeWeight":25},
     ],
     "beams": [
           ["id1:", "id2:"],

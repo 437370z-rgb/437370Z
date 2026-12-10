@@ -40,7 +40,6 @@
     ],
     "nodes": [
          ["id", "posX", "posY", "posZ"],
-         {"nodeWeight":21.696266159},
          {"selfCollision":true},
          {"collision":true},
          {"frictionCoef":0.5},
@@ -51,7 +50,6 @@
          ["wi1", 0.00000, -0.49000, 1.10000, {"group":["n370z_windshield","gps"]}],
          {"group":""},
          {"nodeMaterial":"|NM_METAL"},
-    {"nodeWeight":25},
     ],
     "beams": [
           ["id1:", "id2:"],
@@ -156,7 +154,6 @@
     ],
     "nodes": [
          ["id", "posX", "posY", "posZ"],
-         {"nodeWeight":21.696266159},
          {"frictionCoef":0.5},
          {"nodeMaterial":"|NM_GLASS"},
          //right door glass
@@ -167,7 +164,6 @@
          ["d10r", -0.6900, 0.01017, 1.27985],
          ["d11r", -0.6900, 0.63000, 1.22000],
          {"group":""},
-    {"nodeWeight":25},
     ],
     "beams": [
           ["id1:", "id2:"],
@@ -228,7 +224,6 @@
     ],
     "nodes": [
          ["id", "posX", "posY", "posZ"],
-         {"nodeWeight":21.696266159},
          {"frictionCoef":0.5},
          {"nodeMaterial":"|NM_GLASS"},
          //left door glass
@@ -239,7 +234,6 @@
          ["d10l", 0.6900, 0.01017, 1.27985],
          ["d11l", 0.6900, 0.63000, 1.22000],
          {"group":""},
-    {"nodeWeight":25},
     ],
     "beams": [
           ["id1:", "id2:"],

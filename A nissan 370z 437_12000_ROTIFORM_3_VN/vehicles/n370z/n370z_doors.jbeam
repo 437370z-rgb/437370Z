@@ -20,7 +20,6 @@
     ],
     "nodes": [
          ["id", "posX", "posY", "posZ"],
-         {"nodeWeight":21.696266159},
          //--DOOR--
          {"nodeMaterial":"|NM_METAL"},
          {"frictionCoef":0.5},
@@ -48,7 +47,6 @@
          ["d14r", -0.70000, -0.30000, 0.65000],
          ["d15r", -0.72500, 0.50000, 0.70000],
          {"group":""},
-    {"nodeWeight":25},
     ],
     "beams": [
           ["id1:", "id2:"],
@@ -268,7 +266,6 @@
     ],
     "nodes": [
          ["id", "posX", "posY", "posZ"],
-         {"nodeWeight":21.696266159},
          //--DOOR--
          {"nodeMaterial":"|NM_METAL"},
          {"frictionCoef":0.5},
@@ -296,7 +293,6 @@
          ["d14l", 0.70000, -0.30000, 0.65000],
          ["d15l", 0.72500, 0.50000, 0.70000],
          {"group":""},
-    {"nodeWeight":25},
     ],
     "beams": [
           ["id1:", "id2:"],
@@ -508,7 +504,6 @@
     ],
     "nodes": [
          ["id", "posX", "posY", "posZ"],
-         {"nodeWeight":21.696266159},
          //--DOOR--
          {"nodeMaterial":"|NM_METAL"},
          {"frictionCoef":0.5},
@@ -520,7 +515,6 @@
          ["d14r",-0.7, -0.3, 0.65],
          ["d15r",-0.725, 0.5, 0.7],
          {"group":""},
-    {"nodeWeight":25},
     ],
 },
 "n370z_doorpanel_L": {
@@ -536,7 +530,6 @@
     ],
     "nodes": [
          ["id", "posX", "posY", "posZ"],
-         {"nodeWeight":21.696266159},
          //--DOOR--
          {"nodeMaterial":"|NM_METAL"},
          {"frictionCoef":0.5},
@@ -548,7 +541,6 @@
          ["d14l", 0.7, -0.3, 0.65],
          ["d15l", 0.725, 0.5, 0.7],
          {"group":""},
-    {"nodeWeight":25},
     ],
 },
 }

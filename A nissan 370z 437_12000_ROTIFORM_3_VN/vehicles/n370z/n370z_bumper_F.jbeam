@@ -16,7 +16,6 @@
     ],
     "nodes": [
          ["id", "posX", "posY", "posZ"],
-         {"nodeWeight":21.696266159},
          //--FRONT BUMPER--
          {"nodeWeight":0.433925323},
          {"frictionCoef":0.8},
@@ -58,7 +57,6 @@
          {"nodeWeight":0.694280517},
          ["fb7", 0.00000, -2.01000, 0.16500],
          {"group":""},
-    {"nodeWeight":25},
     ],
     "beams": [
           ["id1:", "id2:"],
@@ -531,7 +529,6 @@
     ],
     "nodes": [
          ["id", "posX", "posY", "posZ"],
-         {"nodeWeight":21.696266159},
          //--FRONT BUMPER--
          {"nodeWeight":0.433925323},
          {"frictionCoef":0.8},
@@ -573,7 +570,6 @@
          {"nodeWeight":0.694280517},
          ["fb7", 0.00000, -2.01000, 0.25500],
          {"group":""},
-    {"nodeWeight":25},
     ],
     "beams": [
           ["id1:", "id2:"],
@@ -1045,7 +1041,6 @@
     ],
     "nodes": [
          ["id", "posX", "posY", "posZ"],
-         {"nodeWeight":21.696266159},
          //--FRONT BUMPER--
          {"nodeWeight":0.433925323},
          {"frictionCoef":0.8},
@@ -1087,7 +1082,6 @@
          {"nodeWeight":0.694280517},
          ["fb7", 0.00000, -2.01000, 0.16500],
          {"group":""},
-    {"nodeWeight":25},
     ],
     "beams": [
           ["id1:", "id2:"],
@@ -1555,7 +1549,6 @@
     ],
     "nodes": [
          ["id", "posX", "posY", "posZ"],
-         {"nodeWeight":21.696266159},
          //--FRONT BUMPER--
          {"nodeWeight":0.433925323},
          {"frictionCoef":0.8},
@@ -1597,7 +1590,6 @@
          {"nodeWeight":0.694280517},
          ["fb7", 0.00000, -2.01000, 0.16500],
          {"group":""},
-    {"nodeWeight":25},
     ],
     "beams": [
           ["id1:", "id2:"],
@@ -2070,7 +2062,6 @@
     ],
     "nodes": [
          ["id", "posX", "posY", "posZ"],
-         {"nodeWeight":21.696266159},
          //--FRONT BUMPER--
          {"nodeWeight":0.433925323},
          {"frictionCoef":0.8},
@@ -2112,7 +2103,6 @@
          {"nodeWeight":0.694280517},
          ["fb7", 0.00000, -2.01000, 0.16500],
          {"group":""},
-    {"nodeWeight":25},
     ],
     "beams": [
           ["id1:", "id2:"],
@@ -2585,7 +2575,6 @@
     ],
     "nodes": [
          ["id", "posX", "posY", "posZ"],
-         {"nodeWeight":21.696266159},
          //--FRONT BUMPER--
          {"nodeWeight":0.433925323},
          {"frictionCoef":0.8},
@@ -2627,7 +2616,6 @@
          {"nodeWeight":0.694280517},
          ["fb7", 0.00000, -2.01000, 0.16500],
          {"group":""},
-    {"nodeWeight":25},
     ],
     "beams": [
           ["id1:", "id2:"],

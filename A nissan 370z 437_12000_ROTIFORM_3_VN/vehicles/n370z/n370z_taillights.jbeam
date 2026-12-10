@@ -47,7 +47,6 @@
     ],
     "nodes": [
          ["id", "posX", "posY", "posZ"],
-         {"nodeWeight":21.696266159},
          //--taillight--
          //right
          {"selfCollision":false},
@@ -63,7 +62,6 @@
          {"selfCollision":false},
          ["tl5r", -0.63827, 1.76141, 0.82298],
          {"group":""},
-    {"nodeWeight":25},
     ],
     "beams": [
           ["id1:", "id2:"],
@@ -184,7 +182,6 @@
     ],
     "nodes": [
          ["id", "posX", "posY", "posZ"],
-         {"nodeWeight":21.696266159},
          //--taillight--
          //left
          {"selfCollision":true},
@@ -200,7 +197,6 @@
          {"selfCollision":false},
          ["tl5l", 0.63827, 1.76141, 0.82298],
          {"group":""},
-    {"nodeWeight":25},
     ],
     "beams": [
           ["id1:", "id2:"],

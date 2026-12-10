@@ -13,7 +13,6 @@
     ],
     "nodes": [
          ["id", "posX", "posY", "posZ"],
-         {"nodeWeight":21.696266159},
          //--MIRROR--
          {"collision":true},
          {"selfCollision":true},
@@ -31,7 +30,6 @@
          {"group":""},
          ["mi6l", 0.87000, -0.23005, 0.96917],
          ["mi7l", 0.83000, -0.23005, 0.96917],
-    {"nodeWeight":25},
     ],
     "beams": [
           ["id1:", "id2:"],
@@ -142,7 +140,6 @@
     ],
     "nodes": [
          ["id", "posX", "posY", "posZ"],
-         {"nodeWeight":21.696266159},
          //--MIRROR--
          {"collision":true},
          {"selfCollision":true},
@@ -160,7 +157,6 @@
          {"group":""},
          ["mi6r", -0.87000, -0.23005, 0.96917],
          ["mi7r", -0.83000, -0.23005, 0.96917],
-    {"nodeWeight":25},
     ],
     "beams": [
           ["id1:", "id2:"],
@@ -273,7 +269,6 @@
     ],
     "nodes": [
          ["id", "posX", "posY", "posZ"],
-         {"nodeWeight":21.696266159},
          //--MIRROR--
          {"collision":true},
          {"selfCollision":true},
@@ -291,7 +286,6 @@
          {"group":""},
          ["mi6l", 0.87000, -0.23005, 0.96917],
          ["mi7l", 0.83000, -0.23005, 0.96917],
-    {"nodeWeight":25},
     ],
     "beams": [
           ["id1:", "id2:"],
@@ -404,7 +398,6 @@
     ],
     "nodes": [
          ["id", "posX", "posY", "posZ"],
-         {"nodeWeight":21.696266159},
          //--MIRROR--
          {"collision":true},
          {"selfCollision":true},
@@ -422,7 +415,6 @@
          {"group":""},
          ["mi6r", -0.87000, -0.23005, 0.96917],
          ["mi7r", -0.83000, -0.23005, 0.96917],
-    {"nodeWeight":25},
     ],
     "beams": [
           ["id1:", "id2:"],

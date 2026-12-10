@@ -33,7 +33,6 @@
     ],
     "nodes": [
       ["id", "posX", "posY", "posZ"],
-      {"nodeWeight":21.696266159},
       //--FRONT SUBFRAME--
       {"nodeMaterial": "|NM_METAL"},
       {"frictionCoef": 0.5},
@@ -91,7 +90,6 @@
       {"collision": false},
       {"selfCollision": false},
       {"group": ""}
-    {"nodeWeight":25},
     ],
     "rails": {
       "strut_FR": {"links:": ["fh1r", "fs1r"], "broken:": [], "looped": false, "capped": true},
@@ -706,7 +704,6 @@
     ],
     "nodes": [
       ["id", "posX", "posY", "posZ"],
-      {"nodeWeight":21.696266159},
       //anti-roll
       {"nodeMaterial": "|NM_METAL"},
       {"frictionCoef": 0.5},
@@ -718,7 +715,6 @@
       ["arbfr", -0.58, -1.25, 0.32],
       ["arbfl", 0.58, -1.25, 0.32],
       {"group": ""}
-    {"nodeWeight":25},
     ],
     "torsionbars": [
       ["id1:", "id2:", "id3:", "id4:"],
@@ -757,7 +753,6 @@
     ],
     "nodes": [
       ["id", "posX", "posY", "posZ"],
-      {"nodeWeight":21.696266159},
       //anti-roll
       {"nodeMaterial": "|NM_METAL"},
       {"frictionCoef": 0.5},
@@ -769,7 +764,6 @@
       ["arbfr", -0.58, -1.25, 0.32],
       ["arbfl", 0.58, -1.25, 0.32],
       {"group": ""}
-    {"nodeWeight":25},
     ],
     "torsionbars": [
       ["id1:", "id2:", "id3:", "id4:"],
@@ -808,7 +802,6 @@
     ],
     "nodes": [
       ["id", "posX", "posY", "posZ"],
-      {"nodeWeight":21.696266159},
       //anti-roll
       {"nodeMaterial": "|NM_METAL"},
       {"frictionCoef": 0.5},
@@ -820,7 +813,6 @@
       ["arbfr", -0.58, -1.29, 0.32],
       ["arbfl", 0.58, -1.29, 0.32],
       {"group": ""}
-    {"nodeWeight":25},
     ],
     "variables": [
       ["name", "type", "unit", "category", "default", "min", "max", "title", "description"],
@@ -876,7 +868,6 @@
     ],
     "nodes": [
       ["id", "posX", "posY", "posZ"],
-      {"nodeWeight":21.696266159},
       //--steering rod--
       {"selfCollision": false},
       {"collision": true},
@@ -887,7 +878,6 @@
       ["fh6r", -0.363, -1.391, 0.261],
       ["fh6l", 0.363, -1.391, 0.261],
       {"group": ""}
-    {"nodeWeight":25},
     ],
     "variables": [
       ["name", "type", "unit", "category", "default", "min", "max", "title", "description"],
@@ -965,7 +955,6 @@
     ],
     "nodes": [
       ["id", "posX", "posY", "posZ"],
-      {"nodeWeight":21.696266159},
       //--steering rod--
       {"selfCollision": false},
       {"collision": true},
@@ -976,7 +965,6 @@
       ["fh6r", -0.363, -1.391, 0.261],
       ["fh6l", 0.363, -1.391, 0.261],
       {"group": ""}
-    {"nodeWeight":25},
     ],
     "variables": [
       ["name", "type", "unit", "category", "default", "min", "max", "title", "description"],
@@ -1054,7 +1042,6 @@
   ],
   "nodes": [
     ["id", "posX", "posY", "posZ"],
-    {"nodeWeight":21.696266159},
     {"selfCollision": false},
     {"collision": true},
     {"nodeMaterial": "|NM_METAL"},
@@ -1067,7 +1054,6 @@
     {"nodeWeight":4.990141217},
     ["fh3r", -0.69, -1.432, 0.225, {"group": ["n370z_tierod_F", "n370z_hub_F"]}],
     ["fh3l", 0.69, -1.432, 0.225, {"group": ["n370z_tierod_F", "n370z_hub_F"]}]
-  {"nodeWeight":25},
   ],
   "variables": [
     ["name", "type", "unit", "category", "default", "min", "max", "title", "description"],

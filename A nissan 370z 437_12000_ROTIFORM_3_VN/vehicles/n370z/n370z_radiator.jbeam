@@ -21,7 +21,6 @@
         },
     "nodes": [
         ["id", "posX", "posY", "posZ"],
-        {"nodeWeight":21.696266159},
         //radiator
         {"frictionCoef":0.5},
         {"nodeMaterial":"|NM_METAL"},
@@ -36,7 +35,6 @@
         ["rad2", 0.0, -1.78, 0.3],
         {"engineGroup":""},
         {"group":""},
-    {"nodeWeight":25},
     ],
     "beams": [
         ["id1:", "id2:"],
@@ -100,7 +98,6 @@
         },
     "nodes": [
         ["id", "posX", "posY", "posZ"],
-        {"nodeWeight":21.696266159},
         //radiator
         {"frictionCoef":0.5},
         {"nodeMaterial":"|NM_METAL"},
@@ -115,7 +112,6 @@
         ["rad2", 0.0, -1.78, 0.3],
         {"engineGroup":""},
         {"group":""},
-    {"nodeWeight":25},
     ],
     "beams": [
         ["id1:", "id2:"],
@@ -179,7 +175,6 @@
         },
     "nodes": [
         ["id", "posX", "posY", "posZ"],
-        {"nodeWeight":21.696266159},
         //radiator
         {"frictionCoef":0.5},
         {"nodeMaterial":"|NM_METAL"},
@@ -194,7 +189,6 @@
         ["rad2", 0.0, -1.78, 0.3],
         {"engineGroup":""},
         {"group":""},
-    {"nodeWeight":25},
     ],
     "beams": [
         ["id1:", "id2:"],
@@ -258,7 +252,6 @@
         },
     "nodes": [
         ["id", "posX", "posY", "posZ"],
-        {"nodeWeight":21.696266159},
         //radiator
         {"frictionCoef":0.5},
         {"nodeMaterial":"|NM_METAL"},
@@ -273,7 +266,6 @@
         ["rad2", 0.0, -1.78, 0.3],
         {"engineGroup":""},
         {"group":""},
-    {"nodeWeight":25},
     ],
     "beams": [
         ["id1:", "id2:"],

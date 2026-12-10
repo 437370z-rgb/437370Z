@@ -27,7 +27,6 @@
     },
     "nodes": [
          ["id", "posX", "posY", "posZ"],
-         {"nodeWeight":21.696266159},
          {"frictionCoef":0.5},
          {"collision":true},
          {"selfCollision":true},
@@ -49,7 +48,6 @@
          ["ft3r", -0.3, 0.9, 0.35],
          {"chemEnergy":false,"burnRate":false,"flashPoint":false,"vaporPoint":false,"specHeat":false,"selfIgnitionCoef":false,"smokePoint":false,"containerBeam":false},
          {"engineGroup":""},
-    {"nodeWeight":25},
     ],
     "beams": [
           ["id1:", "id2:"],
@@ -145,7 +143,6 @@
     },
     "nodes": [
          ["id", "posX", "posY", "posZ"],
-         {"nodeWeight":21.696266159},
          {"frictionCoef":0.5},
          {"collision":true},
          {"selfCollision":true},
@@ -167,7 +164,6 @@
          ["ft3r", -0.3, 0.9, 0.35],
          {"chemEnergy":false,"burnRate":false,"flashPoint":false,"vaporPoint":false,"specHeat":false,"selfIgnitionCoef":false,"smokePoint":false,"containerBeam":false},
          {"engineGroup":""},
-    {"nodeWeight":25},
     ],
     "beams": [
           ["id1:", "id2:"],

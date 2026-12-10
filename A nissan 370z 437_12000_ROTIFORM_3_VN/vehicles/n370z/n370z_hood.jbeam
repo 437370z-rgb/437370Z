@@ -12,7 +12,6 @@
     ],
     "nodes": [
          ["id", "posX", "posY", "posZ"],
-         {"nodeWeight":21.696266159},
          //--HOOD--
          {"nodeMaterial":"|NM_METAL"},
          {"frictionCoef":0.5},
@@ -47,7 +46,6 @@
          {"group":""},
          {"nodeWeight":0.867850646},
          ["h6", 0.00, -1.43, 0.79],
-    {"nodeWeight":25},
     ],
     "beams": [
           ["id1:", "id2:"],
@@ -361,7 +359,6 @@
     ],
     "nodes": [
          ["id", "posX", "posY", "posZ"],
-         {"nodeWeight":21.696266159},
          //--HOOD--
          {"nodeMaterial":"|NM_METAL"},
          {"frictionCoef":0.5},
@@ -396,7 +393,6 @@
          {"group":""},
          {"nodeWeight":0.867850646},
          ["h6", 0.00, -1.43, 0.79],
-    {"nodeWeight":25},
     ],
     "beams": [
           ["id1:", "id2:"],

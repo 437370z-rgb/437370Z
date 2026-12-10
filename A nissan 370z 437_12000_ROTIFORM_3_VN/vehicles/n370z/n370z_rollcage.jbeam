@@ -12,7 +12,6 @@
     ],
     "nodes": [
          ["id", "posX", "posY", "posZ"],
-         {"nodeWeight":21.696266159},
          {"frictionCoef":0.5},
          {"nodeMaterial":"|NM_METAL"},
          {"selfCollision":true},
@@ -21,7 +20,6 @@
          {"group":"n370z_rollcage"},
          ["rc1", 0.0, 0.63, 0.83],
          {"group":""},
-    {"nodeWeight":25},
     ],
     "beams": [
           ["id1:", "id2:"],

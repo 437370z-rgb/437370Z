@@ -35,7 +35,6 @@
     ],
     "nodes": [
          ["id", "posX", "posY", "posZ"],
-         {"nodeWeight":21.696266159},
          //--REAR RUNNING GEAR--
          //multilink suspension
          //control arm 1
@@ -86,7 +85,6 @@
          ["rh5r",-0.740, 1.124, 0.35],
          ["rh5l", 0.740, 1.124, 0.35],
          {"group":""},
-    {"nodeWeight":25},
     ],
     "torsionbars": [
         ["id1:", "id2:", "id3:", "id4:"],
@@ -820,7 +818,6 @@
     ],
     "nodes": [
          ["id", "posX", "posY", "posZ"],
-         {"nodeWeight":21.696266159},
          //anti-roll
          {"nodeMaterial":"|NM_METAL"},
          {"frictionCoef":0.5},
@@ -832,7 +829,6 @@
          ["arbrr", -0.65, 1.33, 0.37],
          ["arbrl", 0.65, 1.33, 0.37],
          {"group":""},
-    {"nodeWeight":25},
     ],
     "torsionbars": [
         ["id1:", "id2:", "id3:", "id4:"],
@@ -874,7 +870,6 @@
     ],
     "nodes": [
          ["id", "posX", "posY", "posZ"],
-         {"nodeWeight":21.696266159},
          //anti-roll
          {"nodeMaterial":"|NM_METAL"},
          {"frictionCoef":0.5},
@@ -886,7 +881,6 @@
          ["arbrr", -0.65, 1.33, 0.37],
          ["arbrl", 0.65, 1.33, 0.37],
          {"group":""},
-    {"nodeWeight":25},
     ],
     "torsionbars": [
         ["id1:", "id2:", "id3:", "id4:"],
@@ -928,7 +922,6 @@
     ],
     "nodes": [
          ["id", "posX", "posY", "posZ"],
-         {"nodeWeight":21.696266159},
          //anti-roll
          {"nodeMaterial":"|NM_METAL"},
          {"frictionCoef":0.5},
@@ -940,7 +933,6 @@
          ["arbrr", -0.65, 1.33, 0.37],
          ["arbrl", 0.65, 1.33, 0.37],
          {"group":""},
-    {"nodeWeight":25},
     ],
     "variables": [
         ["name", "type", "unit", "category", "default", "min", "max", "title", "description"],

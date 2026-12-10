@@ -56,7 +56,6 @@
     ],
     "nodes": [
          ["id", "posX", "posY", "posZ"],
-         {"nodeWeight":21.696266159},
          {"collision":true},
          {"selfCollision":false},
          {"nodeWeight":13.017759696},
@@ -74,7 +73,6 @@
          ["sf3l", 0.26, 0.63, 1.15],
          ["sf3ll", 0.58, 0.63, 1.15],
          {"group":""},
-    {"nodeWeight":25},
     ],
     "beams":[
         ["id1:", "id2:"],
@@ -174,7 +172,6 @@
     ],
     "nodes": [
          ["id", "posX", "posY", "posZ"],
-         {"nodeWeight":21.696266159},
          {"collision":true},
          {"selfCollision":false},
          {"nodeWeight":13.017759696},
@@ -192,7 +189,6 @@
          ["sf3r", -0.26, 0.63, 1.15],
          ["sf3rr", -0.58, 0.63, 1.15],
          {"group":""},
-    {"nodeWeight":25},
     ],
     "beams":[
         ["id1:", "id2:"],
@@ -291,7 +287,6 @@
     ],
     "nodes": [
          ["id", "posX", "posY", "posZ"],
-         {"nodeWeight":21.696266159},
          {"collision":true},
          {"selfCollision":false},
          {"nodeWeight":13.017759696},
@@ -309,7 +304,6 @@
          ["sf3l", 0.26, 0.63, 1.15],
          ["sf3ll", 0.58, 0.63, 1.15],
          {"group":""},
-    {"nodeWeight":25},
     ],
     "beams":[
         ["id1:", "id2:"],
@@ -409,7 +403,6 @@
     ],
     "nodes": [
          ["id", "posX", "posY", "posZ"],
-         {"nodeWeight":21.696266159},
          {"collision":true},
          {"selfCollision":false},
          {"nodeWeight":13.017759696},
@@ -427,7 +420,6 @@
          ["sf3r", -0.26, 0.63, 1.15],
          ["sf3rr", -0.58, 0.63, 1.15],
          {"group":""},
-    {"nodeWeight":25},
     ],
     "beams":[
         ["id1:", "id2:"],
@@ -527,7 +519,6 @@
     ],
     "nodes": [
          ["id", "posX", "posY", "posZ"],
-         {"nodeWeight":21.696266159},
          {"collision":true},
          {"selfCollision":false},
          {"nodeWeight":5.207103878},
@@ -543,7 +534,6 @@
          ["sf3l", 0.26, 0.54, 1.15],
          ["sf3ll", 0.58, 0.54, 1.15],
          {"group":""},
-    {"nodeWeight":25},
     ],
     "beams":[
         ["id1:", "id2:"],
@@ -646,7 +636,6 @@
     ],
     "nodes": [
          ["id", "posX", "posY", "posZ"],
-         {"nodeWeight":21.696266159},
          {"collision":true},
          {"selfCollision":false},
          {"nodeWeight":5.207103878},
@@ -662,7 +651,6 @@
          ["sf3r", -0.26, 0.54, 1.15],
          ["sf3rr", -0.58, 0.54, 1.15],
          {"group":""},
-    {"nodeWeight":25},
     ],
     "beams":[
         ["id1:", "id2:"],

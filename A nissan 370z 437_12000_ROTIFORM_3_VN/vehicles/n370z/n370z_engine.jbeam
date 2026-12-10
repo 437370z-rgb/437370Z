@@ -194,7 +194,6 @@
     ],
     "nodes": [
          ["id", "posX", "posY", "posZ"],
-         {"nodeWeight":21.696266159},
          //--3.0L I6 Engine--
          {"selfCollision":false},
          {"collision":true},
@@ -220,7 +219,6 @@
          ["em1r", -0.27000, -1.45000, 0.52000, {"nodeWeight":1.735701293}],
          ["em1l", 0.27000, -1.45000, 0.52000, {"nodeWeight":1.735701293}],
          {"group":""},
-    {"nodeWeight":25},
     ],
     "beams": [
           ["id1:", "id2:"],
@@ -324,7 +322,6 @@
     },
     "nodes": [
          ["id", "posX", "posY", "posZ"],
-         {"nodeWeight":21.696266159},
          {"selfCollision":false},
          {"collision":true},
          {"frictionCoef":0.5},
@@ -334,7 +331,6 @@
          {"nodeWeight":1.735701293},
          ["oilpan", 0.05500, -1.24000, 0.24000],
          ["oilref", 0.05500, -1.24000, 0.74000, {"nodeWeight":0.867850646, "collision":false}],
-    {"nodeWeight":25},
     ],
     "beams": [
           ["id1:", "id2:"],
@@ -393,7 +389,6 @@
     },
     "nodes": [
          ["id", "posX", "posY", "posZ"],
-         {"nodeWeight":21.696266159},
          {"selfCollision":false},
          {"collision":true},
          {"frictionCoef":0.5},
@@ -403,7 +398,6 @@
          {"nodeWeight":1.735701293},
          ["oilpan", 0.055, -1.24, 0.24],
          ["oilref", 0.055, -1.24, 0.74, {"nodeWeight":0.867850646, "collision":false}],
-    {"nodeWeight":25},
     ],
     "beams": [
           ["id1:", "id2:"],
@@ -573,7 +567,6 @@
     ],
     "nodes": [
          ["id", "posX", "posY", "posZ"],
-         {"nodeWeight":21.696266159},
          {"selfCollision":false},
          {"collision":true},
          {"frictionCoef":0.5},
@@ -591,7 +584,6 @@
          ["airb2", -0.35000, -1.90000, 0.76000],
          {"engineGroup":""},
          {"group":""},
-    {"nodeWeight":25},
     ],
     "beams": [
           ["id1:", "id2:"],
@@ -742,7 +734,6 @@
     ],
     "nodes": [
          ["id", "posX", "posY", "posZ"],
-         {"nodeWeight":21.696266159},
          {"selfCollision":false},
          {"collision":true},
          {"frictionCoef":0.5},
@@ -771,7 +762,6 @@
          ["airb2", -0.35, -1.9, 0.76],
          {"engineGroup":""},
          {"group":""},
-    {"nodeWeight":25},
     ],
     "beams": [
           ["id1:", "id2:"],
@@ -971,7 +961,6 @@
     ],
     "nodes": [
          ["id", "posX", "posY", "posZ"],
-         {"nodeWeight":21.696266159},
          {"selfCollision":false},
          {"collision":true},
          {"frictionCoef":0.5},
@@ -1000,7 +989,6 @@
          ["airb2", -0.35, -1.9, 0.76],
          {"engineGroup":""},
          {"group":""},
-    {"nodeWeight":25},
     ],
     "beams": [
           ["id1:", "id2:"],
@@ -1205,7 +1193,6 @@
     ],
     "nodes": [
          ["id", "posX", "posY", "posZ"],
-         {"nodeWeight":21.696266159},
          {"selfCollision":false},
          {"collision":true},
          {"frictionCoef":0.5},
@@ -1234,7 +1221,6 @@
          ["airb2", -0.35, -1.9, 0.76],
          {"engineGroup":""},
          {"group":""},
-    {"nodeWeight":25},
     ],
     "beams": [
           ["id1:", "id2:"],

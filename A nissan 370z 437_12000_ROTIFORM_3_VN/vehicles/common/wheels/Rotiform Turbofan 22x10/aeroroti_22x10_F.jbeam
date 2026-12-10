@@ -20,7 +20,6 @@
     ],
     "nodes": [
         ["id", "posX", "posY", "posZ"],
-        {"nodeWeight":21.696266159},
         {"collision":true},
         {"selfCollision":true},
         //front wheels
@@ -38,7 +37,6 @@
         ["fw1ll", 0.60, 0.0, 0.0, {"staticCollision":false}],
         {"chemEnergy":false,"burnRate":false,"flashPoint":false,"smokePoint":false,"selfIgnition":false,"specHeat":false},
         {"group":""},
-    {"nodeWeight":25},
     ],
     "beams": [
         ["id1:", "id2:"],

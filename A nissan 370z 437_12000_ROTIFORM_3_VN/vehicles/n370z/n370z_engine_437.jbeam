@@ -175,7 +175,6 @@
     ],
     "nodes": [
          ["id", "posX", "posY", "posZ"],
-         {"nodeWeight":21.696266159},
          //--3.7L V6 Engine--
          {"selfCollision":false},
          {"collision":true},
@@ -201,7 +200,6 @@
          ["em1r", -0.26, -1.34, 0.52, {"nodeWeight":1.735701293}],
          ["em1l", 0.26, -1.34, 0.52, {"nodeWeight":1.735701293}],
          {"group":""},
-    {"nodeWeight":25},
     ],
     "beams": [
           ["id1:", "id2:"],

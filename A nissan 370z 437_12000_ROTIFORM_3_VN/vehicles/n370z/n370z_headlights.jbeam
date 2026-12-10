@@ -49,7 +49,6 @@
     ],
     "nodes": [
          ["id", "posX", "posY", "posZ"],
-         {"nodeWeight":21.696266159},
          //--HEADLIGHT--
          //right
          {"selfCollision":false},
@@ -65,7 +64,6 @@
          //{"selfCollision":false}
          ["he5r", -0.63266, -1.72030, 0.68535],
          {"group":""},
-    {"nodeWeight":25},
     ],
     "beams": [
           ["id1:", "id2:"],
@@ -193,7 +191,6 @@
     ],
     "nodes": [
          ["id", "posX", "posY", "posZ"],
-         {"nodeWeight":21.696266159},
          //--HEADLIGHT--
          //left
          {"selfCollision":false},
@@ -209,7 +206,6 @@
          //{"selfCollision":false}
          ["he5l", 0.63266, -1.72030, 0.68535],
          {"group":""},
-    {"nodeWeight":25},
     ],
     "beams": [
           ["id1:", "id2:"],
@@ -338,7 +334,6 @@
     ],
     "nodes": [
          ["id", "posX", "posY", "posZ"],
-         {"nodeWeight":21.696266159},
          //--HEADLIGHT--
          //right
          {"selfCollision":false},
@@ -354,7 +349,6 @@
          //{"selfCollision":false}
          ["he5r", -0.63266, -1.72030, 0.68535],
          {"group":""},
-    {"nodeWeight":25},
     ],
     "beams": [
           ["id1:", "id2:"],
@@ -482,7 +476,6 @@
     ],
     "nodes": [
          ["id", "posX", "posY", "posZ"],
-         {"nodeWeight":21.696266159},
          //--HEADLIGHT--
          //left
          {"selfCollision":false},
@@ -498,7 +491,6 @@
          //{"selfCollision":false}
          ["he5l", 0.63266, -1.72030, 0.68535],
          {"group":""},
-    {"nodeWeight":25},
     ],
     "beams": [
           ["id1:", "id2:"],

@@ -84,7 +84,6 @@
     ],
      "nodes": [
          ["id", "posX", "posY", "posZ"],
-         {"nodeWeight":21.696266159},
          {"group":"n370z_lightbar"},
          {"selfCollision":true},
          {"collision":true},
@@ -106,7 +105,6 @@
          ["n370z_lightbar_3r", -0.57, 0.47, 1.48],
          ["n370z_lightbar_4r", -0.59, 0.48, 1.35],
          {"group":""},
-    {"nodeWeight":25},
     ],
 
     "beams": [
@@ -438,7 +436,6 @@
     ],
     "nodes": [
          ["id", "posX", "posY", "posZ"],
-         {"nodeWeight":21.696266159},
          {"group":"n370z_lightbar"},
          {"selfCollision":true},
          {"collision":true},
@@ -460,7 +457,6 @@
          ["n370z_lightbar_3r", -0.57, 0.47, 1.48],
          ["n370z_lightbar_4r", -0.59, 0.48, 1.35],
          {"group":""},
-    {"nodeWeight":25},
     ],
     "beams": [
           ["id1:", "id2:"],
@@ -712,7 +708,6 @@
     ],
     "nodes": [
          ["id", "posX", "posY", "posZ"],
-         {"nodeWeight":21.696266159},
          {"group":"n370z_lightbar"},
          {"selfCollision":true},
          {"collision":true},
@@ -734,7 +729,6 @@
          ["n370z_lightbar_3r", -0.57, 0.47, 1.48],
          ["n370z_lightbar_4r", -0.59, 0.48, 1.35],
          {"group":""},
-    {"nodeWeight":25},
     ],
     "beams": [
           ["id1:", "id2:"],
