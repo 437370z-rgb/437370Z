@@ -1,0 +1,73 @@
+{
+"work_aerodisc_22x10_F": {
+    "information":{
+        "authors":"437",
+        "name":"M 22x10 Work AeroDisc Front",
+        "value":1150,
+    },
+    "slotType" : "wheel_F_5",
+
+    "slots": [
+        ["type", "default", "description"],
+        ["m_m_tire_F_22x10","m_m_tire_F_sport", "Front Tires"],
+		["skin_bhcolor_any_F","ae_bhcolor_any_F_a", "F&R Turbofan Sticker", {"coreSlot":true}],
+    ],
+    "flexbodies": [
+         ["mesh", "[group]:", "nonFlexMaterials"],
+         ["wheel_work_aerodisc_22x10", ["wheel_FR","wheelhub_FR"], [], {"pos":{"x":-0.5015, "y":-0.0, "z":0.0}, "rot":{"x":0, "y":0, "z":180}, "scale":{"x":1.1, "y":0.994, "z":0.994}}],
+         ["wheel_work_aerodisc_22x10", ["wheel_FL","wheelhub_FL"], [], {"pos":{"x": 0.5015, "y":-0.0, "z":0.0}, "rot":{"x":0, "y":0, "z":0},   "scale":{"x":1.1, "y":0.994, "z":0.994}}],
+    ],
+    "nodes": [
+        ["id", "posX", "posY", "posZ"],
+        {"nodeWeight":21.696266159},
+        {"collision":true},
+        {"selfCollision":true},
+        //front wheels
+        {"nodeWeight":4.339253232},
+        {"nodeMaterial":"|NM_METAL"},
+        {"chemEnergy":200,"burnRate":0.5,"flashPoint":300,"smokePoint":200,"selfIgnition":0,"specHeat":1},
+        {"frictionCoef":0.5},
+        {"group":"wheelhub_FR"},
+        ["fw1r", -0.33, 0.0, 0.0, {"staticCollision":false}],
+        {"group":"wheelhub_FR"},
+        ["fw1rr", -0.60, 0.0, 0.0, {"staticCollision":false}],
+        {"group":"wheelhub_FL"},
+        ["fw1l", 0.33, 0.0, 0.0, {"staticCollision":false}],
+        {"group":"wheelhub_FL"},
+        ["fw1ll", 0.60, 0.0, 0.0, {"staticCollision":false}],
+        {"chemEnergy":false,"burnRate":false,"flashPoint":false,"smokePoint":false,"selfIgnition":false,"specHeat":false},
+        {"group":""},
+    {"nodeWeight":25},
+    ],
+    "beams": [
+        ["id1:", "id2:"],
+        {"beamStrength":"FLT_MAX","beamDeform":1000000000000000},
+        {"beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
+        {"breakGroup":""},
+        {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
+        {"beamSpring":1501000,"beamDamp":25},
+        //front wheel
+        ["fw1r","fw1rr"],
+        ["fw1l","fw1ll"],
+        {"beamPrecompression":1, "beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
+    ],
+    "pressureWheels": [
+        ["name","hubGroup","group","node1:","node2:","nodeS","nodeArm:","wheelDir"],
+        {"disableMeshBreaking":false,"disableHubMeshBreaking":false,"enableHubcaps":false,"hasTire":false},
+        //general settings
+        {"hubRadius":0.285},
+        {"wheelOffset":-0.03},
+        {"hubWidth":0.285},
+        {"numRays":16},
+
+        //hub options
+        {"hubTreadBeamSpring":1001000, "hubTreadBeamDamp":10},
+        {"hubPeripheryBeamSpring":1001000, "hubPeripheryBeamDamp":10},
+        {"hubSideBeamSpring":1601000, "hubSideBeamDamp":10},
+        {"hubNodeWeight":0.48},
+        {"hubNodeMaterial":"|NM_METAL"},
+        {"hubFrictionCoef":0.5},
+        {"hubBeamDeform":4360000, "hubBeamStrength":78000000},
+    ],
+},
+}
