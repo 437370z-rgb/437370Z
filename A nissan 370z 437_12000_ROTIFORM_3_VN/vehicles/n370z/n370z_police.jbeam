@@ -111,7 +111,7 @@
           ["id1:", "id2:"],
           {"beamStrength":"FLT_MAX","beamDeform":1000000000000000},
           {"beamPrecompression":1, "beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
-          {"beamSpring":601000,"beamDamp":60},
+          {"beamSpring":521578.238471,"beamDamp":52.071039},
           {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           //Main shape
           ["n370z_lightbar_1","n370z_lightbar_2"],
@@ -176,7 +176,7 @@
           ["n370z_lightbar_2","n370z_lightbar_3r"],
 
           //To body
-          {"beamSpring":301000,"beamDamp":60},
+          {"beamSpring":261223.044559,"beamDamp":52.071039},
           {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           {"breakGroup":"lightbar_breakl"},
 		  {"deformGroup":"lightbar_break"},
@@ -462,7 +462,7 @@
           ["id1:", "id2:"],
           {"beamStrength":"FLT_MAX","beamDeform":1000000000000000},
           {"beamPrecompression":1, "beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
-          {"beamSpring":701000,"beamDamp":60},
+          {"beamSpring":608363.303109,"beamDamp":52.071039},
           {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           //Main shape
           ["n370z_lightbar_1","n370z_lightbar_2"],
@@ -526,7 +526,7 @@
           ["n370z_lightbar_4","n370z_lightbar_1r"],
           ["n370z_lightbar_2","n370z_lightbar_3r"],
 
-          {"beamSpring":301000,"beamDamp":60},
+          {"beamSpring":261223.044559,"beamDamp":52.071039},
           {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           //To body
           {"breakGroup":"lightbar_breakl"},
@@ -734,7 +734,7 @@
           ["id1:", "id2:"],
           {"beamStrength":"FLT_MAX","beamDeform":1000000000000000},
           {"beamPrecompression":1, "beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
-          {"beamSpring":701000,"beamDamp":60},
+          {"beamSpring":608363.303109,"beamDamp":52.071039},
           {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           //Main shape
           ["n370z_lightbar_1","n370z_lightbar_2"],
@@ -798,7 +798,7 @@
           ["n370z_lightbar_4","n370z_lightbar_1r"],
           ["n370z_lightbar_2","n370z_lightbar_3r"],
 
-          {"beamSpring":301000,"beamDamp":60},
+          {"beamSpring":261223.044559,"beamDamp":52.071039},
           {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           //To body
           {"breakGroup":"lightbar_breakl"},

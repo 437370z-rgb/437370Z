@@ -45,7 +45,7 @@
         {"beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
         {"breakGroup":""},
         {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
-        {"beamSpring":1501000,"beamDamp":25},
+        {"beamSpring":1302643.820209,"beamDamp":21.696266},
         //rear wheel
         ["rw1r","rw1rr"],
         ["rw1l","rw1ll"],
@@ -62,9 +62,9 @@
         {"numRays":16},
 
         //hub options
-        {"hubTreadBeamSpring":1035900, "hubTreadBeamDamp":10},
-        {"hubPeripheryBeamSpring":1035900, "hubPeripheryBeamDamp":10},
-        {"hubSideBeamSpring":1551000, "hubSideBeamDamp":10},
+        {"hubTreadBeamSpring":899006.48458, "hubTreadBeamDamp":8.678506},
+        {"hubPeripheryBeamSpring":899006.48458, "hubPeripheryBeamDamp":8.678506},
+        {"hubSideBeamSpring":1346036.352528, "hubSideBeamDamp":8.678506},
         {"hubBeamDeform":43600, "hubBeamStrength":78000},
         {"hubNodeWeight":0.48},
         {"hubNodeMaterial":"|NM_METAL"},
@@ -117,7 +117,7 @@
         {"beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
         {"breakGroup":""},
         {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
-        {"beamSpring":1501000,"beamDamp":25},
+        {"beamSpring":1302643.820209,"beamDamp":21.696266},
         //rear wheel
         ["rw1r","rw1rr"],
         ["rw1l","rw1ll"],
@@ -134,9 +134,9 @@
         {"numRays":16},
 
         //hub options
-        {"hubTreadBeamSpring":1035900, "hubTreadBeamDamp":10},
-        {"hubPeripheryBeamSpring":1035900, "hubPeripheryBeamDamp":10},
-        {"hubSideBeamSpring":1551000, "hubSideBeamDamp":10},
+        {"hubTreadBeamSpring":899006.48458, "hubTreadBeamDamp":8.678506},
+        {"hubPeripheryBeamSpring":899006.48458, "hubPeripheryBeamDamp":8.678506},
+        {"hubSideBeamSpring":1346036.352528, "hubSideBeamDamp":8.678506},
         {"hubBeamDeform":43600, "hubBeamStrength":78000},
         {"hubNodeWeight":0.48},
         {"hubNodeMaterial":"|NM_METAL"},
@@ -189,7 +189,7 @@
         {"beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
         {"breakGroup":""},
         {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
-        {"beamSpring":1501000,"beamDamp":25},
+        {"beamSpring":1302643.820209,"beamDamp":21.696266},
         //rear wheel
         ["rw1r","rw1rr"],
         ["rw1l","rw1ll"],
@@ -206,9 +206,9 @@
         {"numRays":16},
 
         //hub options
-        {"hubTreadBeamSpring":1035900, "hubTreadBeamDamp":10},
-        {"hubPeripheryBeamSpring":1035900, "hubPeripheryBeamDamp":10},
-        {"hubSideBeamSpring":1551000, "hubSideBeamDamp":10},
+        {"hubTreadBeamSpring":899006.48458, "hubTreadBeamDamp":8.678506},
+        {"hubPeripheryBeamSpring":899006.48458, "hubPeripheryBeamDamp":8.678506},
+        {"hubSideBeamSpring":1346036.352528, "hubSideBeamDamp":8.678506},
         {"hubBeamDeform":43600, "hubBeamStrength":78000},
         {"hubNodeWeight":0.48},
         {"hubNodeMaterial":"|NM_METAL"},
@@ -261,7 +261,7 @@
         {"beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
         {"breakGroup":""},
         {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
-        {"beamSpring":1501000,"beamDamp":25},
+        {"beamSpring":1302643.820209,"beamDamp":21.696266},
         //rear wheel
         ["rw1r","rw1rr"],
         ["rw1l","rw1ll"],
@@ -278,9 +278,9 @@
         {"numRays":16},
 
         //hub options
-        {"hubTreadBeamSpring":1035900, "hubTreadBeamDamp":10},
-        {"hubPeripheryBeamSpring":1035900, "hubPeripheryBeamDamp":10},
-        {"hubSideBeamSpring":1551000, "hubSideBeamDamp":10},
+        {"hubTreadBeamSpring":899006.48458, "hubTreadBeamDamp":8.678506},
+        {"hubPeripheryBeamSpring":899006.48458, "hubPeripheryBeamDamp":8.678506},
+        {"hubSideBeamSpring":1346036.352528, "hubSideBeamDamp":8.678506},
         {"hubBeamDeform":43600, "hubBeamStrength":78000},
         {"hubNodeWeight":0.48},
         {"hubNodeMaterial":"|NM_METAL"},
@@ -333,7 +333,7 @@
         {"beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
         {"breakGroup":""},
         {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
-        {"beamSpring":1501000,"beamDamp":25},
+        {"beamSpring":1302643.820209,"beamDamp":21.696266},
         //rear wheel
         ["rw1r","rw1rr"],
         ["rw1l","rw1ll"],
@@ -350,9 +350,9 @@
         {"numRays":16},
 
         //hub options
-        {"hubTreadBeamSpring":1035900, "hubTreadBeamDamp":10},
-        {"hubPeripheryBeamSpring":1035900, "hubPeripheryBeamDamp":10},
-        {"hubSideBeamSpring":1551000, "hubSideBeamDamp":10},
+        {"hubTreadBeamSpring":899006.48458, "hubTreadBeamDamp":8.678506},
+        {"hubPeripheryBeamSpring":899006.48458, "hubPeripheryBeamDamp":8.678506},
+        {"hubSideBeamSpring":1346036.352528, "hubSideBeamDamp":8.678506},
         {"hubBeamDeform":43600, "hubBeamStrength":78000},
         {"hubNodeWeight":0.48},
         {"hubNodeMaterial":"|NM_METAL"},
@@ -405,7 +405,7 @@
         {"beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
         {"breakGroup":""},
         {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
-        {"beamSpring":1501000,"beamDamp":25},
+        {"beamSpring":1302643.820209,"beamDamp":21.696266},
         //rear wheel
         ["rw1r","rw1rr"],
         ["rw1l","rw1ll"],
@@ -422,9 +422,9 @@
         {"numRays":16},
 
         //hub options
-        {"hubTreadBeamSpring":1035900, "hubTreadBeamDamp":10},
-        {"hubPeripheryBeamSpring":1035900, "hubPeripheryBeamDamp":10},
-        {"hubSideBeamSpring":1551000, "hubSideBeamDamp":10},
+        {"hubTreadBeamSpring":899006.48458, "hubTreadBeamDamp":8.678506},
+        {"hubPeripheryBeamSpring":899006.48458, "hubPeripheryBeamDamp":8.678506},
+        {"hubSideBeamSpring":1346036.352528, "hubSideBeamDamp":8.678506},
         {"hubBeamDeform":43600, "hubBeamStrength":78000},
         {"hubNodeWeight":0.48},
         {"hubNodeMaterial":"|NM_METAL"},
@@ -479,7 +479,7 @@
         {"beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
         {"breakGroup":""},
         {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
-        {"beamSpring":1501000,"beamDamp":25},
+        {"beamSpring":1302643.820209,"beamDamp":21.696266},
         //rear wheel
         ["rw1r","rw1rr"],
         ["rw1l","rw1ll"],
@@ -496,9 +496,9 @@
         {"numRays":16},
 
         //hub options
-        {"hubTreadBeamSpring":1035900, "hubTreadBeamDamp":10},
-        {"hubPeripheryBeamSpring":1035900, "hubPeripheryBeamDamp":10},
-        {"hubSideBeamSpring":1551000, "hubSideBeamDamp":10},
+        {"hubTreadBeamSpring":899006.48458, "hubTreadBeamDamp":8.678506},
+        {"hubPeripheryBeamSpring":899006.48458, "hubPeripheryBeamDamp":8.678506},
+        {"hubSideBeamSpring":1346036.352528, "hubSideBeamDamp":8.678506},
         {"hubBeamDeform":43600, "hubBeamStrength":78000},
         {"hubNodeWeight":0.48},
         {"hubNodeMaterial":"|NM_METAL"},
@@ -553,7 +553,7 @@
         {"beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
         {"breakGroup":""},
         {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
-        {"beamSpring":1501000,"beamDamp":25},
+        {"beamSpring":1302643.820209,"beamDamp":21.696266},
         //rear wheel
         ["rw1r","rw1rr"],
         ["rw1l","rw1ll"],
@@ -570,9 +570,9 @@
         {"numRays":16},
 
         //hub options
-        {"hubTreadBeamSpring":1035900, "hubTreadBeamDamp":10},
-        {"hubPeripheryBeamSpring":1035900, "hubPeripheryBeamDamp":10},
-        {"hubSideBeamSpring":1551000, "hubSideBeamDamp":10},
+        {"hubTreadBeamSpring":899006.48458, "hubTreadBeamDamp":8.678506},
+        {"hubPeripheryBeamSpring":899006.48458, "hubPeripheryBeamDamp":8.678506},
+        {"hubSideBeamSpring":1346036.352528, "hubSideBeamDamp":8.678506},
         {"hubBeamDeform":43600, "hubBeamStrength":78000},
         {"hubNodeWeight":0.48},
         {"hubNodeMaterial":"|NM_METAL"},
@@ -627,7 +627,7 @@
         {"beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
         {"breakGroup":""},
         {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
-        {"beamSpring":1501000,"beamDamp":25},
+        {"beamSpring":1302643.820209,"beamDamp":21.696266},
         //rear wheel
         ["rw1r","rw1rr"],
         ["rw1l","rw1ll"],
@@ -644,9 +644,9 @@
         {"numRays":16},
 
         //hub options
-        {"hubTreadBeamSpring":1035900, "hubTreadBeamDamp":10},
-        {"hubPeripheryBeamSpring":1035900, "hubPeripheryBeamDamp":10},
-        {"hubSideBeamSpring":1551000, "hubSideBeamDamp":10},
+        {"hubTreadBeamSpring":899006.48458, "hubTreadBeamDamp":8.678506},
+        {"hubPeripheryBeamSpring":899006.48458, "hubPeripheryBeamDamp":8.678506},
+        {"hubSideBeamSpring":1346036.352528, "hubSideBeamDamp":8.678506},
         {"hubBeamDeform":43600, "hubBeamStrength":78000},
         {"hubNodeWeight":0.48},
         {"hubNodeMaterial":"|NM_METAL"},
@@ -701,7 +701,7 @@
         {"beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
         {"breakGroup":""},
         {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
-        {"beamSpring":1501000,"beamDamp":25},
+        {"beamSpring":1302643.820209,"beamDamp":21.696266},
         //rear wheel
         ["rw1r","rw1rr"],
         ["rw1l","rw1ll"],
@@ -718,9 +718,9 @@
         {"numRays":16},
 
         //hub options
-        {"hubTreadBeamSpring":1035900, "hubTreadBeamDamp":10},
-        {"hubPeripheryBeamSpring":1035900, "hubPeripheryBeamDamp":10},
-        {"hubSideBeamSpring":1551000, "hubSideBeamDamp":10},
+        {"hubTreadBeamSpring":899006.48458, "hubTreadBeamDamp":8.678506},
+        {"hubPeripheryBeamSpring":899006.48458, "hubPeripheryBeamDamp":8.678506},
+        {"hubSideBeamSpring":1346036.352528, "hubSideBeamDamp":8.678506},
         {"hubBeamDeform":43600, "hubBeamStrength":78000},
         {"hubNodeWeight":0.48},
         {"hubNodeMaterial":"|NM_METAL"},
@@ -775,7 +775,7 @@
         {"beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
         {"breakGroup":""},
         {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
-        {"beamSpring":1501000,"beamDamp":25},
+        {"beamSpring":1302643.820209,"beamDamp":21.696266},
         //rear wheel
         ["rw1r","rw1rr"],
         ["rw1l","rw1ll"],
@@ -792,9 +792,9 @@
         {"numRays":16},
 
         //hub options
-        {"hubTreadBeamSpring":1035900, "hubTreadBeamDamp":10},
-        {"hubPeripheryBeamSpring":1035900, "hubPeripheryBeamDamp":10},
-        {"hubSideBeamSpring":1551000, "hubSideBeamDamp":10},
+        {"hubTreadBeamSpring":899006.48458, "hubTreadBeamDamp":8.678506},
+        {"hubPeripheryBeamSpring":899006.48458, "hubPeripheryBeamDamp":8.678506},
+        {"hubSideBeamSpring":1346036.352528, "hubSideBeamDamp":8.678506},
         {"hubBeamDeform":43600, "hubBeamStrength":78000},
         {"hubNodeWeight":0.48},
         {"hubNodeMaterial":"|NM_METAL"},
@@ -849,7 +849,7 @@
         {"beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
         {"breakGroup":""},
         {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
-        {"beamSpring":1501000,"beamDamp":25},
+        {"beamSpring":1302643.820209,"beamDamp":21.696266},
         //rear wheel
         ["rw1r","rw1rr"],
         ["rw1l","rw1ll"],
@@ -866,9 +866,9 @@
         {"numRays":16},
 
         //hub options
-        {"hubTreadBeamSpring":1035900, "hubTreadBeamDamp":10},
-        {"hubPeripheryBeamSpring":1035900, "hubPeripheryBeamDamp":10},
-        {"hubSideBeamSpring":1551000, "hubSideBeamDamp":10},
+        {"hubTreadBeamSpring":899006.48458, "hubTreadBeamDamp":8.678506},
+        {"hubPeripheryBeamSpring":899006.48458, "hubPeripheryBeamDamp":8.678506},
+        {"hubSideBeamSpring":1346036.352528, "hubSideBeamDamp":8.678506},
         {"hubBeamDeform":43600, "hubBeamStrength":78000},
         {"hubNodeWeight":0.48},
         {"hubNodeMaterial":"|NM_METAL"},

@@ -72,7 +72,7 @@
           {"beamStrength":"FLT_MAX","beamDeform":1000000000000000},
           //--TRANSMISSION CONE--
           {"beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
-          {"beamSpring":15001000,"beamDamp":500},
+          {"beamSpring":13018627.546274,"beamDamp":433.925323},
           {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           ["tra1","e1r"],
           ["tra1","e1l"],
@@ -157,7 +157,7 @@
           {"beamStrength":"FLT_MAX","beamDeform":1000000000000000},
           //--TRANSMISSION CONE--
           {"beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
-          {"beamSpring":15001000,"beamDamp":500},
+          {"beamSpring":13018627.546274,"beamDamp":433.925323},
           {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           ["tra1","e1r"],
           ["tra1","e1l"],
@@ -259,7 +259,7 @@
           {"beamStrength":"FLT_MAX","beamDeform":1000000000000000},
           //--TRANSMISSION--
           {"beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
-          {"beamSpring":12001000,"beamDamp":400},
+          {"beamSpring":10415075.607148,"beamDamp":347.140259},
           {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           ["tra1l","e2r"],
           ["tra1l","e4r"],
@@ -355,7 +355,7 @@
     ["id1:", "id2:"],
     {"beamStrength":"FLT_MAX","beamDeform":1000000000000000},
     {"beamType": "|NORMAL", "beamLongBound": 1.0, "beamShortBound": 1.0},
-    {"beamSpring": 18001000, "beamDamp": 600},  // Увеличено с 12001000 и 400 — жёстче связь
+    {"beamSpring":15622179.485399, "beamDamp":520.710388},  // Увеличено с 12001000 и 400 — жёстче связь
     {"beamDeform":1000000000000000, "beamStrength":"FLT_MAX"}, // Увеличено с 250000 — выше предел деформации
     ["tra1l","e2r"],
     ["tra1l","e4r"],
@@ -442,7 +442,7 @@
           {"beamStrength":"FLT_MAX","beamDeform":1000000000000000},
           //--TRANSMISSION CONE--
           {"beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
-          {"beamSpring":15001000,"beamDamp":500},
+          {"beamSpring":13018627.546274,"beamDamp":433.925323},
           {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           ["tra1","e1r"],
           ["tra1","e1l"],
@@ -518,7 +518,7 @@
           {"beamStrength":"FLT_MAX","beamDeform":1000000000000000},
           //--TRANSMISSION CONE--
           {"beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
-          {"beamSpring":15001000,"beamDamp":500},
+          {"beamSpring":13018627.546274,"beamDamp":433.925323},
           {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           ["tra1","e1r"],
           ["tra1","e1l"],
@@ -606,7 +606,7 @@
           ["id1:", "id2:"],
           {"beamStrength":"FLT_MAX","beamDeform":1000000000000000},
           {"beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
-          {"beamSpring":1500600,"beamDamp":60},
+          {"beamSpring":1302296.679951,"beamDamp":52.071039},
           {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           ["tcase","e1r"],
           ["tcase","e3r"],

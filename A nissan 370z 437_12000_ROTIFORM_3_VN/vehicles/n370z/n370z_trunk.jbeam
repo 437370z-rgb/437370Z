@@ -57,7 +57,7 @@
           {"beamStrength":"FLT_MAX","beamDeform":1000000000000000},
           //--TRUNK--
           {"beamPrecompression":1, "beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
-          {"beamSpring":901000,"beamDamp":40},
+          {"beamSpring":781933.432384,"beamDamp":34.714026},
           {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           {"deformationTriggerRatio":0.03},
           //trunk main shape
@@ -131,7 +131,7 @@
           {"deformGroup":""},
 
           //rigids
-          {"beamSpring":501000,"beamDamp":30},
+          {"beamSpring":434793.173834,"beamDamp":26.035519},
           {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           ["t1rr","t1ll"],
           ["t2rr","t2l"],
@@ -169,7 +169,7 @@
 
           //rigidifier
           {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
-          {"beamSpring":1001000,"beamDamp":80},
+          {"beamSpring":868718.497022,"beamDamp":69.428052},
           ["t1rr","t5"],
           ["t1","t5"],
           ["t1ll","t5"],
@@ -197,7 +197,7 @@
 
           //trunk hinge
           {"beamPrecompression":1, "beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
-          {"beamSpring":1001000,"beamDamp":100},
+          {"beamSpring":868718.497022,"beamDamp":86.785065},
           {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           {"disableTriangleBreaking":true},
           {"breakGroup":"trunkhinge_R"},
@@ -236,7 +236,7 @@
 
           //pop open
           {"breakGroupType":1},
-          {"beamSpring":300,"beamDamp":100},
+          {"beamSpring":260.355194,"beamDamp":86.785065},
           {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           {"beamPrecompression":3},
           {"breakGroup":"trunkhinge_R"},
@@ -248,7 +248,7 @@
 
           //damping
           {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
-          {"beamSpring":0,"beamDamp":30},
+          {"beamSpring":0,"beamDamp":26.035519},
           {"breakGroup":"trunkhinge_R"},
           ["t3rr","q13r"],
           {"breakGroup":"trunkhinge_L"},
@@ -257,7 +257,7 @@
 
           //trunk support beams
           {"beamType":"|SUPPORT", "beamLongBound":6},
-          {"beamSpring":601000,"beamDamp":50},
+          {"beamSpring":521578.238471,"beamDamp":43.392532},
           {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
 
           ["t1rr","r5rr"],
@@ -407,7 +407,7 @@
           {"beamStrength":"FLT_MAX","beamDeform":1000000000000000},
           //--TRUNK--
           {"beamPrecompression":1, "beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
-          {"beamSpring":901000,"beamDamp":40},
+          {"beamSpring":781933.432384,"beamDamp":34.714026},
           {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           {"deformationTriggerRatio":0.03},
           //trunk main shape
@@ -481,7 +481,7 @@
           {"deformGroup":""},
 
           //rigids
-          {"beamSpring":501000,"beamDamp":30},
+          {"beamSpring":434793.173834,"beamDamp":26.035519},
           {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           ["t1rr","t1ll"],
           ["t2rr","t2l"],
@@ -519,7 +519,7 @@
 
           //rigidifier
           {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
-          {"beamSpring":1001000,"beamDamp":80},
+          {"beamSpring":868718.497022,"beamDamp":69.428052},
           ["t1rr","t5"],
           ["t1","t5"],
           ["t1ll","t5"],
@@ -547,7 +547,7 @@
 
           //trunk hinge
           {"beamPrecompression":1, "beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
-          {"beamSpring":1001000,"beamDamp":100},
+          {"beamSpring":868718.497022,"beamDamp":86.785065},
           {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           {"disableTriangleBreaking":true},
           {"breakGroup":"trunkhinge_R"},
@@ -586,7 +586,7 @@
 
           //pop open
           {"breakGroupType":1},
-          {"beamSpring":300,"beamDamp":100},
+          {"beamSpring":260.355194,"beamDamp":86.785065},
           {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           {"beamPrecompression":3},
           {"breakGroup":"trunkhinge_R"},
@@ -598,7 +598,7 @@
 
           //damping
           {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
-          {"beamSpring":0,"beamDamp":30},
+          {"beamSpring":0,"beamDamp":26.035519},
           {"breakGroup":"trunkhinge_R"},
           ["t3rr","q13r"],
           {"breakGroup":"trunkhinge_L"},
@@ -607,7 +607,7 @@
 
           //trunk support beams
           {"beamType":"|SUPPORT", "beamLongBound":6},
-          {"beamSpring":601000,"beamDamp":50},
+          {"beamSpring":521578.238471,"beamDamp":43.392532},
           {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
 
           ["t1rr","r5rr"],
@@ -757,7 +757,7 @@
           {"beamStrength":"FLT_MAX","beamDeform":1000000000000000},
           //--TRUNK--
           {"beamPrecompression":1, "beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
-          {"beamSpring":901000,"beamDamp":40},
+          {"beamSpring":781933.432384,"beamDamp":34.714026},
           {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           {"deformationTriggerRatio":0.03},
           //trunk main shape
@@ -831,7 +831,7 @@
           {"deformGroup":""},
 
           //rigids
-          {"beamSpring":501000,"beamDamp":30},
+          {"beamSpring":434793.173834,"beamDamp":26.035519},
           {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           ["t1rr","t1ll"],
           ["t2rr","t2l"],
@@ -869,7 +869,7 @@
 
           //rigidifier
           {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
-          {"beamSpring":1001000,"beamDamp":80},
+          {"beamSpring":868718.497022,"beamDamp":69.428052},
           ["t1rr","t5"],
           ["t1","t5"],
           ["t1ll","t5"],
@@ -897,7 +897,7 @@
 
           //trunk hinge
           {"beamPrecompression":1, "beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
-          {"beamSpring":1001000,"beamDamp":100},
+          {"beamSpring":868718.497022,"beamDamp":86.785065},
           {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           {"disableTriangleBreaking":true},
           {"breakGroup":"trunkhinge_R"},
@@ -936,7 +936,7 @@
 
           //pop open
           {"breakGroupType":1},
-          {"beamSpring":300,"beamDamp":100},
+          {"beamSpring":260.355194,"beamDamp":86.785065},
           {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           {"beamPrecompression":3},
           {"breakGroup":"trunkhinge_R"},
@@ -948,7 +948,7 @@
 
           //damping
           {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
-          {"beamSpring":0,"beamDamp":30},
+          {"beamSpring":0,"beamDamp":26.035519},
           {"breakGroup":"trunkhinge_R"},
           ["t3rr","q13r"],
           {"breakGroup":"trunkhinge_L"},
@@ -957,7 +957,7 @@
 
           //trunk support beams
           {"beamType":"|SUPPORT", "beamLongBound":6},
-          {"beamSpring":601000,"beamDamp":50},
+          {"beamSpring":521578.238471,"beamDamp":43.392532},
           {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
 
           ["t1rr","r5rr"],

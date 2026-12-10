@@ -70,7 +70,7 @@
           {"beamStrength":"FLT_MAX","beamDeform":1000000000000000},
           {"beamPrecompression":1, "beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
           //--HEADLIGHT--
-          {"beamSpring":1001000,"beamDamp":60},
+          {"beamSpring":868718.497022,"beamDamp":52.071039},
           {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           //headlight main shape
           {"deformGroup":"headlightglass_R_break", "deformationTriggerRatio":0.01},
@@ -90,7 +90,7 @@
           ["he4r","he5r"],
           //attach
           {"deformLimitExpansion":""},
-          {"beamSpring":301000,"beamDamp":60},
+          {"beamSpring":261223.044559,"beamDamp":52.071039},
           {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           //r
           {"breakGroup":"headlight_R"},
@@ -116,7 +116,7 @@
 
           //headlight support beams
           {"beamType":"|SUPPORT", "beamLongBound":4},
-          {"beamSpring":601000,"beamDamp":90},
+          {"beamSpring":521578.238471,"beamDamp":78.106558},
           {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           {"optional":true},
           ["he2r","h4"],
@@ -212,7 +212,7 @@
           {"beamStrength":"FLT_MAX","beamDeform":1000000000000000},
           {"beamPrecompression":1, "beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
           //--HEADLIGHT--
-          {"beamSpring":1001000,"beamDamp":60},
+          {"beamSpring":868718.497022,"beamDamp":52.071039},
           {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           //headlight main shape
           {"deformLimitExpansion":1.1},
@@ -232,7 +232,7 @@
           ["he4l","he5l"],
           //attach
           {"deformLimitExpansion":""},
-          {"beamSpring":301000,"beamDamp":60},
+          {"beamSpring":261223.044559,"beamDamp":52.071039},
           {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           //l
           {"breakGroup":"headlight_L"},
@@ -259,7 +259,7 @@
 
           //headlight support beams
           {"beamType":"|SUPPORT", "beamLongBound":4},
-          {"beamSpring":600600,"beamDamp":90},
+          {"beamSpring":521231.098213,"beamDamp":78.106558},
           {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           {"optional":true},
           ["he2l","h4"],
@@ -355,7 +355,7 @@
           {"beamStrength":"FLT_MAX","beamDeform":1000000000000000},
           {"beamPrecompression":1, "beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
           //--HEADLIGHT--
-          {"beamSpring":1001000,"beamDamp":60},
+          {"beamSpring":868718.497022,"beamDamp":52.071039},
           {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           //headlight main shape
           {"deformGroup":"headlightglass_R_break", "deformationTriggerRatio":0.01},
@@ -375,7 +375,7 @@
           ["he4r","he5r"],
           //attach
           {"deformLimitExpansion":""},
-          {"beamSpring":301000,"beamDamp":60},
+          {"beamSpring":261223.044559,"beamDamp":52.071039},
           {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           //r
           {"breakGroup":"headlight_R"},
@@ -401,7 +401,7 @@
 
           //headlight support beams
           {"beamType":"|SUPPORT", "beamLongBound":4},
-          {"beamSpring":601000,"beamDamp":90},
+          {"beamSpring":521578.238471,"beamDamp":78.106558},
           {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           {"optional":true},
           ["he2r","h4"],
@@ -497,7 +497,7 @@
           {"beamStrength":"FLT_MAX","beamDeform":1000000000000000},
           {"beamPrecompression":1, "beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
           //--HEADLIGHT--
-          {"beamSpring":1001000,"beamDamp":60},
+          {"beamSpring":868718.497022,"beamDamp":52.071039},
           {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           //headlight main shape
           {"deformLimitExpansion":1.1},
@@ -517,7 +517,7 @@
           ["he4l","he5l"],
           //attach
           {"deformLimitExpansion":""},
-          {"beamSpring":301000,"beamDamp":60},
+          {"beamSpring":261223.044559,"beamDamp":52.071039},
           {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           //l
           {"breakGroup":"headlight_L"},
@@ -544,7 +544,7 @@
 
           //headlight support beams
           {"beamType":"|SUPPORT", "beamLongBound":4},
-          {"beamSpring":600600,"beamDamp":90},
+          {"beamSpring":521231.098213,"beamDamp":78.106558},
           {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           {"optional":true},
           ["he2l","h4"],

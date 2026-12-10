@@ -30,27 +30,27 @@
         {"tireWidth":0.240},
 
         //tire options
-        {"wheelSideBeamSpring":"$=$tirepressure_R*833","wheelSideBeamDamp":25},
-        {"wheelSideBeamSpringExpansion":501000,"wheelSideBeamDampExpansion":45},
+        {"wheelSideBeamSpring":"$=$tirepressure_R*833","wheelSideBeamDamp":21.696266},
+        {"wheelSideBeamSpringExpansion":434793.173834,"wheelSideBeamDampExpansion":39.053279},
         {"wheelSideTransitionZone":0.2,"wheelSideBeamPrecompression":0.98},
 
-        {"wheelSideReinfBeamSpring":"$=$tirepressure_R*833","wheelSideReinfBeamDamp":25},
-        {"wheelSideReinfBeamSpringExpansion":201000,"wheelSideReinfBeamDampExpansion":45},
+        {"wheelSideReinfBeamSpring":"$=$tirepressure_R*833","wheelSideReinfBeamDamp":21.696266},
+        {"wheelSideReinfBeamSpringExpansion":174437.979921,"wheelSideReinfBeamDampExpansion":39.053279},
         {"wheelSideReinfTransitionZone":0.18,"wheelSideReinfBeamPrecompression":0.985},
 
-        {"wheelReinfBeamSpring":65000,"wheelReinfBeamDamp":215},
+        {"wheelReinfBeamSpring":56410.292014,"wheelReinfBeamDamp":186.587889},
         {"wheelReinfBeamDampCutoffHz":500,"wheelReinfBeamPrecompression":0.98},
 
-        {"wheelTreadBeamSpring":141000,"wheelTreadBeamDamp":120},
+        {"wheelTreadBeamSpring":122366.941139,"wheelTreadBeamDamp":104.142078},
         {"wheelTreadBeamDampCutoffHz":500,"wheelTreadBeamPrecompression":0.98},
 
-        {"wheelTreadReinfBeamSpring":141000,"wheelTreadReinfBeamDamp":120},
+        {"wheelTreadReinfBeamSpring":122366.941139,"wheelTreadReinfBeamDamp":104.142078},
         {"wheelTreadReinfBeamDampCutoffHz":500,"wheelTreadReinfBeamPrecompression":0.98},
 
-        {"wheelPeripheryBeamSpring":91000,"wheelPeripheryBeamDamp":65},
+        {"wheelPeripheryBeamSpring":78974.40882,"wheelPeripheryBeamDamp":56.410292},
         {"wheelPeripheryBeamDampCutoffHz":500,"wheelPeripheryBeamPrecompression":0.98},
 
-        {"wheelPeripheryReinfBeamSpring":91000,"wheelPeripheryReinfBeamDamp":65},
+        {"wheelPeripheryReinfBeamSpring":78974.40882,"wheelPeripheryReinfBeamDamp":56.410292},
         {"wheelPeripheryReinfBeamDampCutoffHz":500,"wheelPeripheryReinfBeamPrecompression":0.98},
 
         //general tire values

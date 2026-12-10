@@ -48,7 +48,7 @@
           {"beamStrength":"FLT_MAX","beamDeform":1000000000000000},
           //--FENDER--
           {"beamPrecompression":1, "beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
-          {"beamSpring":743050,"beamDamp":60},
+          {"beamSpring":644856.422789,"beamDamp":52.071039},
           {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           {"deformationTriggerRatio":0.02},
           //fender main shape
@@ -101,7 +101,7 @@
           ["fe11r","fe9r"],
 
           //rigidifier
-          {"beamSpring":743050,"beamDamp":100},
+          {"beamSpring":644856.422789,"beamDamp":86.785065},
           {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           ["fe1r","fe13r"],
           ["fe2r","fe13r"],
@@ -156,7 +156,7 @@
           {"breakGroup":""},
           //fender support beams
           {"beamType":"|SUPPORT", "beamLongBound":2},
-          {"beamSpring":810600.1,"beamDamp":72},
+          {"beamSpring":703479.820737,"beamDamp":62.485247},
           {"beamPrecompression":0.98},
           {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           ["fe1r","f2rr"],
@@ -286,7 +286,7 @@
           {"beamStrength":"FLT_MAX","beamDeform":1000000000000000},
           //--FENDER--
           {"beamPrecompression":1, "beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
-          {"beamSpring":743050,"beamDamp":60},
+          {"beamSpring":644856.422789,"beamDamp":52.071039},
           {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           {"deformationTriggerRatio":0.02},
           //fender main shape
@@ -339,7 +339,7 @@
           ["fe11r","fe9r"],
 
           //rigidifier
-          {"beamSpring":743050,"beamDamp":100},
+          {"beamSpring":644856.422789,"beamDamp":86.785065},
           {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           ["fe1r","fe13r"],
           ["fe2r","fe13r"],
@@ -394,7 +394,7 @@
           {"breakGroup":""},
           //fender support beams
           {"beamType":"|SUPPORT", "beamLongBound":2},
-          {"beamSpring":810600.1,"beamDamp":72},
+          {"beamSpring":703479.820737,"beamDamp":62.485247},
           {"beamPrecompression":0.98},
           {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           ["fe1r","f2rr"],
@@ -523,7 +523,7 @@
           {"beamStrength":"FLT_MAX","beamDeform":1000000000000000},
           //--FENDER--
           {"beamPrecompression":1, "beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
-          {"beamSpring":743050,"beamDamp":60},
+          {"beamSpring":644856.422789,"beamDamp":52.071039},
           {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           {"deformationTriggerRatio":0.02},
           //fender main shape
@@ -576,7 +576,7 @@
           ["fe11l","fe9l"],
 
           //rigidifier
-          {"beamSpring":743050,"beamDamp":100},
+          {"beamSpring":644856.422789,"beamDamp":86.785065},
           {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           ["fe1l","fe13l"],
           ["fe2l","fe13l"],
@@ -631,7 +631,7 @@
           {"breakGroup":""},
           //fender support beams
           {"beamType":"|SUPPORT", "beamLongBound":2},
-          {"beamSpring":810600.1,"beamDamp":72},
+          {"beamSpring":703479.820737,"beamDamp":62.485247},
           {"beamPrecompression":0.98},
           {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           ["fe1l","f2ll"],
@@ -761,7 +761,7 @@
           {"beamStrength":"FLT_MAX","beamDeform":1000000000000000},
           //--FENDER--
           {"beamPrecompression":1, "beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
-          {"beamSpring":743050,"beamDamp":60},
+          {"beamSpring":644856.422789,"beamDamp":52.071039},
           {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           {"deformationTriggerRatio":0.02},
           //fender main shape
@@ -814,7 +814,7 @@
           ["fe11l","fe9l"],
 
           //rigidifier
-          {"beamSpring":743050,"beamDamp":100},
+          {"beamSpring":644856.422789,"beamDamp":86.785065},
           {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           ["fe1l","fe13l"],
           ["fe2l","fe13l"],
@@ -869,7 +869,7 @@
           {"breakGroup":""},
           //fender support beams
           {"beamType":"|SUPPORT", "beamLongBound":2},
-          {"beamSpring":810600.1,"beamDamp":72},
+          {"beamSpring":703479.820737,"beamDamp":62.485247},
           {"beamPrecompression":0.98},
           {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           ["fe1l","f2ll"],

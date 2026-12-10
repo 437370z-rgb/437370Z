@@ -79,7 +79,7 @@
         {"beamStrength":"FLT_MAX","beamDeform":1000000000000000},
         {"beamPrecompression":1, "beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
         //main shape
-        {"beamSpring":2501000,"beamDamp":300},
+        {"beamSpring":2170494.466584,"beamDamp":260.355194},
         {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
         {"deformLimitExpansion":1.1},
         ["sf1l", "sf1ll"],
@@ -102,12 +102,12 @@
         ["sf3ll", "sf1ll"],
 
         //damper
-        {"beamSpring":0,"beamDamp":800},
+        {"beamSpring":0,"beamDamp":694.280517},
         ["sf3ll", "r5ll"],
         ["sf3l", "r1ll"],
 
         //attach
-        {"beamSpring":282000,"beamDamp":37.6},
+        {"beamSpring":244733.882278,"beamDamp":32.631184},
         {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
         ["sf2l", "f3l"],
         ["sf2l", "f2l"],
@@ -124,7 +124,7 @@
 
         //limiter
         {"beamType":"|SUPPORT", "beamLongBound":5},
-        {"beamSpring":470000,"beamDamp":141},
+        {"beamSpring":407889.803796,"beamDamp":122.366941},
         {"beamPrecompression":0.9},
         {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
         {"optional":true},
@@ -195,7 +195,7 @@
         {"beamStrength":"FLT_MAX","beamDeform":1000000000000000},
         {"beamPrecompression":1, "beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
         //main shape
-        {"beamSpring":2501000,"beamDamp":300},
+        {"beamSpring":2170494.466584,"beamDamp":260.355194},
         {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
         {"deformLimitExpansion":1.1},
         ["sf1r", "sf1rr"],
@@ -218,12 +218,12 @@
         ["sf3rr", "sf1rr"],
 
         //damper
-        {"beamSpring":0,"beamDamp":800},
+        {"beamSpring":0,"beamDamp":694.280517},
         ["sf3rr", "r5rr"],
         ["sf3r", "r1rr"],
 
         //attach
-        {"beamSpring":282000,"beamDamp":37.6},
+        {"beamSpring":244733.882278,"beamDamp":32.631184},
         {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
         ["sf2r", "f3l"],
         ["sf2r", "f2l"],
@@ -240,7 +240,7 @@
 
         //limiter
         {"beamType":"|SUPPORT", "beamLongBound":5},
-        {"beamSpring":470000,"beamDamp":141},
+        {"beamSpring":407889.803796,"beamDamp":122.366941},
         {"beamPrecompression":0.9},
         {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
         {"optional":true},
@@ -310,7 +310,7 @@
         {"beamStrength":"FLT_MAX","beamDeform":1000000000000000},
         {"beamPrecompression":1, "beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
         //main shape
-        {"beamSpring":2501000,"beamDamp":300},
+        {"beamSpring":2170494.466584,"beamDamp":260.355194},
         {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
         {"deformLimitExpansion":1.1},
         ["sf1l", "sf1ll"],
@@ -333,12 +333,12 @@
         ["sf3ll", "sf1ll"],
 
         //damper
-        {"beamSpring":0,"beamDamp":800},
+        {"beamSpring":0,"beamDamp":694.280517},
         ["sf3ll", "r5ll"],
         ["sf3l", "r1ll"],
 
         //attach
-        {"beamSpring":282000,"beamDamp":37.6},
+        {"beamSpring":244733.882278,"beamDamp":32.631184},
         {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
         ["sf2l", "f3l"],
         ["sf2l", "f2l"],
@@ -355,7 +355,7 @@
 
         //limiter
         {"beamType":"|SUPPORT", "beamLongBound":5},
-        {"beamSpring":470000,"beamDamp":141},
+        {"beamSpring":407889.803796,"beamDamp":122.366941},
         {"beamPrecompression":0.9},
         {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
         {"optional":true},
@@ -426,7 +426,7 @@
         {"beamStrength":"FLT_MAX","beamDeform":1000000000000000},
         {"beamPrecompression":1, "beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
         //main shape
-        {"beamSpring":2501000,"beamDamp":300},
+        {"beamSpring":2170494.466584,"beamDamp":260.355194},
         {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
         {"deformLimitExpansion":1.1},
         ["sf1r", "sf1rr"],
@@ -449,12 +449,12 @@
         ["sf3rr", "sf1rr"],
 
         //damper
-        {"beamSpring":0,"beamDamp":800},
+        {"beamSpring":0,"beamDamp":694.280517},
         ["sf3rr", "r5rr"],
         ["sf3r", "r1rr"],
 
         //attach
-        {"beamSpring":282000,"beamDamp":37.6},
+        {"beamSpring":244733.882278,"beamDamp":32.631184},
         {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
         ["sf2r", "f3l"],
         ["sf2r", "f2l"],
@@ -471,7 +471,7 @@
 
         //limiter
         {"beamType":"|SUPPORT", "beamLongBound":5},
-        {"beamSpring":470000,"beamDamp":141},
+        {"beamSpring":407889.803796,"beamDamp":122.366941},
         {"beamPrecompression":0.9},
         {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
         {"optional":true},
@@ -540,7 +540,7 @@
         {"beamStrength":"FLT_MAX","beamDeform":1000000000000000},
         {"beamPrecompression":1, "beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
         //main shape
-        {"beamSpring":2501000,"beamDamp":300},
+        {"beamSpring":2170494.466584,"beamDamp":260.355194},
         {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
         {"deformLimitExpansion":1.1},
         ["sf1l", "sf1ll"],
@@ -563,12 +563,12 @@
         ["sf3ll", "sf1ll", {"deformLimitExpansion":1.1}],
 
         //damper
-        {"beamSpring":0,"beamDamp":800},
+        {"beamSpring":0,"beamDamp":694.280517},
         ["sf3ll", "r5ll"],
         ["sf3l", "r1ll"],
 
         //attach
-        {"beamSpring":282000,"beamDamp":37.6},
+        {"beamSpring":244733.882278,"beamDamp":32.631184},
         {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
         ["sf2l", "f3l"],
         ["sf2l", "f2l"],
@@ -585,7 +585,7 @@
 
         //limiter
         {"beamType":"|SUPPORT", "beamLongBound":5},
-        {"beamSpring":470000,"beamDamp":141},
+        {"beamSpring":407889.803796,"beamDamp":122.366941},
         {"beamPrecompression":0.9},
         {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
         {"optional":true},
@@ -657,7 +657,7 @@
         {"beamStrength":"FLT_MAX","beamDeform":1000000000000000},
         {"beamPrecompression":1, "beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
         //main shape
-        {"beamSpring":2501000,"beamDamp":300},
+        {"beamSpring":2170494.466584,"beamDamp":260.355194},
         {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
         {"deformLimitExpansion":1.1},
         ["sf1r", "sf1rr"],
@@ -680,12 +680,12 @@
         ["sf3rr", "sf1rr", {"deformLimitExpansion":1.1}],
 
         //damper
-        {"beamSpring":0,"beamDamp":800},
+        {"beamSpring":0,"beamDamp":694.280517},
         ["sf3rr", "r5rr"],
         ["sf3r", "r1rr"],
 
         //attach
-        {"beamSpring":282000,"beamDamp":37.6},
+        {"beamSpring":244733.882278,"beamDamp":32.631184},
         {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
         ["sf2r", "f3l"],
         ["sf2r", "f2l"],
@@ -702,7 +702,7 @@
 
         //limiter
         {"beamType":"|SUPPORT", "beamLongBound":5},
-        {"beamSpring":470000,"beamDamp":141},
+        {"beamSpring":407889.803796,"beamDamp":122.366941},
         {"beamPrecompression":0.9},
         {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
         {"optional":true},

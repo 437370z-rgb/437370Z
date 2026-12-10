@@ -52,7 +52,7 @@
           {"beamStrength":"FLT_MAX","beamDeform":1000000000000000},
           //--HOOD--
           {"beamPrecompression":1, "beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
-          {"beamSpring":1001000,"beamDamp":45},
+          {"beamSpring":868718.497022,"beamDamp":39.053279},
           {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           //hood main shape
           {"deformLimitExpansion":1.1},
@@ -118,7 +118,7 @@
 
           //extra
           //rigids
-          {"beamSpring":501000,"beamDamp":50},
+          {"beamSpring":434793.173834,"beamDamp":43.392532},
           {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           //lengthwise
           /*
@@ -166,7 +166,7 @@
           ["h1ll","h3ll"],
 
           //rigidifier
-          {"beamSpring":1001000,"beamDamp":100},
+          {"beamSpring":868718.497022,"beamDamp":86.785065},
           {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           ["h6","h1rr"],
           ["h6","h2rr"],
@@ -189,7 +189,7 @@
 
           //hood hinge
           {"beamPrecompression":1, "beamType":"|NORMAL", "beamLongBound":1, "beamShortBound":1},
-          {"beamSpring":801000,"beamDamp":60},
+          {"beamSpring":695148.367747,"beamDamp":52.071039},
           {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           {"breakGroupType":0},
           {"breakGroup":"hoodhinge_R"},
@@ -222,7 +222,7 @@
 
           //damping
           {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
-          {"beamSpring":0,"beamDamp":30},
+          {"beamSpring":0,"beamDamp":26.035519},
           {"breakGroup":"hoodhinge_R"},
           ["h4rr","f13rr"],
           {"breakGroup":"hoodhinge_L"},
@@ -231,7 +231,7 @@
 
           //hood support beams
           {"beamType":"|SUPPORT", "beamLongBound":8},
-          {"beamSpring":601000,"beamDamp":100},
+          {"beamSpring":521578.238471,"beamDamp":86.785065},
           {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           {"disableTriangleBreaking":true},
           ["h1rr","f5rr"],
@@ -399,7 +399,7 @@
           {"beamStrength":"FLT_MAX","beamDeform":1000000000000000},
           //--HOOD--
           {"beamPrecompression":1, "beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
-          {"beamSpring":901000,"beamDamp":25},
+          {"beamSpring":781933.432384,"beamDamp":21.696266},
           {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           //hood main shape
           {"deformLimitExpansion":1.1},
@@ -465,7 +465,7 @@
 
           //extra
           //rigids
-          {"beamSpring":501000,"beamDamp":50},
+          {"beamSpring":434793.173834,"beamDamp":43.392532},
           {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           //lengthwise
           /*
@@ -513,7 +513,7 @@
           ["h1ll","h3ll"],
 
           //rigidifier
-          {"beamSpring":1001000,"beamDamp":100},
+          {"beamSpring":868718.497022,"beamDamp":86.785065},
           {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           ["h6","h1rr"],
           ["h6","h2rr"],
@@ -536,7 +536,7 @@
 
           //hood hinge
           {"beamPrecompression":1, "beamType":"|NORMAL", "beamLongBound":1, "beamShortBound":1},
-          {"beamSpring":801000,"beamDamp":60},
+          {"beamSpring":695148.367747,"beamDamp":52.071039},
           {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           {"breakGroupType":0},
           {"breakGroup":"hoodhinge_R"},
@@ -569,7 +569,7 @@
 
           //damping
           {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
-          {"beamSpring":0,"beamDamp":30},
+          {"beamSpring":0,"beamDamp":26.035519},
           {"breakGroup":"hoodhinge_R"},
           ["h4rr","f13rr"],
           {"breakGroup":"hoodhinge_L"},
@@ -578,7 +578,7 @@
 
           //hood support beams
           {"beamType":"|SUPPORT", "beamLongBound":8},
-          {"beamSpring":601000,"beamDamp":100},
+          {"beamSpring":521578.238471,"beamDamp":86.785065},
           {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           {"disableTriangleBreaking":true},
           ["h1rr","f5rr"],

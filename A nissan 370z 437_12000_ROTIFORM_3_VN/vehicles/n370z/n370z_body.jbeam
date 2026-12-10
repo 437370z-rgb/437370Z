@@ -95,7 +95,7 @@
         {"nodeWeight":1.648916228},
         {"selfCollision":false},
         {"collision":false},
-        {"beamSpring":55000,"beamDamp":250},
+        {"beamSpring":47731.785551,"beamDamp":216.962662},
         //hood cam
         ["hood", 0.0, -0.60, 1.14, 65, "f6r","f6l","f5r","f5l","p1r","p1l", {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"}],
         //fender cam
@@ -143,13 +143,13 @@
     "torsionbars": [
         ["id1:", "id2:", "id3:", "id4:"],
         //rigidify firewall
-        {"spring":700000, "damp":250, "deform":1000000000000000, "strength":1000000000000000},
+        {"spring":607495.452463, "damp":216.962662, "deform":1000000000000000, "strength":1000000000000000},
         ["f6l", "f1l", "f1r", "f3r"],
         ["f6r", "f1r", "f1l", "f3l"],
         ["f11ll", "f5l", "f5r", "f8r"],
         ["f11rr", "f5r", "f5l", "f8l"],
         //rigidify across rear axle
-        {"spring":500000, "damp":250, "deform":1000000000000000, "strength":1000000000000000},
+        {"spring":433925.323188, "damp":216.962662, "deform":1000000000000000, "strength":1000000000000000},
         ["r2rr", "f9r", "f9l", "f3l"],
         ["r2ll", "f9l", "f9r", "f3r"],
     ],
@@ -404,7 +404,7 @@
 
           //prevent unrealistic engine ejection
           {"optional":true},
-          {"beamSpring":21000,"beamDamp":300},
+          {"beamSpring":18224.863574,"beamDamp":260.355194},
           {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           {"deformGroup":"mainEngine_accessories", "deformationTriggerRatio":0.001}
           ["e4l", "f10ll"],
@@ -413,7 +413,7 @@
           ["e4r", "f10rr"],
           ["e1r", "f10ll"],
           ["e1l", "f10rr"],
-          {"beamSpring":7000,"beamDamp":300},
+          {"beamSpring":6074.954525,"beamDamp":260.355194},
           ["e4r", "f13rr"],
           ["e4l", "f13ll"],
           ["e3r", "f1r"],
@@ -427,7 +427,7 @@
 
           //engine limiters
           {"beamPrecompression":1, "beamType":"|SUPPORT", "beamLongBound":2.0},
-          {"beamSpring":1001000,"beamDamp":150,"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
+          {"beamSpring":868718.497022,"beamDamp":130.177597,"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           //front end collide
           {"beamPrecompression":0.85},
           ["e1l","f15r"],
@@ -461,7 +461,7 @@
           ["f6r", "e1l"],
 
           //side collide
-          {"beamSpring":3001000,"beamDeform":1000000000000000},
+          {"beamSpring":2604419.789772,"beamDeform":1000000000000000},
           {"beamPrecompression":0.9},
           ["e4r","f12ll"],
           ["e1r","f12ll"],
@@ -480,7 +480,7 @@
           ["tra1", "f6r"],
 
           //extreme crash situations
-          {"beamSpring":3001000,"beamDeform":1000000000000000},
+          {"beamSpring":2604419.789772,"beamDeform":1000000000000000},
           {"beamPrecompression":0.5},
           ["e4r", "f7l"],
           ["e2r", "f2l"],
@@ -493,7 +493,7 @@
 
           //engine break
           {"beamLongBound":0.9},
-          {"beamSpring":401000,"beamDamp":150,"beamDeform":1000000000000000},
+          {"beamSpring":348008.109196,"beamDamp":130.177597,"beamDeform":1000000000000000},
           {"beamPrecompression":0.7},
           ["e4r", "f6r", {"name":"engine","beamStrength":"FLT_MAX","disableMeshBreaking":true,"disableTriangleBreaking":true}],
           ["e4l", "f6l", {"name":"engine","beamStrength":"FLT_MAX","disableMeshBreaking":true,"disableTriangleBreaking":true}],
@@ -506,7 +506,7 @@
           {"deformLimitExpansion":1.1},
 
           {"beamPrecompression":1, "beamType":"|NORMAL", "beamLongBound":1, "beamShortBound":1},
-          {"beamSpring":550000,"beamDamp":10,"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
+          {"beamSpring":477317.855506,"beamDamp":8.678506,"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           //eng bay flexbody
           {"deformLimitExpansion":""},
           /*
@@ -553,7 +553,7 @@
           //roof main shape lengthwise
           {"deformLimitExpansion":1.1},
           {"beamPrecompression":1, "beamType":"|NORMAL", "beamLongBound":1, "beamShortBound":1},
-          {"beamSpring":1101000,"beamDamp":120},
+          {"beamSpring":955503.561659,"beamDamp":104.142078},
           {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           ["rf1r","rf2r"],
           ["rf1","rf2"],
@@ -615,7 +615,7 @@
           ["rf4l","rf3"],
 
           //rigids
-          {"beamSpring":801000,"beamDamp":120},
+          {"beamSpring":695148.367747,"beamDamp":104.142078},
           {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           {"deformGroup":"windshield_break","deformationTriggerRatio":0.01},
           ["rf1r","rf1l"],
@@ -633,7 +633,7 @@
           ["rf2l","rf4l"],
 
           //breakable beams
-          {"beamSpring":1101000,"beamDamp":120},
+          {"beamSpring":955503.561659,"beamDamp":104.142078},
           {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           {"disableMeshBreaking":true,"disableTriangleBreaking":true},
           //{"deformGroup":"windshield_break","deformationTriggerRatio":0.2},
@@ -651,7 +651,7 @@
 
           //a pillar main shape
           {"beamPrecompression":1, "beamType":"|NORMAL", "beamLongBound":1, "beamShortBound":1},
-          {"beamSpring":2501000,"beamDamp":100},
+          {"beamSpring":2170494.466584,"beamDamp":86.785065},
           {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           {"deformGroup":"windshield_break", "deformationTriggerRatio":0.01},
           {"deformLimitExpansion":1.1},
@@ -679,7 +679,7 @@
           ["p2ll", "f6ll"],
 
           //strength
-          {"beamSpring":2001000,"beamDamp":100},
+          {"beamSpring":1736569.143397,"beamDamp":86.785065},
           {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           ["p2rr", "rf3r"],
           ["p2rr", "f1rr"],
@@ -691,7 +691,7 @@
           ["p2ll", "f6l"],
 
           //corners
-          {"beamSpring":1501000,"beamDamp":100},
+          {"beamSpring":1302643.820209,"beamDamp":86.785065},
           {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           ["p1r", "rf1"],
           ["p1l", "rf1"],
@@ -711,7 +711,7 @@
           {"deformLimitExpansion":1.1},
 /*
           //b pillar main shape
-          {"beamSpring":1001000,"beamDamp":150},
+          {"beamSpring":868718.497022,"beamDamp":130.177597},
           {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           ["p3r","p4r"],
           ["p3l","p4l"],
@@ -769,14 +769,14 @@
 
           //simple b pillar main shape
           {"deformLimitExpansion":1.1},
-          {"beamSpring":1501000,"beamDamp":120},
+          {"beamSpring":1302643.820209,"beamDamp":104.142078},
           {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           ["q1r","rf3r"],
           ["q1l","rf3l"],
 
           //corners
           {"deformLimitExpansion":""},
-          {"beamSpring":1001000,"beamDamp":120},
+          {"beamSpring":868718.497022,"beamDamp":104.142078},
           {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           //["q1r","rf2r"],
           //["q1l","rf2l"],
@@ -800,7 +800,7 @@
 
           //c pillar main shape
           {"deformLimitExpansion":1.1},
-          {"beamSpring":1001000,"beamDamp":120},
+          {"beamSpring":868718.497022,"beamDamp":104.142078},
           {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           {"deformGroup":"sideglass_R_break", "deformationTriggerRatio":0.05},
           ["p5r","p6r"],
@@ -903,7 +903,7 @@
 
           //trunk base main shape widthwise
           {"deformLimitExpansion":1.1},
-          {"beamSpring":2501000,"beamDamp":150},
+          {"beamSpring":2170494.466584,"beamDamp":130.177597},
           {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           {"deformGroup":"backlight_break", "deformationTriggerRatio":0.001},
           ["tb1r","tb1"],
@@ -937,7 +937,7 @@
 
           //quarter panel main shape lengthwise
           {"deformLimitExpansion":1.1},
-          {"beamSpring":1501000,"beamDamp":150},
+          {"beamSpring":1302643.820209,"beamDamp":130.177597},
           {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           {"deformGroup":"sideglass_R_break","deformationTriggerRatio":0.05},
           ["q1r","q2r"],
@@ -1176,7 +1176,7 @@
 
           //--FRONT CRUSH--
           //enticer
-          {"beamSpring":1001000,"beamDamp":200},
+          {"beamSpring":868718.497022,"beamDamp":173.570129},
           {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           ["f15r", "f1r"],
           ["f15l", "f1l"],
@@ -1184,7 +1184,7 @@
           ["f1ll", "f15ll"],
 
           //frame rails main shape
-          {"beamSpring":7001000,"beamDamp":160},
+          {"beamSpring":6075822.375273,"beamDamp":138.856103},
           {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           {"deformLimitExpansion":1.1},
           //lengthwise
@@ -1218,7 +1218,7 @@
           ["f11ll", "f12ll"],
 
           //bracing
-          {"beamSpring":5001000,"beamDamp":160},
+          {"beamSpring":4340121.082522,"beamDamp":138.856103},
           {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           ["f12rr", "f5l"],
           ["f10rr", "f1l"],
@@ -1233,7 +1233,7 @@
           //["f12rr", "f6r"],
 
           //rigids
-          {"beamSpring":4001000,"beamDamp":120},
+          {"beamSpring":3472270.436147,"beamDamp":104.142078},
           {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           //["f13rr", "f5r"],
           //["f11rr", "f1r"],
@@ -1241,7 +1241,7 @@
           //["f11ll", "f1l"],
 
           //upper radiator support main shape
-          {"beamSpring":4001000,"beamDamp":130},
+          {"beamSpring":3472270.436147,"beamDamp":112.820584},
           {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           {"deformLimitExpansion":1.1},
           //widthwise
@@ -1255,7 +1255,7 @@
           ["f13ll", "f15l"],
 
           //rigids
-          {"beamSpring":3001000,"beamDamp":130},
+          {"beamSpring":2604419.789772,"beamDamp":112.820584},
           {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           {"deformLimitExpansion":""},
           //vertical
@@ -1284,7 +1284,7 @@
           ["f15", "f12ll"],
 
           //lower radiator support main shape
-          {"beamSpring":3001000,"beamDamp":130},
+          {"beamSpring":2604419.789772,"beamDamp":112.820584},
           {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           {"deformLimitExpansion":1.1},
           ["f11rr", "f18r"],
@@ -1293,7 +1293,7 @@
           ["f18l", "f11ll"],
 
           //rigids
-          {"beamSpring":2001000,"beamDamp":130},
+          {"beamSpring":1736569.143397,"beamDamp":112.820584},
           {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           {"deformLimitExpansion":""},
           //vertical
@@ -1327,7 +1327,7 @@
           //["f11", "f13ll"],
 
           //front inner bodywork main shape
-          {"beamSpring":3501000,"beamDamp":120},
+          {"beamSpring":3038345.112959,"beamDamp":104.142078},
           {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           {"deformLimitExpansion":1.1},
           //lengthways
@@ -1356,13 +1356,13 @@
           ["f14rr", "f15rr"],
 
           //rigids
-          {"beamSpring":1001000,"beamDamp":120},
+          {"beamSpring":868718.497022,"beamDamp":104.142078},
           {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           ["f15rr", "f6rr"],
           ["f15ll", "f6ll"],
 
           //corner to body
-          {"beamSpring":4501000,"beamDamp":120},
+          {"beamSpring":3906195.759335,"beamDamp":104.142078},
           {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           {"deformLimitExpansion":1.1},
           ["f14r", "f1rr"],
@@ -1379,7 +1379,7 @@
           ["f14l", "f5l"],
 
           //front shock tower attach
-          {"beamSpring":4501000,"beamDamp":120},
+          {"beamSpring":3906195.759335,"beamDamp":104.142078},
           {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           {"deformLimitExpansion":""},
           //attach to side
@@ -1397,19 +1397,19 @@
           ["fs1r", "f6r"],
           ["fs1l", "f5l", {"deformLimitExpansion":1.1}],
           ["fs1l", "f6l"],
-          {"beamSpring":2501000,"beamDamp":120},
+          {"beamSpring":2170494.466584,"beamDamp":104.142078},
           {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           ["fs1r", "f15rr"],
           ["fs1l", "f15ll"],
           //attach to frame
-          {"beamSpring":4501000,"beamDamp":120},
+          {"beamSpring":3906195.759335,"beamDamp":104.142078},
           {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           {"deformLimitExpansion":1.1},
           ["fs1r", "f12rr"],
           ["fs1l", "f12ll"],
 
           //tubs
-          {"beamSpring":2001000,"beamDamp":130},
+          {"beamSpring":1736569.143397,"beamDamp":112.820584},
           {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           {"deformLimitExpansion":1.1},
           ["f19rr", "f15rr"],
@@ -1431,7 +1431,7 @@
           //rear frame main shape lengthwise
           {"deformLimitExpansion":1.1},
           {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
-          {"beamSpring":4501000,"beamDamp":150},
+          {"beamSpring":3906195.759335,"beamDamp":130.177597},
           ["f4rr","r1rr"],
           ["f4r","r1rr"],
           ["f4r","r1"],
@@ -1566,7 +1566,7 @@
 
           //main frame damping
           {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
-          {"beamSpring":0,"beamDamp":500},
+          {"beamSpring":0,"beamDamp":433.925323},
           {"dampCutoffHz":500},
           ["q4r","f3rr"],
           ["q4r","f3r"],
@@ -1587,7 +1587,7 @@
           //floor thickness main shape lengthwise
           {"deformLimitExpansion":1.1},
           {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
-          {"beamSpring":3001000,"beamDamp":200},
+          {"beamSpring":2604419.789772,"beamDamp":173.570129},
           ["f7r","f8r"],
           ["f7l","f8l"],
           ["f8r","f9r"],
@@ -1754,7 +1754,7 @@
           //firewall main shape vertical
           {"deformLimitExpansion":1.1},
           {"beamPrecompression":1, "beamType":"|NORMAL", "beamLongBound":1, "beamShortBound":1.0},
-          {"beamSpring":3201000,"beamDamp":200},
+          {"beamSpring":2777989.919047,"beamDamp":173.570129},
           {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           ["f1rr","f5rr"],
           ["f1r","f5r"],
@@ -1824,17 +1824,17 @@
           ["f5ll", "f2ll"],
 
           //firewall enticer
-          {"beamSpring":3001000,"beamDamp":250},
+          {"beamSpring":2604419.789772,"beamDamp":216.962662},
           {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           ["f6rr","f3rr"],
           ["f6ll","f3ll"],
-          {"beamSpring":1001000,"beamDamp":250},
+          {"beamSpring":868718.497022,"beamDamp":216.962662},
           {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           ["f6rr", "rf2r"],
           ["f6ll", "rf2l"],
 
           ////floor anti-upbend
-          //{"beamSpring":4001000,"beamDamp":250},
+          //{"beamSpring":3472270.436147,"beamDamp":216.962662},
           //{"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           //["p5r", "f1rr"],
           //["p5l", "f1ll"],
@@ -1842,7 +1842,7 @@
 
           //dash flexbody node
           {"beamPrecompression":1, "beamType":"|NORMAL", "beamLongBound":1, "beamShortBound":1.0},
-          {"beamSpring":201000,"beamDamp":250},
+          {"beamSpring":174437.979921,"beamDamp":216.962662},
           {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           ["int1", "int2"],
           ["int1", "int3"],
@@ -1868,7 +1868,7 @@
 
           //door jam flexbody help
           {"beamPrecompression":1, "beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
-          {"beamSpring":1001000,"beamDamp":250},
+          {"beamSpring":868718.497022,"beamDamp":216.962662},
           {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           ["q7ll", "q7l"],
           ["q7rr", "q7r"],
@@ -1885,7 +1885,7 @@
           ["q7rr", "q1r"],
 
           //rear fender liner flexbody node
-          {"beamSpring":501000,"beamDamp":100},
+          {"beamSpring":434793.173834,"beamDamp":86.785065},
           {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           ["q10r", "rfl1r"],
           ["r2rr", "rfl1r"],
@@ -2236,7 +2236,7 @@
     "beams": [
           ["id1:", "id2:"],
           {"beamStrength":"FLT_MAX","beamDeform":1000000000000000},
-          {"beamSpring":2751000,"beamDamp":250},
+          {"beamSpring":2387457.128178,"beamDamp":216.962662},
           {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           {"disableMeshBreaking":true,"disableTriangleBreaking":true},
           {"optional":true},
@@ -2266,7 +2266,7 @@
     "beams": [
           ["id1:", "id2:"],
           {"beamStrength":"FLT_MAX","beamDeform":1000000000000000},
-          {"beamSpring":2751000,"beamDamp":250},
+          {"beamSpring":2387457.128178,"beamDamp":216.962662},
           {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           {"disableMeshBreaking":true,"disableTriangleBreaking":true},
           {"optional":true},

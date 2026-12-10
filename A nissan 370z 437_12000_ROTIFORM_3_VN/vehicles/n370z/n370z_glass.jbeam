@@ -57,7 +57,7 @@
           {"beamPrecompression":1, "beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
           //windshield node
           {"disableMeshBreaking":true,"disableTriangleBreaking":true},
-          {"beamSpring":1348050,"beamDamp":50},
+          {"beamSpring":1169906.063846,"beamDamp":43.392532},
           {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           {"deformGroup":"windshield_break", "deformationTriggerRatio":0.01},
           {"deformLimitExpansion":""},
@@ -87,7 +87,7 @@
           ["p1r","p1l"],
 
           //brittle glass beams
-          {"beamSpring":1238050,"beamDamp":50},
+          {"beamSpring":1074442.492745,"beamDamp":43.392532},
           {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           {"disableMeshBreaking":true,"disableTriangleBreaking":true},
           //side glass
@@ -112,7 +112,7 @@
           //["p4l","p5l"],
 
           //rear window
-          {"beamSpring":1238050,"beamDamp":50},
+          {"beamSpring":1074442.492745,"beamDamp":43.392532},
           {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           {"deformGroup":"backlight_break", "deformationTriggerRatio":0.1},
           {"breakGroup":"backlight"},
@@ -171,7 +171,7 @@
           {"beamType":"|NORMAL", "beamPrecompression":1, "beamLongBound":1.0, "beamShortBound":1.0},
           {"disableMeshBreaking":true,"disableTriangleBreaking":true},
           //right door glass
-          {"beamSpring":2001000,"beamDamp":125},
+          {"beamSpring":1736569.143397,"beamDamp":108.481331},
           {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           {"deformGroup":"doorglass_R_break","deformationTriggerRatio":0.02},
           {"deformLimitExpansion":""},
@@ -241,7 +241,7 @@
           {"beamType":"|NORMAL", "beamPrecompression":1, "beamLongBound":1.0, "beamShortBound":1.0},
           {"disableMeshBreaking":true,"disableTriangleBreaking":true},
           //glass
-          {"beamSpring":2001000,"beamDamp":125},
+          {"beamSpring":1736569.143397,"beamDamp":108.481331},
           {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           {"deformGroup":"doorglass_L_break","deformationTriggerRatio":0.02},
           {"deformLimitExpansion":""},

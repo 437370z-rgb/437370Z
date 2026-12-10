@@ -68,7 +68,7 @@
           {"beamStrength":"FLT_MAX","beamDeform":1000000000000000},
           //--taillight--
           {"beamPrecompression":1, "beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
-          {"beamSpring":701000,"beamDamp":20},
+          {"beamSpring":608363.303109,"beamDamp":17.357013},
           {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           //taillight main shape
           {"deformGroup":"taillightglass_R_break", "deformationTriggerRatio":0.01},
@@ -89,7 +89,7 @@
 
           //attach
           {"deformLimitExpansion":""},
-          {"beamSpring":801000,"beamDamp":20},
+          {"beamSpring":695148.367747,"beamDamp":17.357013},
           {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           //r
           {"breakGroup":"taillight_a_R"},
@@ -114,7 +114,7 @@
 
           //taillight support beams
           {"beamType":"|SUPPORT", "beamLongBound":4},
-          {"beamSpring":401000,"beamDamp":20},
+          {"beamSpring":348008.109196,"beamDamp":17.357013},
           {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           ["tl2r","q10r"],
           ["tl4r","q10r"],
@@ -203,7 +203,7 @@
           {"beamStrength":"FLT_MAX","beamDeform":1000000000000000},
           //--taillight--
           {"beamPrecompression":1, "beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
-          {"beamSpring":701000,"beamDamp":20},
+          {"beamSpring":608363.303109,"beamDamp":17.357013},
           {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           //taillight main shape
           {"deformLimitExpansion":1.1},
@@ -224,7 +224,7 @@
 
           //attach
           {"deformLimitExpansion":""},
-          {"beamSpring":801000,"beamDamp":20},
+          {"beamSpring":695148.367747,"beamDamp":17.357013},
           {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           //l
           {"breakGroup":"taillight_a_L"},
@@ -250,7 +250,7 @@
 
           //taillight support beams
           {"beamType":"|SUPPORT", "beamLongBound":4},
-          {"beamSpring":401000,"beamDamp":20},
+          {"beamSpring":348008.109196,"beamDamp":17.357013},
           {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           ["tl2l","q10l"],
           ["tl4l","q10l"],

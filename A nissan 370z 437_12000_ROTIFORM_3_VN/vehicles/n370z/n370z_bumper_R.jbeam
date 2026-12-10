@@ -63,7 +63,7 @@
           {"beamStrength":"FLT_MAX","beamDeform":1000000000000000},
           //--REAR BUMPER--
           {"beamPrecompression":1, "beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
-          {"beamSpring":501000,"beamDamp":60},
+          {"beamSpring":434793.173834,"beamDamp":52.071039},
           {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           //rear bumper main shape
           {"deformLimitExpansion":1.1},
@@ -141,7 +141,7 @@
 
           //rigids
           {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
-          {"beamSpring":121000,"beamDamp":120},
+          {"beamSpring":105009.928211,"beamDamp":104.142078},
           ["rb1rr","rb1"],
           ["rb2rr","rb2"],
           ["rb1","rb1ll"],
@@ -167,7 +167,7 @@
 
           //weak
           {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
-          {"beamSpring":71000,"beamDamp":120},
+          {"beamSpring":61617.395893,"beamDamp":104.142078},
           ["rb4r","rb1r"],
           ["rb1l","rb4l"],
           ["rb5r","rb3r"],
@@ -179,7 +179,7 @@
           ["rb4ll","rb2ll"],
 
           //rigidifier
-          {"beamSpring":12000,"beamDamp":150},
+          {"beamSpring":10414.207757,"beamDamp":130.177597},
           {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           ["rb1rr","rb6"],
           ["rb1r","rb6"],
@@ -212,7 +212,7 @@
           ["rb5ll","rb6"],
 
           //attach
-          {"beamSpring":301000,"beamDamp":40},
+          {"beamSpring":261223.044559,"beamDamp":34.714026},
           {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           {"disableTriangleBreaking":true},
           //r
@@ -262,7 +262,7 @@
 
           //rear bumper support beams
           {"beamType":"|SUPPORT", "beamLongBound":4},
-          {"beamSpring":401000,"beamDamp":50},
+          {"beamSpring":348008.109196,"beamDamp":43.392532},
           {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           {"beamPrecompression":0.98},
           {"optional":true},
@@ -319,7 +319,7 @@
           ["rb5rr","r3rr"],
           ["rb5ll","r3ll"],
 
-          {"beamSpring":501000,"beamDamp":20},
+          {"beamSpring":434793.173834,"beamDamp":17.357013},
           {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           {"beamPrecompression":0.98},
           {"optional":true},
@@ -450,7 +450,7 @@
           {"beamStrength":"FLT_MAX","beamDeform":1000000000000000},
           //--REAR BUMPER--
           {"beamPrecompression":1, "beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
-          {"beamSpring":501000,"beamDamp":60},
+          {"beamSpring":434793.173834,"beamDamp":52.071039},
           {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           //rear bumper main shape
           {"deformLimitExpansion":1.1},
@@ -528,7 +528,7 @@
 
           //rigids
           {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
-          {"beamSpring":121000,"beamDamp":120},
+          {"beamSpring":105009.928211,"beamDamp":104.142078},
           ["rb1rr","rb1"],
           ["rb2rr","rb2"],
           ["rb1","rb1ll"],
@@ -554,7 +554,7 @@
 
           //weak
           {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
-          {"beamSpring":71000,"beamDamp":120},
+          {"beamSpring":61617.395893,"beamDamp":104.142078},
           ["rb4r","rb1r"],
           ["rb1l","rb4l"],
           ["rb5r","rb3r"],
@@ -566,7 +566,7 @@
           ["rb4ll","rb2ll"],
 
           //rigidifier
-          {"beamSpring":12000,"beamDamp":150},
+          {"beamSpring":10414.207757,"beamDamp":130.177597},
           {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           ["rb1rr","rb6"],
           ["rb1r","rb6"],
@@ -599,7 +599,7 @@
           ["rb5ll","rb6"],
 
           //attach
-          {"beamSpring":301000,"beamDamp":40},
+          {"beamSpring":261223.044559,"beamDamp":34.714026},
           {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           {"disableTriangleBreaking":true},
           //r
@@ -649,7 +649,7 @@
 
           //rear bumper support beams
           {"beamType":"|SUPPORT", "beamLongBound":4},
-          {"beamSpring":401000,"beamDamp":50},
+          {"beamSpring":348008.109196,"beamDamp":43.392532},
           {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           {"beamPrecompression":0.98},
           {"optional":true},
@@ -706,7 +706,7 @@
           ["rb5rr","r3rr"],
           ["rb5ll","r3ll"],
 
-          {"beamSpring":501000,"beamDamp":20},
+          {"beamSpring":434793.173834,"beamDamp":17.357013},
           {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           {"beamPrecompression":0.98},
           {"optional":true},
@@ -838,7 +838,7 @@
           {"beamStrength":"FLT_MAX","beamDeform":1000000000000000},
           //--REAR BUMPER--
           {"beamPrecompression":1, "beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
-          {"beamSpring":501000,"beamDamp":60},
+          {"beamSpring":434793.173834,"beamDamp":52.071039},
           {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           //rear bumper main shape
           {"deformLimitExpansion":1.1},
@@ -916,7 +916,7 @@
 
           //rigids
           {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
-          {"beamSpring":121000,"beamDamp":120},
+          {"beamSpring":105009.928211,"beamDamp":104.142078},
           ["rb1rr","rb1"],
           ["rb2rr","rb2"],
           ["rb1","rb1ll"],
@@ -942,7 +942,7 @@
 
           //weak
           {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
-          {"beamSpring":71000,"beamDamp":120},
+          {"beamSpring":61617.395893,"beamDamp":104.142078},
           ["rb4r","rb1r"],
           ["rb1l","rb4l"],
           ["rb5r","rb3r"],
@@ -954,7 +954,7 @@
           ["rb4ll","rb2ll"],
 
           //rigidifier
-          {"beamSpring":12000,"beamDamp":150},
+          {"beamSpring":10414.207757,"beamDamp":130.177597},
           {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           ["rb1rr","rb6"],
           ["rb1r","rb6"],
@@ -987,7 +987,7 @@
           ["rb5ll","rb6"],
 
           //attach
-          {"beamSpring":301000,"beamDamp":40},
+          {"beamSpring":261223.044559,"beamDamp":34.714026},
           {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           {"disableTriangleBreaking":true},
           //r
@@ -1037,7 +1037,7 @@
 
           //rear bumper support beams
           {"beamType":"|SUPPORT", "beamLongBound":4},
-          {"beamSpring":401000,"beamDamp":50},
+          {"beamSpring":348008.109196,"beamDamp":43.392532},
           {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           {"beamPrecompression":0.98},
           {"optional":true},
@@ -1094,7 +1094,7 @@
           ["rb5rr","r3rr"],
           ["rb5ll","r3ll"],
 
-          {"beamSpring":501000,"beamDamp":20},
+          {"beamSpring":434793.173834,"beamDamp":17.357013},
           {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           {"beamPrecompression":0.98},
           {"optional":true},
@@ -1226,7 +1226,7 @@
           {"beamStrength":"FLT_MAX","beamDeform":1000000000000000},
           //--REAR BUMPER--
           {"beamPrecompression":1, "beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
-          {"beamSpring":501000,"beamDamp":60},
+          {"beamSpring":434793.173834,"beamDamp":52.071039},
           {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           //rear bumper main shape
           {"deformLimitExpansion":1.1},
@@ -1304,7 +1304,7 @@
 
           //rigids
           {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
-          {"beamSpring":121000,"beamDamp":120},
+          {"beamSpring":105009.928211,"beamDamp":104.142078},
           ["rb1rr","rb1"],
           ["rb2rr","rb2"],
           ["rb1","rb1ll"],
@@ -1330,7 +1330,7 @@
 
           //weak
           {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
-          {"beamSpring":71000,"beamDamp":120},
+          {"beamSpring":61617.395893,"beamDamp":104.142078},
           ["rb4r","rb1r"],
           ["rb1l","rb4l"],
           ["rb5r","rb3r"],
@@ -1342,7 +1342,7 @@
           ["rb4ll","rb2ll"],
 
           //rigidifier
-          {"beamSpring":12000,"beamDamp":150},
+          {"beamSpring":10414.207757,"beamDamp":130.177597},
           {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           ["rb1rr","rb6"],
           ["rb1r","rb6"],
@@ -1375,7 +1375,7 @@
           ["rb5ll","rb6"],
 
           //attach
-          {"beamSpring":301000,"beamDamp":40},
+          {"beamSpring":261223.044559,"beamDamp":34.714026},
           {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           {"disableTriangleBreaking":true},
           //r
@@ -1425,7 +1425,7 @@
 
           //rear bumper support beams
           {"beamType":"|SUPPORT", "beamLongBound":4},
-          {"beamSpring":401000,"beamDamp":50},
+          {"beamSpring":348008.109196,"beamDamp":43.392532},
           {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           {"beamPrecompression":0.98},
           {"optional":true},
@@ -1482,7 +1482,7 @@
           ["rb5rr","r3rr"],
           ["rb5ll","r3ll"],
 
-          {"beamSpring":501000,"beamDamp":20},
+          {"beamSpring":434793.173834,"beamDamp":17.357013},
           {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           {"beamPrecompression":0.98},
           {"optional":true},
@@ -1614,7 +1614,7 @@
           {"beamStrength":"FLT_MAX","beamDeform":1000000000000000},
           //--REAR BUMPER--
           {"beamPrecompression":1, "beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
-          {"beamSpring":501000,"beamDamp":60},
+          {"beamSpring":434793.173834,"beamDamp":52.071039},
           {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           //rear bumper main shape
           {"deformLimitExpansion":1.1},
@@ -1692,7 +1692,7 @@
 
           //rigids
           {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
-          {"beamSpring":121000,"beamDamp":120},
+          {"beamSpring":105009.928211,"beamDamp":104.142078},
           ["rb1rr","rb1"],
           ["rb2rr","rb2"],
           ["rb1","rb1ll"],
@@ -1718,7 +1718,7 @@
 
           //weak
           {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
-          {"beamSpring":71000,"beamDamp":120},
+          {"beamSpring":61617.395893,"beamDamp":104.142078},
           ["rb4r","rb1r"],
           ["rb1l","rb4l"],
           ["rb5r","rb3r"],
@@ -1730,7 +1730,7 @@
           ["rb4ll","rb2ll"],
 
           //rigidifier
-          {"beamSpring":12000,"beamDamp":150},
+          {"beamSpring":10414.207757,"beamDamp":130.177597},
           {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           ["rb1rr","rb6"],
           ["rb1r","rb6"],
@@ -1763,7 +1763,7 @@
           ["rb5ll","rb6"],
 
           //attach
-          {"beamSpring":301000,"beamDamp":40},
+          {"beamSpring":261223.044559,"beamDamp":34.714026},
           {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           {"disableTriangleBreaking":true},
           //r
@@ -1813,7 +1813,7 @@
 
           //rear bumper support beams
           {"beamType":"|SUPPORT", "beamLongBound":4},
-          {"beamSpring":401000,"beamDamp":50},
+          {"beamSpring":348008.109196,"beamDamp":43.392532},
           {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           {"beamPrecompression":0.98},
           {"optional":true},
@@ -1870,7 +1870,7 @@
           ["rb5rr","r3rr"],
           ["rb5ll","r3ll"],
 
-          {"beamSpring":501000,"beamDamp":20},
+          {"beamSpring":434793.173834,"beamDamp":17.357013},
           {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           {"beamPrecompression":0.98},
           {"optional":true},

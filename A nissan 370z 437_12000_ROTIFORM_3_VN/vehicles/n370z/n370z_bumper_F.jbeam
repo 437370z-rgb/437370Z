@@ -63,7 +63,7 @@
           {"beamStrength":"FLT_MAX","beamDeform":1000000000000000},
           //--FRONT BUMPER--
           {"beamPrecompression":1, "beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
-          {"beamSpring":501000,"beamDamp":60},
+          {"beamSpring":434793.173834,"beamDamp":52.071039},
           {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           //front bumper main shape
           {"deformLimitExpansion":1.1},
@@ -174,7 +174,7 @@
 
           //rigids
           {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
-          {"beamSpring":151000,"beamDamp":120},
+          {"beamSpring":131045.447603,"beamDamp":104.142078},
           {"deformGroup":"foglightglass_R_break"},
           ["fb1rr","fb1"],
           ["fb2rr","fb2"],
@@ -204,7 +204,7 @@
           ["fb5ll","fb1ll"],
 
           //weak
-          {"beamSpring":81000,"beamDamp":120},
+          {"beamSpring":70295.902356,"beamDamp":104.142078},
           {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           ["fb4rr","fb1r"],
           ["fb1l","fb4ll"],
@@ -220,7 +220,7 @@
           ["fb0ll","fb1ll"],
 
           //rigidifier
-          {"beamSpring":12000,"beamDamp":150},
+          {"beamSpring":10414.207757,"beamDamp":130.177597},
           {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           ["fb0rr","fb7"],
           ["fb0r","fb7"],
@@ -256,7 +256,7 @@
           ["fb6ll","fb7"],
 
           //attach
-          {"beamSpring":401000,"beamDamp":60},
+          {"beamSpring":348008.109196,"beamDamp":52.071039},
           {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           {"disableTriangleBreaking":true},
           //r
@@ -319,7 +319,7 @@
 
           //front bumper support beams
           {"beamType":"|SUPPORT", "beamLongBound":4},
-          {"beamSpring":301000,"beamDamp":50},
+          {"beamSpring":261223.044559,"beamDamp":43.392532},
           {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           {"optional":true},
           ["fb4rr","fe5r"],
@@ -360,7 +360,7 @@
 
           //bumper bar
           {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
-          {"beamSpring":601000,"beamDamp":50},
+          {"beamSpring":521578.238471,"beamDamp":43.392532},
           {"beamPrecompression":0.80},
           //vertical
           ["fb0rr","f16rr"],
@@ -576,7 +576,7 @@
           {"beamStrength":"FLT_MAX","beamDeform":1000000000000000},
           //--FRONT BUMPER--
           {"beamPrecompression":1, "beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
-          {"beamSpring":501000,"beamDamp":60},
+          {"beamSpring":434793.173834,"beamDamp":52.071039},
           {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           //front bumper main shape
           {"deformLimitExpansion":1.1},
@@ -687,7 +687,7 @@
 
           //rigids
           {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
-          {"beamSpring":151000,"beamDamp":120},
+          {"beamSpring":131045.447603,"beamDamp":104.142078},
           {"deformGroup":"foglightglass_R_break"},
           ["fb1rr","fb1"],
           ["fb2rr","fb2"],
@@ -717,7 +717,7 @@
           ["fb5ll","fb1ll"],
 
           //weak
-          {"beamSpring":81000,"beamDamp":120},
+          {"beamSpring":70295.902356,"beamDamp":104.142078},
           {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           ["fb4rr","fb1r"],
           ["fb1l","fb4ll"],
@@ -733,7 +733,7 @@
           ["fb0ll","fb1ll"],
 
           //rigidifier
-          {"beamSpring":12000,"beamDamp":150},
+          {"beamSpring":10414.207757,"beamDamp":130.177597},
           {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           ["fb0rr","fb7"],
           ["fb0r","fb7"],
@@ -769,7 +769,7 @@
           ["fb6ll","fb7"],
 
           //attach
-          {"beamSpring":401000,"beamDamp":60},
+          {"beamSpring":348008.109196,"beamDamp":52.071039},
           {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           {"disableTriangleBreaking":true},
           //r
@@ -832,7 +832,7 @@
 
           //front bumper support beams
           {"beamType":"|SUPPORT", "beamLongBound":4},
-          {"beamSpring":301000,"beamDamp":50},
+          {"beamSpring":261223.044559,"beamDamp":43.392532},
           {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           {"optional":true},
           ["fb4rr","fe5r"],
@@ -873,7 +873,7 @@
 
           //bumper bar
           {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
-          {"beamSpring":601000,"beamDamp":50},
+          {"beamSpring":521578.238471,"beamDamp":43.392532},
           {"beamPrecompression":0.80},
           //vertical
           ["fb0rr","f16rr"],
@@ -1088,7 +1088,7 @@
           {"beamStrength":"FLT_MAX","beamDeform":1000000000000000},
           //--FRONT BUMPER--
           {"beamPrecompression":1, "beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
-          {"beamSpring":501000,"beamDamp":60},
+          {"beamSpring":434793.173834,"beamDamp":52.071039},
           {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           //front bumper main shape
           {"deformLimitExpansion":1.1},
@@ -1199,7 +1199,7 @@
 
           //rigids
           {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
-          {"beamSpring":151000,"beamDamp":120},
+          {"beamSpring":131045.447603,"beamDamp":104.142078},
           {"deformGroup":"foglightglass_R_break"},
           ["fb1rr","fb1"],
           ["fb2rr","fb2"],
@@ -1229,7 +1229,7 @@
           ["fb5ll","fb1ll"],
 
           //weak
-          {"beamSpring":81000,"beamDamp":120},
+          {"beamSpring":70295.902356,"beamDamp":104.142078},
           {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           ["fb4rr","fb1r"],
           ["fb1l","fb4ll"],
@@ -1245,7 +1245,7 @@
           ["fb0ll","fb1ll"],
 
           //rigidifier
-          {"beamSpring":12000,"beamDamp":150},
+          {"beamSpring":10414.207757,"beamDamp":130.177597},
           {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           ["fb0rr","fb7"],
           ["fb0r","fb7"],
@@ -1281,7 +1281,7 @@
           ["fb6ll","fb7"],
 
           //attach
-          {"beamSpring":401000,"beamDamp":60},
+          {"beamSpring":348008.109196,"beamDamp":52.071039},
           {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           {"disableTriangleBreaking":true},
           //r
@@ -1344,7 +1344,7 @@
 
           //front bumper support beams
           {"beamType":"|SUPPORT", "beamLongBound":4},
-          {"beamSpring":301000,"beamDamp":50},
+          {"beamSpring":261223.044559,"beamDamp":43.392532},
           {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           {"optional":true},
           ["fb4rr","fe5r"],
@@ -1385,7 +1385,7 @@
 
           //bumper bar
           {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
-          {"beamSpring":601000,"beamDamp":50},
+          {"beamSpring":521578.238471,"beamDamp":43.392532},
           {"beamPrecompression":0.80},
           //vertical
           ["fb0rr","f16rr"],
@@ -1596,7 +1596,7 @@
           {"beamStrength":"FLT_MAX","beamDeform":1000000000000000},
           //--FRONT BUMPER--
           {"beamPrecompression":1, "beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
-          {"beamSpring":501000,"beamDamp":60},
+          {"beamSpring":434793.173834,"beamDamp":52.071039},
           {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           //front bumper main shape
           {"deformLimitExpansion":1.1},
@@ -1707,7 +1707,7 @@
 
           //rigids
           {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
-          {"beamSpring":151000,"beamDamp":120},
+          {"beamSpring":131045.447603,"beamDamp":104.142078},
           {"deformGroup":"foglightglass_R_break"},
           ["fb1rr","fb1"],
           ["fb2rr","fb2"],
@@ -1737,7 +1737,7 @@
           ["fb5ll","fb1ll"],
 
           //weak
-          {"beamSpring":81000,"beamDamp":120},
+          {"beamSpring":70295.902356,"beamDamp":104.142078},
           {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           ["fb4rr","fb1r"],
           ["fb1l","fb4ll"],
@@ -1753,7 +1753,7 @@
           ["fb0ll","fb1ll"],
 
           //rigidifier
-          {"beamSpring":12000,"beamDamp":150},
+          {"beamSpring":10414.207757,"beamDamp":130.177597},
           {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           ["fb0rr","fb7"],
           ["fb0r","fb7"],
@@ -1789,7 +1789,7 @@
           ["fb6ll","fb7"],
 
           //attach
-          {"beamSpring":401000,"beamDamp":60},
+          {"beamSpring":348008.109196,"beamDamp":52.071039},
           {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           {"disableTriangleBreaking":true},
           //r
@@ -1852,7 +1852,7 @@
 
           //front bumper support beams
           {"beamType":"|SUPPORT", "beamLongBound":4},
-          {"beamSpring":301000,"beamDamp":50},
+          {"beamSpring":261223.044559,"beamDamp":43.392532},
           {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           {"optional":true},
           ["fb4rr","fe5r"],
@@ -1893,7 +1893,7 @@
 
           //bumper bar
           {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
-          {"beamSpring":601000,"beamDamp":50},
+          {"beamSpring":521578.238471,"beamDamp":43.392532},
           {"beamPrecompression":0.80},
           //vertical
           ["fb0rr","f16rr"],
@@ -2109,7 +2109,7 @@
           {"beamStrength":"FLT_MAX","beamDeform":1000000000000000},
           //--FRONT BUMPER--
           {"beamPrecompression":1, "beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
-          {"beamSpring":501000,"beamDamp":60},
+          {"beamSpring":434793.173834,"beamDamp":52.071039},
           {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           //front bumper main shape
           {"deformLimitExpansion":1.1},
@@ -2220,7 +2220,7 @@
 
           //rigids
           {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
-          {"beamSpring":151000,"beamDamp":120},
+          {"beamSpring":131045.447603,"beamDamp":104.142078},
           {"deformGroup":"foglightglass_R_break"},
           ["fb1rr","fb1"],
           ["fb2rr","fb2"],
@@ -2250,7 +2250,7 @@
           ["fb5ll","fb1ll"],
 
           //weak
-          {"beamSpring":81000,"beamDamp":120},
+          {"beamSpring":70295.902356,"beamDamp":104.142078},
           {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           ["fb4rr","fb1r"],
           ["fb1l","fb4ll"],
@@ -2266,7 +2266,7 @@
           ["fb0ll","fb1ll"],
 
           //rigidifier
-          {"beamSpring":12000,"beamDamp":150},
+          {"beamSpring":10414.207757,"beamDamp":130.177597},
           {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           ["fb0rr","fb7"],
           ["fb0r","fb7"],
@@ -2302,7 +2302,7 @@
           ["fb6ll","fb7"],
 
           //attach
-          {"beamSpring":401000,"beamDamp":60},
+          {"beamSpring":348008.109196,"beamDamp":52.071039},
           {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           {"disableTriangleBreaking":true},
           //r
@@ -2365,7 +2365,7 @@
 
           //front bumper support beams
           {"beamType":"|SUPPORT", "beamLongBound":4},
-          {"beamSpring":301000,"beamDamp":50},
+          {"beamSpring":261223.044559,"beamDamp":43.392532},
           {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           {"optional":true},
           ["fb4rr","fe5r"],
@@ -2406,7 +2406,7 @@
 
           //bumper bar
           {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
-          {"beamSpring":601000,"beamDamp":50},
+          {"beamSpring":521578.238471,"beamDamp":43.392532},
           {"beamPrecompression":0.80},
           //vertical
           ["fb0rr","f16rr"],
@@ -2622,7 +2622,7 @@
           {"beamStrength":"FLT_MAX","beamDeform":1000000000000000},
           //--FRONT BUMPER--
           {"beamPrecompression":1, "beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
-          {"beamSpring":501000,"beamDamp":60},
+          {"beamSpring":434793.173834,"beamDamp":52.071039},
           {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           //front bumper main shape
           {"deformLimitExpansion":1.1},
@@ -2733,7 +2733,7 @@
 
           //rigids
           {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
-          {"beamSpring":151000,"beamDamp":120},
+          {"beamSpring":131045.447603,"beamDamp":104.142078},
           {"deformGroup":"foglightglass_R_break"},
           ["fb1rr","fb1"],
           ["fb2rr","fb2"],
@@ -2763,7 +2763,7 @@
           ["fb5ll","fb1ll"],
 
           //weak
-          {"beamSpring":81000,"beamDamp":120},
+          {"beamSpring":70295.902356,"beamDamp":104.142078},
           {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           ["fb4rr","fb1r"],
           ["fb1l","fb4ll"],
@@ -2779,7 +2779,7 @@
           ["fb0ll","fb1ll"],
 
           //rigidifier
-          {"beamSpring":12000,"beamDamp":150},
+          {"beamSpring":10414.207757,"beamDamp":130.177597},
           {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           ["fb0rr","fb7"],
           ["fb0r","fb7"],
@@ -2815,7 +2815,7 @@
           ["fb6ll","fb7"],
 
           //attach
-          {"beamSpring":401000,"beamDamp":60},
+          {"beamSpring":348008.109196,"beamDamp":52.071039},
           {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           {"disableTriangleBreaking":true},
           //r
@@ -2878,7 +2878,7 @@
 
           //front bumper support beams
           {"beamType":"|SUPPORT", "beamLongBound":4},
-          {"beamSpring":301000,"beamDamp":50},
+          {"beamSpring":261223.044559,"beamDamp":43.392532},
           {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           {"optional":true},
           ["fb4rr","fe5r"],
@@ -2919,7 +2919,7 @@
 
           //bumper bar
           {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
-          {"beamSpring":601000,"beamDamp":50},
+          {"beamSpring":521578.238471,"beamDamp":43.392532},
           {"beamPrecompression":0.80},
           //vertical
           ["fb0rr","f16rr"],

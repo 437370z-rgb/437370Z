@@ -42,7 +42,7 @@
         {"beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
         {"breakGroup":""},
         {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
-        {"beamSpring":1501000,"beamDamp":25},
+        {"beamSpring":1302643.820209,"beamDamp":21.696266},
         //rear wheel
         ["rw1r","rw1rr"],
         ["rw1l","rw1ll"],
@@ -59,9 +59,9 @@
         {"numRays":16},
 
         //hub options
-        {"hubTreadBeamSpring":1101000, "hubTreadBeamDamp":14},
-        {"hubPeripheryBeamSpring":1101000, "hubPeripheryBeamDamp":14},
-        {"hubSideBeamSpring":1751000, "hubSideBeamDamp":14},
+        {"hubTreadBeamSpring":955503.561659, "hubTreadBeamDamp":12.149909},
+        {"hubPeripheryBeamSpring":955503.561659, "hubPeripheryBeamDamp":12.149909},
+        {"hubSideBeamSpring":1519606.481803, "hubSideBeamDamp":12.149909},
         {"hubNodeWeight":0.52},
         {"hubNodeMaterial":"|NM_METAL"},
         {"hubFrictionCoef":0.5},

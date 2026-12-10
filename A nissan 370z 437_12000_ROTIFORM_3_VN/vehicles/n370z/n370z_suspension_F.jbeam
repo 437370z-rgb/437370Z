@@ -104,7 +104,7 @@
     "torsionbars": [
       ["id1:", "id2:", "id3:", "id4:"],
       // MOD: stronger steering arm rigidifier, still deformable
-      {"spring": 250000, "damp": 0, "deform":1000000000000000, "strength":1000000000000000},
+      {"spring":216962.661594, "damp":0, "deform":1000000000000000, "strength":1000000000000000},
       //rigidify steering arm
       ["fw1rr", "fw1r", "fh1r", "fh3r"],
       ["fw1ll", "fw1l", "fh1l", "fh3l"]
@@ -114,7 +114,7 @@
       {"beamStrength":"FLT_MAX","beamDeform":1000000000000000},
       //--FRONT SUBFRAME--
       {"beamPrecompression": 1, "beamType": "|NORMAL", "beamLongBound": 1, "beamShortBound": 1},
-      {"beamSpring": 7501000, "beamDamp": 180},
+      {"beamSpring":6509747.69846, "beamDamp":156.213116},
       {"beamDeform":1000000000000000, "beamStrength":"FLT_MAX"},
       {"deformLimitExpansion": 1.1},
       //main shape length
@@ -133,7 +133,7 @@
       ["fx1l", "fx6l"],
 
       //crossing
-      {"beamSpring": 6501000, "beamDamp": 140},
+      {"beamSpring":5641897.052085, "beamDamp":121.49909},
       {"deformLimitExpansion": ""},
       {"beamDeform":1000000000000000, "beamStrength":"FLT_MAX"},
       ["fx6r", "fx2l"],
@@ -157,7 +157,7 @@
       ["fx4r", "fx1r"],
 
       //steering box
-      {"beamSpring": 6501000, "beamDamp": 180},
+      {"beamSpring":5641897.052085, "beamDamp":156.213116},
       {"beamDeform":1000000000000000, "beamStrength":"FLT_MAX"},
       {"deformLimitExpansion": 1.1},
       ["fx5r", "fx5l"],
@@ -179,7 +179,7 @@
 
       //attach to body
       //front
-      {"beamSpring": 6001000, "beamDamp": 200},
+      {"beamSpring":5207971.728897, "beamDamp":173.570129},
       {"beamDeform":1000000000000000, "beamStrength":"FLT_MAX"},
       {"breakGroup": "subframemount_FFR"},
       ["fx6r", "f10rr"],
@@ -200,7 +200,7 @@
       ["fx1l", "f11ll"],
       ["fx1l", "f11rr"],
       //rear
-      {"beamSpring": 7001000, "beamDamp": 200},
+      {"beamSpring":6075822.375273, "beamDamp":173.570129},
       {"beamDeform":1000000000000000, "beamStrength":"FLT_MAX"},
       {"breakGroup": "subframemount_FRR"},
       ["fx4r", "f1r"],
@@ -217,7 +217,7 @@
       {"breakGroup": ""},
 
       //crunchiness beams
-      {"beamSpring": 501000, "beamDamp": 100},
+      {"beamSpring":434793.173834, "beamDamp":86.785065},
       {"beamDeform":1000000000000000, "beamStrength":"FLT_MAX"},
       ["fx2l", "f2l"],
       ["fx2r", "f2r"],
@@ -230,7 +230,7 @@
 
       //limiter
       {"beamPrecompression": 1.0, "beamType": "|SUPPORT", "beamLongBound": 2},
-      {"beamSpring": 4001000, "beamDamp": 180},
+      {"beamSpring":3472270.436147, "beamDamp":156.213116},
       {"beamDeform":1000000000000000, "beamStrength":"FLT_MAX"},
       ["fx2r", "f6rr"],
       ["fx2l", "f6ll"],
@@ -247,7 +247,7 @@
 
       // MOD: strengthen hub/knuckle structure (more impact survival)
       {"beamDeform":1000000000000000, "beamStrength":"FLT_MAX"},
-      {"beamSpring": 7401000, "beamDamp": 100},
+      {"beamSpring":6422962.633823, "beamDamp":86.785065},
 
       //front hub
       {"deformLimitExpansion": 1.1},
@@ -274,7 +274,7 @@
       ["fw2l", "fh5l"],
       {"deformGroup": ""},
 
-      {"beamSpring": 7401000, "beamDamp": 100},
+      {"beamSpring":6422962.633823, "beamDamp":86.785065},
       {"optional": true},
 
       //attach to wheel
@@ -283,23 +283,23 @@
 
       {"breakGroup": "wheel_FR"},
       ["fh1r", "fw1r", {"name": "axle_FR"}],
-      ["fh3r", "fw1r", {"beamSpring": 12001000, "beamDamp": 20}],
+      ["fh3r", "fw1r", {"beamSpring":10415075.607148, "beamDamp":17.357013}],
       ["fh4r", "fw1r"],
       ["fh5r", "fw1r"],
       ["fw2r", "fw1r"],
       ["fh1r", "fw1rr"],
-      ["fh3r", "fw1rr", {"beamSpring": 12001000, "beamDamp": 20}],
+      ["fh3r", "fw1rr", {"beamSpring":10415075.607148, "beamDamp":17.357013}],
       ["fh5r", "fw1rr"],
       ["fw2r", "fw1rr"],
 
       {"breakGroup": "wheel_FL"},
       ["fh1l", "fw1l", {"name": "axle_FL"}],
-      ["fh3l", "fw1l", {"beamSpring": 12001000, "beamDamp": 20}],
+      ["fh3l", "fw1l", {"beamSpring":10415075.607148, "beamDamp":17.357013}],
       ["fh4l", "fw1l"],
       ["fh5l", "fw1l"],
       ["fw2l", "fw1l"],
       ["fh1l", "fw1ll"],
-      ["fh3l", "fw1ll", {"beamSpring": 12001000, "beamDamp": 20}],
+      ["fh3l", "fw1ll", {"beamSpring":10415075.607148, "beamDamp":17.357013}],
       ["fh5l", "fw1ll"],
       ["fw2l", "fw1ll"],
 
@@ -317,18 +317,18 @@
 
       // MOD: stronger arms (strength/deform up, spring unchanged to avoid sim instability)
       {"beamDeform":1000000000000000, "beamStrength":"FLT_MAX"},
-      {"beamSpring": 20001000, "beamDamp": 2000},
+      {"beamSpring":17357880.77815, "beamDamp":1735.701293},
       ["fx2r", "fh1r", {"dampCutoffHz": 500}],
       ["fx2l", "fh1l", {"dampCutoffHz": 500}],
 
       {"beamDeform":1000000000000000, "beamStrength":"FLT_MAX"},
-      {"beamSpring": 15001000, "beamDamp": 4000},
+      {"beamSpring":13018627.546274, "beamDamp":3471.402586},
       ["fx1r", "fw2r", {"beamPrecompression": "$caster_FR", "beamPrecompressionTime": 0.5, "dampCutoffHz": 500}],
       ["fx1l", "fw2l", {"beamPrecompression": "$caster_FR", "beamPrecompressionTime": 0.5, "dampCutoffHz": 500}],
       {"deformGroup": ""},
 
       //strut structure stuff
-      {"beamSpring": 1501000, "beamDamp": 125, "beamDeform":1000000000000000, "beamStrength":"FLT_MAX"},
+      {"beamSpring":1302643.820209, "beamDamp":108.481331, "beamDeform":1000000000000000, "beamStrength":"FLT_MAX"},
       ["fh4r", "fs2r"],
       ["fh4l", "fs2l"],
       ["fh3r", "fs2r"],
@@ -337,7 +337,7 @@
       ["fh5l", "fs2l"],
 
       //damper
-      {"beamSpring": 0, "beamDamp": 5000},
+      {"beamSpring":0, "beamDamp":4339.253232},
       ["f1rr", "fh1r", {"dampCutoffHz": 500}],
       ["f1ll", "fh1l", {"dampCutoffHz": 500}],
       ["f5rr", "fh4r", {"dampCutoffHz": 500}],
@@ -346,7 +346,7 @@
       //front limiters
       {"deformLimitExpansion": ""},
       {"beamPrecompression": 0.7, "beamType": "|SUPPORT", "beamLongBound": 3},
-      {"beamSpring": 8001000, "beamDamp": 600, "beamDeform":1000000000000000, "beamStrength":"FLT_MAX"},
+      {"beamSpring":6943673.021648, "beamDamp":520.710388, "beamDeform":1000000000000000, "beamStrength":"FLT_MAX"},
       //firewall
       {"optional": true},
       ["fw1rr", "f19rr", {"beamPrecompression": 0.65}],
@@ -381,7 +381,7 @@
 
       //steering limit
       {"beamPrecompression": 1, "beamType": "|SUPPORT", "beamLongBound": 3},
-      {"beamSpring": 5001000, "beamDamp": 500, "beamDeform":1000000000000000, "beamStrength":"FLT_MAX"},
+      {"beamSpring":4340121.082522, "beamDamp":433.925323, "beamDeform":1000000000000000, "beamStrength":"FLT_MAX"},
       {"beamPrecompression": 0.58},
       ["fh3r", "fx2r"],
       ["fh3l", "fx2l"],
@@ -392,10 +392,10 @@
 
       //suspension travel hard limit
       {"beamPrecompression": 1.0, "beamType": "|BOUNDED", "beamLongBound": 1, "beamShortBound": 1},
-      {"beamSpring": 0, "beamDamp": 100, "beamDeform":1000000000000000, "beamStrength":"FLT_MAX"},
-      {"beamLimitSpring": 1001000, "beamLimitDamp": 1000},
-      ["fh1r", "fs1r", {"longBoundRange": 0.11, "shortBoundRange": 0.10, "boundZone": 0.025, "beamLimitDampRebound": 0, "dampCutoffHz": 500}],
-      ["fh1l", "fs1l", {"longBoundRange": 0.11, "shortBoundRange": 0.10, "boundZone": 0.025, "beamLimitDampRebound": 0, "dampCutoffHz": 500}],
+      {"beamSpring":0, "beamDamp":86.785065, "beamDeform":1000000000000000, "beamStrength":"FLT_MAX"},
+      {"beamLimitSpring":868718.497022, "beamLimitDamp":867.850646},
+      ["fh1r", "fs1r", {"longBoundRange": 0.11, "shortBoundRange": 0.10, "boundZone": 0.025, "beamLimitDampRebound":0, "dampCutoffHz": 500}],
+      ["fh1l", "fs1l", {"longBoundRange": 0.11, "shortBoundRange": 0.10, "boundZone": 0.025, "beamLimitDampRebound":0, "dampCutoffHz": 500}],
       {"beamPrecompression": 1, "beamType": "|NORMAL", "beamLongBound": 1.0, "beamShortBound": 1.0},
       {"deformLimitExpansion": 1.1}
     ],
@@ -494,25 +494,25 @@
       //front springs
       {"beamPrecompression": 1, "beamType": "|NORMAL"},
       {"beamDeform":1000000000000000, "beamStrength":"FLT_MAX"},
-      {"beamSpring": 26000, "beamDamp": 0},
+      {"beamSpring":22564.116806, "beamDamp":0},
       ["fh4r", "fs1r", {"name": "spring_FR", "precompressionRange": 0.03, "soundFile": "event:>Vehicle>Suspension>car_modn_med_01>spring_compress_01", "colorFactor": 0.5, "attackFactor": 30, "volumeFactor": 1.6, "decayFactor": 6, "pitchFactor": 0.2, "maxStress": 5300}],
       ["fh4l", "fs1l", {"name": "spring_FL", "precompressionRange": 0.03, "soundFile": "event:>Vehicle>Suspension>car_modn_med_01>spring_compress_01", "colorFactor": 0.5, "attackFactor": 30, "volumeFactor": 1.6, "decayFactor": 6, "pitchFactor": 0.2, "maxStress": 5300}],
       //dampers
       {"beamPrecompression": 1, "beamType": "|BOUNDED", "beamLongBound": 1, "beamShortBound": 1},
-      {"beamSpring": 0, "beamDamp": 5500},
-      {"beamLimitSpring": 0, "beamLimitDamp": 0},
-      ["fh1r", "fs1r", {"name": "shock_FR", "beamDampFast": 1667, "beamDampRebound": 8200, "beamDampReboundFast": 2733, "beamDampVelocitySplit": 0.18, "dampCutoffHz": 500}],
-      ["fh1l", "fs1l", {"name": "shock_FL", "beamDampFast": 1667, "beamDampRebound": 8200, "beamDampReboundFast": 2733, "beamDampVelocitySplit": 0.18, "dampCutoffHz": 500}],
+      {"beamSpring":0, "beamDamp":4773.178555},
+      {"beamLimitSpring":0, "beamLimitDamp":0},
+      ["fh1r", "fs1r", {"name": "shock_FR", "beamDampFast":1446.707028, "beamDampRebound":7116.3753, "beamDampReboundFast":2371.835817, "beamDampVelocitySplit": 0.18, "dampCutoffHz": 500}],
+      ["fh1l", "fs1l", {"name": "shock_FL", "beamDampFast":1446.707028, "beamDampRebound":7116.3753, "beamDampReboundFast":2371.835817, "beamDampVelocitySplit": 0.18, "dampCutoffHz": 500}],
       //soft initial bumpstop
-      {"beamSpring": 0, "beamDamp": 0},
-      {"beamLimitSpring": 61000, "beamLimitDamp": 1000},
-      ["fh4r", "fs1r", {"longBoundRange": 1, "shortBoundRange": 0.04, "boundZone": 0.1, "beamLimitDampRebound": 0, "dampCutoffHz": 500}],
-      ["fh4l", "fs1l", {"longBoundRange": 1, "shortBoundRange": 0.04, "boundZone": 0.1, "beamLimitDampRebound": 0, "dampCutoffHz": 500}],
+      {"beamSpring":0, "beamDamp":0},
+      {"beamLimitSpring":52938.889429, "beamLimitDamp":867.850646},
+      ["fh4r", "fs1r", {"longBoundRange": 1, "shortBoundRange": 0.04, "boundZone": 0.1, "beamLimitDampRebound":0, "dampCutoffHz": 500}],
+      ["fh4l", "fs1l", {"longBoundRange": 1, "shortBoundRange": 0.04, "boundZone": 0.1, "beamLimitDampRebound":0, "dampCutoffHz": 500}],
       //hard bump stop
-      {"beamSpring": 0, "beamDamp": 0},
-      {"beamLimitSpring": 251000, "beamLimitDamp": 10000},
-      ["fh4r", "fs1r", {"longBoundRange": 0.05, "shortBoundRange": 0.07, "boundZone": 0.05, "beamLimitDampRebound": 0, "dampCutoffHz": 500}],
-      ["fh4l", "fs1l", {"longBoundRange": 0.05, "shortBoundRange": 0.07, "boundZone": 0.05, "beamLimitDampRebound": 0, "dampCutoffHz": 500}],
+      {"beamSpring":0, "beamDamp":0},
+      {"beamLimitSpring":217830.51224, "beamLimitDamp":8678.506464},
+      ["fh4r", "fs1r", {"longBoundRange": 0.05, "shortBoundRange": 0.07, "boundZone": 0.05, "beamLimitDampRebound":0, "dampCutoffHz": 500}],
+      ["fh4l", "fs1l", {"longBoundRange": 0.05, "shortBoundRange": 0.07, "boundZone": 0.05, "beamLimitDampRebound":0, "dampCutoffHz": 500}],
       {"beamPrecompression": 1, "beamType": "|NORMAL", "beamLongBound": 1.0, "beamShortBound": 1.0}
     ]
   },
@@ -534,25 +534,25 @@
       //front progressive springs
       {"beamPrecompression": 1, "beamType": "|BOUNDED", "beamLongBound": 1, "beamShortBound": 1},
       {"beamDeform":1000000000000000, "beamStrength":"FLT_MAX"},
-      {"beamSpring": 45000, "beamDamp": 0},
-      {"beamLimitSpring": 54000, "beamLimitDamp": 0},
+      {"beamSpring":39053.279087, "beamDamp":0},
+      {"beamLimitSpring":46863.934904, "beamLimitDamp":0},
       ["fh4r", "fs1r", {"precompressionRange": 0.015, "longBoundRange": 1, "shortBoundRange": 0.01, "boundZone": 0.08, "soundFile": "event:>Vehicle>Suspension>car_modn_med_01>spring_compress_01", "colorFactor": 0.5, "attackFactor": 10, "volumeFactor": 1.6, "decayMode": 1, "decayFactor": 7, "pitchFactor": 0.35, "maxStress": 5600}],
       ["fh4l", "fs1l", {"precompressionRange": 0.015, "longBoundRange": 1, "shortBoundRange": 0.01, "boundZone": 0.08, "soundFile": "event:>Vehicle>Suspension>car_modn_med_01>spring_compress_01", "colorFactor": 0.5, "attackFactor": 10, "volumeFactor": 1.6, "decayMode": 1, "decayFactor": 7, "pitchFactor": 0.35, "maxStress": 5600}],
       //dampers
-      {"beamSpring": 0, "beamDamp": 7500},
-      {"beamLimitSpring": 0, "beamLimitDamp": 0},
-      ["fh1r", "fs1r", {"beamDampFast": 2500, "beamDampRebound": 14500, "beamDampReboundFast": 4833, "beamDampVelocitySplit": 0.08, "dampCutoffHz": 500}],
-      ["fh1l", "fs1l", {"beamDampFast": 2500, "beamDampRebound": 14500, "beamDampReboundFast": 4833, "beamDampVelocitySplit": 0.08, "dampCutoffHz": 500}],
+      {"beamSpring":0, "beamDamp":6508.879848},
+      {"beamLimitSpring":0, "beamLimitDamp":0},
+      ["fh1r", "fs1r", {"beamDampFast":2169.626616, "beamDampRebound":12583.834372, "beamDampReboundFast":4194.322174, "beamDampVelocitySplit": 0.08, "dampCutoffHz": 500}],
+      ["fh1l", "fs1l", {"beamDampFast":2169.626616, "beamDampRebound":12583.834372, "beamDampReboundFast":4194.322174, "beamDampVelocitySplit": 0.08, "dampCutoffHz": 500}],
       //soft initial bumpstop
-      {"beamSpring": 0, "beamDamp": 0},
-      {"beamLimitSpring": 61000, "beamLimitDamp": 1000},
-      ["fh4r", "fs1r", {"longBoundRange": 1, "shortBoundRange": 0.055, "boundZone": 0.1, "beamLimitDampRebound": 0, "dampCutoffHz": 500}],
-      ["fh4l", "fs1l", {"longBoundRange": 1, "shortBoundRange": 0.055, "boundZone": 0.1, "beamLimitDampRebound": 0, "dampCutoffHz": 500}],
+      {"beamSpring":0, "beamDamp":0},
+      {"beamLimitSpring":52938.889429, "beamLimitDamp":867.850646},
+      ["fh4r", "fs1r", {"longBoundRange": 1, "shortBoundRange": 0.055, "boundZone": 0.1, "beamLimitDampRebound":0, "dampCutoffHz": 500}],
+      ["fh4l", "fs1l", {"longBoundRange": 1, "shortBoundRange": 0.055, "boundZone": 0.1, "beamLimitDampRebound":0, "dampCutoffHz": 500}],
       //hard bump stop
-      {"beamSpring": 0, "beamDamp": 0},
-      {"beamLimitSpring": 251000, "beamLimitDamp": 10000},
-      ["fh4r", "fs1r", {"longBoundRange": 0.04, "shortBoundRange": 0.08, "boundZone": 0.05, "beamLimitDampRebound": 0, "dampCutoffHz": 500}],
-      ["fh4l", "fs1l", {"longBoundRange": 0.04, "shortBoundRange": 0.08, "boundZone": 0.05, "beamLimitDampRebound": 0, "dampCutoffHz": 500}],
+      {"beamSpring":0, "beamDamp":0},
+      {"beamLimitSpring":217830.51224, "beamLimitDamp":8678.506464},
+      ["fh4r", "fs1r", {"longBoundRange": 0.04, "shortBoundRange": 0.08, "boundZone": 0.05, "beamLimitDampRebound":0, "dampCutoffHz": 500}],
+      ["fh4l", "fs1l", {"longBoundRange": 0.04, "shortBoundRange": 0.08, "boundZone": 0.05, "beamLimitDampRebound":0, "dampCutoffHz": 500}],
       {"beamPrecompression": 1, "beamType": "|NORMAL", "beamLongBound": 1.0, "beamShortBound": 1.0}
     ]
   },
@@ -574,25 +574,25 @@
       //front progressive springs
       {"beamPrecompression": 1, "beamType": "|BOUNDED", "beamLongBound": 1, "beamShortBound": 1},
       {"beamDeform":1000000000000000, "beamStrength":"FLT_MAX"},
-      {"beamSpring": 55000, "beamDamp": 0},
-      {"beamLimitSpring": 64000, "beamLimitDamp": 0},
+      {"beamSpring":47731.785551, "beamDamp":0},
+      {"beamLimitSpring":55542.441368, "beamLimitDamp":0},
       ["fh4r", "fs1r", {"precompressionRange": 0.0, "longBoundRange": 1, "shortBoundRange": 0.01, "boundZone": 0.08, "soundFile": "event:>Vehicle>Suspension>car_modn_med_01>spring_compress_01", "colorFactor": 0.5, "attackFactor": 10, "volumeFactor": 1.6, "decayMode": 1, "decayFactor": 7, "pitchFactor": 0.35, "maxStress": 6600}],
       ["fh4l", "fs1l", {"precompressionRange": 0.0, "longBoundRange": 1, "shortBoundRange": 0.01, "boundZone": 0.08, "soundFile": "event:>Vehicle>Suspension>car_modn_med_01>spring_compress_01", "colorFactor": 0.5, "attackFactor": 10, "volumeFactor": 1.6, "decayMode": 1, "decayFactor": 7, "pitchFactor": 0.35, "maxStress": 6600}],
       //dampers
-      {"beamSpring": 0, "beamDamp": 7500},
-      {"beamLimitSpring": 0, "beamLimitDamp": 0},
-      ["fh1r", "fs1r", {"beamDampFast": 2500, "beamDampRebound": 14500, "beamDampReboundFast": 4833, "beamDampVelocitySplit": 0.08, "dampCutoffHz": 500}],
-      ["fh1l", "fs1l", {"beamDampFast": 2500, "beamDampRebound": 14500, "beamDampReboundFast": 4833, "beamDampVelocitySplit": 0.08, "dampCutoffHz": 500}],
+      {"beamSpring":0, "beamDamp":6508.879848},
+      {"beamLimitSpring":0, "beamLimitDamp":0},
+      ["fh1r", "fs1r", {"beamDampFast":2169.626616, "beamDampRebound":12583.834372, "beamDampReboundFast":4194.322174, "beamDampVelocitySplit": 0.08, "dampCutoffHz": 500}],
+      ["fh1l", "fs1l", {"beamDampFast":2169.626616, "beamDampRebound":12583.834372, "beamDampReboundFast":4194.322174, "beamDampVelocitySplit": 0.08, "dampCutoffHz": 500}],
       //soft initial bumpstop
-      {"beamSpring": 0, "beamDamp": 0},
-      {"beamLimitSpring": 61000, "beamLimitDamp": 1000},
-      ["fh4r", "fs1r", {"longBoundRange": 1, "shortBoundRange": 0.055, "boundZone": 0.1, "beamLimitDampRebound": 0, "dampCutoffHz": 500}],
-      ["fh4l", "fs1l", {"longBoundRange": 1, "shortBoundRange": 0.055, "boundZone": 0.1, "beamLimitDampRebound": 0, "dampCutoffHz": 500}],
+      {"beamSpring":0, "beamDamp":0},
+      {"beamLimitSpring":52938.889429, "beamLimitDamp":867.850646},
+      ["fh4r", "fs1r", {"longBoundRange": 1, "shortBoundRange": 0.055, "boundZone": 0.1, "beamLimitDampRebound":0, "dampCutoffHz": 500}],
+      ["fh4l", "fs1l", {"longBoundRange": 1, "shortBoundRange": 0.055, "boundZone": 0.1, "beamLimitDampRebound":0, "dampCutoffHz": 500}],
       //hard bump stop
-      {"beamSpring": 0, "beamDamp": 0},
-      {"beamLimitSpring": 251000, "beamLimitDamp": 10000},
-      ["fh4r", "fs1r", {"longBoundRange": 0.04, "shortBoundRange": 0.08, "boundZone": 0.05, "beamLimitDampRebound": 0, "dampCutoffHz": 500}],
-      ["fh4l", "fs1l", {"longBoundRange": 0.04, "shortBoundRange": 0.08, "boundZone": 0.05, "beamLimitDampRebound": 0, "dampCutoffHz": 500}],
+      {"beamSpring":0, "beamDamp":0},
+      {"beamLimitSpring":217830.51224, "beamLimitDamp":8678.506464},
+      ["fh4r", "fs1r", {"longBoundRange": 0.04, "shortBoundRange": 0.08, "boundZone": 0.05, "beamLimitDampRebound":0, "dampCutoffHz": 500}],
+      ["fh4l", "fs1l", {"longBoundRange": 0.04, "shortBoundRange": 0.08, "boundZone": 0.05, "beamLimitDampRebound":0, "dampCutoffHz": 500}],
       {"beamPrecompression": 1, "beamType": "|NORMAL", "beamLongBound": 1.0, "beamShortBound": 1.0}
     ]
   },
@@ -621,7 +621,7 @@
       //front springs without soft bump stop
       {"beamType": "|NORMAL"},
       {"beamDeform":1000000000000000, "beamStrength":"FLT_MAX"},
-      {"beamSpring": "$spring_F", "beamDamp": 0},
+      {"beamSpring": "$spring_F", "beamDamp":0},
       //IMPORTANT: if precompressionRange is ~= nil then it supersedes beamPrecompression.
       //The case() is for backwards compatibility for old configs containing the "rideheight_F" variable.
       //To change the base ride height, edit the springheight_F offset in the expression.
@@ -630,16 +630,16 @@
       //dampers
       {"beamPrecompression": 1.0, "beamType": "|BOUNDED", "beamLongBound": 1.0, "beamShortBound": 1.0},
       {"beamDeform":1000000000000000, "beamStrength":"FLT_MAX"},
-      {"beamLimitSpring": 0, "beamLimitDamp": 0},
-      {"beamSpring": 0, "beamDamp": "$damp_bump_F"},
+      {"beamLimitSpring":0, "beamLimitDamp":0},
+      {"beamSpring":0, "beamDamp": "$damp_bump_F"},
       ["fh1r", "fs1r", {"beamDampRebound": "$damp_rebound_F", "beamDampVelocitySplit": 0.15, "beamDampFast": "$=$damp_bump_F / 3", "beamDampReboundFast": "$=$damp_rebound_F / 3", "dampCutoffHz": 500}],
       ["fh1l", "fs1l", {"beamDampRebound": "$damp_rebound_F", "beamDampVelocitySplit": 0.15, "beamDampFast": "$=$damp_bump_F / 3", "beamDampReboundFast": "$=$damp_rebound_F / 3", "dampCutoffHz": 500}],
       //harder bump stop
       {"beamType": "|BOUNDED", "beamLongBound": 1.0},
-      {"beamSpring": 0, "beamDamp": 0},
-      {"beamLimitSpring": 251000, "beamLimitDamp": 10000},
-      ["fh4r", "fs1r", {"longBoundRange": 0.04, "shortBoundRange": 0.085, "boundZone": 0.025, "beamLimitDampRebound": 0, "dampCutoffHz": 500}],
-      ["fh4l", "fs1l", {"longBoundRange": 0.04, "shortBoundRange": 0.085, "boundZone": 0.025, "beamLimitDampRebound": 0, "dampCutoffHz": 500}],
+      {"beamSpring":0, "beamDamp":0},
+      {"beamLimitSpring":217830.51224, "beamLimitDamp":8678.506464},
+      ["fh4r", "fs1r", {"longBoundRange": 0.04, "shortBoundRange": 0.085, "boundZone": 0.025, "beamLimitDampRebound":0, "dampCutoffHz": 500}],
+      ["fh4l", "fs1l", {"longBoundRange": 0.04, "shortBoundRange": 0.085, "boundZone": 0.025, "beamLimitDampRebound":0, "dampCutoffHz": 500}],
       {"beamPrecompression": 1, "beamType": "|NORMAL", "beamLongBound": 1.0, "beamShortBound": 1.0}
     ]
   },
@@ -669,7 +669,7 @@
       //front springs without soft bump stop
       {"beamType": "|NORMAL"},
       {"beamDeform":1000000000000000, "beamStrength":"FLT_MAX"},
-      {"beamSpring": "$spring_F", "beamDamp": 0},
+      {"beamSpring": "$spring_F", "beamDamp":0},
       //IMPORTANT: if precompressionRange is ~= nil then it supersedes beamPrecompression.
       //The case() is for backwards compatibility for old configs containing the "rideheight_F" variable.
       //To change the base ride height, edit the springheight_F offset in the expression.
@@ -677,16 +677,16 @@
       ["fh4l", "fs1l", {"beamPrecompression": "$=$rideheight_F", "precompressionRange": "$=case($rideheight_F == nil, $springheight_F + 0.10, '')", "soundFile": "event:>Vehicle>Suspension>car_modn_med_01>spring_compress_01", "colorFactor": 0.4, "attackFactor": 10, "volumeFactor": 3.0, "decayMode": 1, "decayFactor": 6, "pitchFactor": 0.35, "maxStress": 4500}],
       //dampers
       {"beamPrecompression": 1.0, "beamType": "|BOUNDED", "beamLongBound": 1.0, "beamShortBound": 1.0},
-      {"beamLimitSpring": 0, "beamLimitDamp": 0},
-      {"beamSpring": 0, "beamDamp": "$damp_bump_F"},
+      {"beamLimitSpring":0, "beamLimitDamp":0},
+      {"beamSpring":0, "beamDamp": "$damp_bump_F"},
       ["fh1r", "fs1r", {"beamDampRebound": "$damp_rebound_F", "beamDampVelocitySplit": 1.5, "beamDampFast": "$damp_bump_F_fast", "beamDampReboundFast": "$damp_rebound_F", "dampCutoffHz": 500}],
       ["fh1l", "fs1l", {"beamDampRebound": "$damp_rebound_F", "beamDampVelocitySplit": 1.5, "beamDampFast": "$damp_bump_F_fast", "beamDampReboundFast": "$damp_rebound_F", "dampCutoffHz": 500}],
       //harder bump stop
       {"beamType": "|BOUNDED"},
-      {"beamSpring": 0, "beamDamp": 0},
-      {"beamLimitSpring": 251000, "beamLimitDamp": 4000},
-      ["fh4r", "fs1r", {"longBoundRange": 0.06, "shortBoundRange": 0.075, "boundZone": 0.05, "beamLimitDampRebound": 1000, "dampCutoffHz": 500}],
-      ["fh4l", "fs1l", {"longBoundRange": 0.06, "shortBoundRange": 0.075, "boundZone": 0.05, "beamLimitDampRebound": 1000, "dampCutoffHz": 500}],
+      {"beamSpring":0, "beamDamp":0},
+      {"beamLimitSpring":217830.51224, "beamLimitDamp":3471.402586},
+      ["fh4r", "fs1r", {"longBoundRange": 0.06, "shortBoundRange": 0.075, "boundZone": 0.05, "beamLimitDampRebound":867.850646, "dampCutoffHz": 500}],
+      ["fh4l", "fs1l", {"longBoundRange": 0.06, "shortBoundRange": 0.075, "boundZone": 0.05, "beamLimitDampRebound":867.850646, "dampCutoffHz": 500}],
       {"beamPrecompression": 1, "beamType": "|NORMAL", "beamLongBound": 1.0, "beamShortBound": 1.0}
     ]
   },
@@ -718,7 +718,7 @@
     ],
     "torsionbars": [
       ["id1:", "id2:", "id3:", "id4:"],
-      {"spring": 4073, "damp": 10, "deform":1000000000000000, "strength":1000000000000000},
+      {"spring":3534.755683, "damp":8.678506, "deform":1000000000000000, "strength":1000000000000000},
       ["arbfr", "fx1r", "fx1l", "arbfl"]
     ],
     "beams": [
@@ -726,7 +726,7 @@
       {"beamStrength":"FLT_MAX","beamDeform":1000000000000000},
       //--ANTI-ROLL--
       {"beamPrecompression": 1, "beamType": "|NORMAL", "beamLongBound": 1, "beamShortBound": 1},
-      {"beamSpring": 2501000, "beamDamp": 100},
+      {"beamSpring":2170494.466584, "beamDamp":86.785065},
       {"beamDeform":1000000000000000, "beamStrength":"FLT_MAX"},
       //end links
       ["arbfr", "fh4r"],
@@ -767,7 +767,7 @@
     ],
     "torsionbars": [
       ["id1:", "id2:", "id3:", "id4:"],
-      {"spring": 4710, "damp": 10, "deform":1000000000000000, "strength":1000000000000000},
+      {"spring":4087.576544, "damp":8.678506, "deform":1000000000000000, "strength":1000000000000000},
       ["arbfr", "fx1r", "fx1l", "arbfl"]
     ],
     "beams": [
@@ -775,7 +775,7 @@
       {"beamStrength":"FLT_MAX","beamDeform":1000000000000000},
       //--ANTI-ROLL--
       {"beamPrecompression": 1, "beamType": "|NORMAL", "beamLongBound": 1, "beamShortBound": 1},
-      {"beamSpring": 2501000, "beamDamp": 100},
+      {"beamSpring":2170494.466584, "beamDamp":86.785065},
       {"beamDeform":1000000000000000, "beamStrength":"FLT_MAX"},
       //end links
       ["arbfr", "fh4r"],
@@ -820,7 +820,7 @@
     ],
     "torsionbars": [
       ["id1:", "id2:", "id3:", "id4:"],
-      {"spring": "$=$arb_spring_F*0.321*0.321", "damp": 10, "deform":1000000000000000, "strength":1000000000000000},
+      {"spring": "$=$arb_spring_F*0.321*0.321", "damp":8.678506, "deform":1000000000000000, "strength":1000000000000000},
       ["arbfr", "fx1r", "fx1l", "arbfl"]
     ],
     "beams": [
@@ -828,7 +828,7 @@
       {"beamStrength":"FLT_MAX","beamDeform":1000000000000000},
       //--ANTI-ROLL--
       {"beamPrecompression": 1, "beamType": "|NORMAL", "beamLongBound": 1, "beamShortBound": 1},
-      {"beamSpring": 2501000, "beamDamp": 100},
+      {"beamSpring":2170494.466584, "beamDamp":86.785065},
       {"beamDeform":1000000000000000, "beamStrength":"FLT_MAX"},
       //end links
       ["arbfr", "fh4r"],
@@ -888,22 +888,22 @@
       ["id1:", "id2:"],
       {"beamStrength":"FLT_MAX","beamDeform":1000000000000000},
       {"beamPrecompression": 1.0, "beamType": "|NORMAL", "beamLongBound": 1, "beamShortBound": 1},
-      {"beamSpring": 10001000, "beamDamp": 150, "beamDeform":1000000000000000, "beamStrength":"FLT_MAX"},
+      {"beamSpring":8679374.314398, "beamDamp":130.177597, "beamDeform":1000000000000000, "beamStrength":"FLT_MAX"},
       ["fh6r", "fh6l", {"deformGroup": "steeringF", "deformationTriggerRatio": 0.005}],
       //toe out
-      {"beamSpring": 19001000, "beamDamp": 150, "beamDeform":1000000000000000, "beamStrength":"FLT_MAX"},
+      {"beamSpring":16490030.131774, "beamDamp":130.177597, "beamDeform":1000000000000000, "beamStrength":"FLT_MAX"},
       ["fh3r", "fh6r", {"beamPrecompression": "$=$toe_FR+$steer_center_F", "beamPrecompressionTime": 0.5, "deformGroup": "steeringF", "deformationTriggerRatio": 0.01}],
       ["fh3l", "fh6l", {"beamPrecompression": "$=$toe_FR-$steer_center_F", "beamPrecompressionTime": 0.5, "deformGroup": "steeringF", "deformationTriggerRatio": 0.01}],
       //steering damper
       {"deformLimitExpansion": ""},
       {"beamPrecompression": 1.0, "beamType": "|BOUNDED", "beamLongBound": 1.0, "beamShortBound": 1.0},
-      {"beamLimitSpring": 0, "beamLimitDamp": 0},
-      {"beamSpring": 0},
-      {"beamDamp": 60},
-      ["fh3r", "fx2r", {"beamDampVelocitySplit": 0.1, "beamDampFast": 500, "dampCutoffHz": 1000}],
-      ["fh3l", "fx2l", {"beamDampVelocitySplit": 0.1, "beamDampFast": 500, "dampCutoffHz": 1000}],
-      ["fh5r", "fx1r", {"beamDampVelocitySplit": 0.1, "beamDampFast": 500, "dampCutoffHz": 1000}],
-      ["fh5l", "fx1l", {"beamDampVelocitySplit": 0.1, "beamDampFast": 500, "dampCutoffHz": 1000}],
+      {"beamLimitSpring":0, "beamLimitDamp":0},
+      {"beamSpring":0},
+      {"beamDamp":52.071039},
+      ["fh3r", "fx2r", {"beamDampVelocitySplit": 0.1, "beamDampFast":433.925323, "dampCutoffHz": 1000}],
+      ["fh3l", "fx2l", {"beamDampVelocitySplit": 0.1, "beamDampFast":433.925323, "dampCutoffHz": 1000}],
+      ["fh5r", "fx1r", {"beamDampVelocitySplit": 0.1, "beamDampFast":433.925323, "dampCutoffHz": 1000}],
+      ["fh5l", "fx1l", {"beamDampVelocitySplit": 0.1, "beamDampFast":433.925323, "dampCutoffHz": 1000}],
       {"beamPrecompression": 1.0, "beamType": "|NORMAL", "beamLongBound": 1, "beamShortBound": 1},
       {"deformLimitExpansion": 1.1}
     ],
@@ -919,7 +919,7 @@
     "hydros": [
       ["id1:", "id2:"],
       {"beamPrecompression": 1.0, "beamType": "|NORMAL", "beamLongBound": 1, "beamShortBound": 1},
-      {"beamSpring": 8001000, "beamDamp": 50, "beamDeform":1000000000000000, "beamStrength":"FLT_MAX"},
+      {"beamSpring":6943673.021648, "beamDamp":43.392532, "beamDeform":1000000000000000, "beamStrength":"FLT_MAX"},
       ["fh6r", "fx5l", {"factor": 0.135, "steeringWheelLock": 500, "inRate": 1.15, "outRate": 1.15, "deformGroup": "steeringF", "deformationTriggerRatio": 0.005}],
       ["fh6l", "fx5r", {"factor": -0.135, "steeringWheelLock": 500, "inRate": 1.15, "outRate": 1.15, "deformGroup": "steeringF", "deformationTriggerRatio": 0.005}],
       {"beamPrecompression": 1.0, "beamType": "|NORMAL", "beamLongBound": 1, "beamShortBound": 1}
@@ -975,22 +975,22 @@
       ["id1:", "id2:"],
       {"beamStrength":"FLT_MAX","beamDeform":1000000000000000},
       {"beamPrecompression": 1.0, "beamType": "|NORMAL", "beamLongBound": 1, "beamShortBound": 1},
-      {"beamSpring": 10001000, "beamDamp": 150, "beamDeform":1000000000000000, "beamStrength":"FLT_MAX"},
+      {"beamSpring":8679374.314398, "beamDamp":130.177597, "beamDeform":1000000000000000, "beamStrength":"FLT_MAX"},
       ["fh6r", "fh6l", {"deformGroup": "steeringF", "deformationTriggerRatio": 0.005}],
       //toe out
-      {"beamSpring": 19001000, "beamDamp": 150, "beamDeform":1000000000000000, "beamStrength":"FLT_MAX"},
+      {"beamSpring":16490030.131774, "beamDamp":130.177597, "beamDeform":1000000000000000, "beamStrength":"FLT_MAX"},
       ["fh3r", "fh6r", {"beamPrecompression": "$=$toe_FR+$steer_center_F", "beamPrecompressionTime": 0.5, "deformGroup": "steeringF", "deformationTriggerRatio": 0.01}],
       ["fh3l", "fh6l", {"beamPrecompression": "$=$toe_FR-$steer_center_F", "beamPrecompressionTime": 0.5, "deformGroup": "steeringF", "deformationTriggerRatio": 0.01}],
       //steering damper
       {"deformLimitExpansion": ""},
       {"beamPrecompression": 1.0, "beamType": "|BOUNDED", "beamLongBound": 1.0, "beamShortBound": 1.0},
-      {"beamLimitSpring": 0, "beamLimitDamp": 0},
-      {"beamSpring": 0},
-      {"beamDamp": 60},
-      ["fh3r", "fx2r", {"beamDampVelocitySplit": 0.15, "beamDampFast": 600, "dampCutoffHz": 1000}],
-      ["fh3l", "fx2l", {"beamDampVelocitySplit": 0.15, "beamDampFast": 600, "dampCutoffHz": 1000}],
-      ["fh5r", "fx1r", {"beamDampVelocitySplit": 0.15, "beamDampFast": 600, "dampCutoffHz": 1000}],
-      ["fh5l", "fx1l", {"beamDampVelocitySplit": 0.15, "beamDampFast": 600, "dampCutoffHz": 1000}],
+      {"beamLimitSpring":0, "beamLimitDamp":0},
+      {"beamSpring":0},
+      {"beamDamp":52.071039},
+      ["fh3r", "fx2r", {"beamDampVelocitySplit": 0.15, "beamDampFast":520.710388, "dampCutoffHz": 1000}],
+      ["fh3l", "fx2l", {"beamDampVelocitySplit": 0.15, "beamDampFast":520.710388, "dampCutoffHz": 1000}],
+      ["fh5r", "fx1r", {"beamDampVelocitySplit": 0.15, "beamDampFast":520.710388, "dampCutoffHz": 1000}],
+      ["fh5l", "fx1l", {"beamDampVelocitySplit": 0.15, "beamDampFast":520.710388, "dampCutoffHz": 1000}],
       {"beamPrecompression": 1.0, "beamType": "|NORMAL", "beamLongBound": 1, "beamShortBound": 1},
       {"deformLimitExpansion": 1.1}
     ],
@@ -1006,7 +1006,7 @@
     "hydros": [
       ["id1:", "id2:"],
       {"beamPrecompression": 1.0, "beamType": "|NORMAL", "beamLongBound": 1, "beamShortBound": 1},
-      {"beamSpring": 8001000, "beamDamp": 50, "beamDeform":1000000000000000, "beamStrength":"FLT_MAX"},
+      {"beamSpring":6943673.021648, "beamDamp":43.392532, "beamDeform":1000000000000000, "beamStrength":"FLT_MAX"},
       ["fh6r", "fx5l", {"factor": 0.140, "steeringWheelLock": 500, "inRate": 1.25, "outRate": 1.25, "deformGroup": "steeringF", "deformationTriggerRatio": 0.005}],
       ["fh6l", "fx5r", {"factor": -0.140, "steeringWheelLock": 500, "inRate": 1.25, "outRate": 1.25, "deformGroup": "steeringF", "deformationTriggerRatio": 0.005}],
       {"beamPrecompression": 1.0, "beamType": "|NORMAL", "beamLongBound": 1, "beamShortBound": 1}
@@ -1065,22 +1065,22 @@
     {"beamStrength":"FLT_MAX","beamDeform":1000000000000000},
     {"beamPrecompression": 1.0, "beamType": "|NORMAL", "beamLongBound": 1, "beamShortBound": 1},
 
-    {"beamSpring": 15001000, "beamDamp": 320, "beamDeform":1000000000000000, "beamStrength":"FLT_MAX"},
+    {"beamSpring":13018627.546274, "beamDamp":277.712207, "beamDeform":1000000000000000, "beamStrength":"FLT_MAX"},
     ["fh6r", "fh6l"],
 
-    {"beamSpring": 21001000, "beamDamp": 320, "beamDeform":1000000000000000, "beamStrength":"FLT_MAX"},
+    {"beamSpring":18225731.424525, "beamDamp":277.712207, "beamDeform":1000000000000000, "beamStrength":"FLT_MAX"},
     ["fh3r", "fh6r", {"beamPrecompression": "$=$toe_FR+$steer_center_F", "beamPrecompressionTime": 0.5}],
     ["fh3l", "fh6l", {"beamPrecompression": "$=$toe_FR-$steer_center_F", "beamPrecompressionTime": 0.5}],
 
     {"deformLimitExpansion": ""},
     {"beamPrecompression": 1.0, "beamType": "|BOUNDED", "beamLongBound": 1.0, "beamShortBound": 1.0},
-    {"beamLimitSpring": 0, "beamLimitDamp": 0},
-    {"beamSpring": 0},
-    {"beamDamp": 140},
-    ["fh3r", "fx2r", {"beamDampVelocitySplit": 0.2, "beamDampFast": 1800, "dampCutoffHz": 650}],
-    ["fh3l", "fx2l", {"beamDampVelocitySplit": 0.2, "beamDampFast": 1800, "dampCutoffHz": 650}],
-    ["fh5r", "fx1r", {"beamDampVelocitySplit": 0.2, "beamDampFast": 1800, "dampCutoffHz": 650}],
-    ["fh5l", "fx1l", {"beamDampVelocitySplit": 0.2, "beamDampFast": 1800, "dampCutoffHz": 650}],
+    {"beamLimitSpring":0, "beamLimitDamp":0},
+    {"beamSpring":0},
+    {"beamDamp":121.49909},
+    ["fh3r", "fx2r", {"beamDampVelocitySplit": 0.2, "beamDampFast":1562.131163, "dampCutoffHz": 650}],
+    ["fh3l", "fx2l", {"beamDampVelocitySplit": 0.2, "beamDampFast":1562.131163, "dampCutoffHz": 650}],
+    ["fh5r", "fx1r", {"beamDampVelocitySplit": 0.2, "beamDampFast":1562.131163, "dampCutoffHz": 650}],
+    ["fh5l", "fx1l", {"beamDampVelocitySplit": 0.2, "beamDampFast":1562.131163, "dampCutoffHz": 650}],
     {"beamPrecompression": 1.0, "beamType": "|NORMAL", "beamLongBound": 1, "beamShortBound": 1},
     {"deformLimitExpansion": 1.1}
   ],
@@ -1096,7 +1096,7 @@
   "hydros": [
     ["id1:", "id2:"],
     {"beamPrecompression": 1.0, "beamType": "|NORMAL", "beamLongBound": 1, "beamShortBound": 1},
-    {"beamSpring": 10001000, "beamDamp": 180, "beamDeform":1000000000000000, "beamStrength":"FLT_MAX"},
+    {"beamSpring":8679374.314398, "beamDamp":156.213116, "beamDeform":1000000000000000, "beamStrength":"FLT_MAX"},
 
     ["fh6r", "fx5l", {"factor": 0.190, "steeringWheelLock": 420, "inRate": 1.05, "outRate": 1.05}],
     ["fh6l", "fx5r", {"factor": -0.190, "steeringWheelLock": 420, "inRate": 1.05, "outRate": 1.05}],

@@ -53,7 +53,7 @@
           ["id1:", "id2:"],
           {"beamStrength":"FLT_MAX","beamDeform":1000000000000000},
           {"beamPrecompression":1, "beamType":"|NORMAL", "beamLongBound":1, "beamShortBound":1},
-          {"beamSpring":200550,"beamDamp":50},
+          {"beamSpring":174047.447131,"beamDamp":43.392532},
           {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           {"disableMeshBreaking":true,"disableTriangleBreaking":true},
           //connect fuel particles to tank
@@ -103,7 +103,7 @@
           ["ft3r","f4r"],
 
           {"breakGroupType":0},
-          {"beamSpring":1000,"beamDamp":20},
+          {"beamSpring":867.850646,"beamDamp":17.357013},
           {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           {"optional":true},
           ["f4l","f4r", {"name":"fuelTank","containerBeam": "fuelTank"}],
@@ -169,7 +169,7 @@
           ["id1:", "id2:"],
           {"beamStrength":"FLT_MAX","beamDeform":1000000000000000},
           {"beamPrecompression":1, "beamType":"|NORMAL", "beamLongBound":1, "beamShortBound":1},
-          {"beamSpring":200550,"beamDamp":50},
+          {"beamSpring":174047.447131,"beamDamp":43.392532},
           {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           {"disableMeshBreaking":true,"disableTriangleBreaking":true},
           //connect fuel particles to tank
@@ -219,7 +219,7 @@
           ["ft3r","f4r"],
 
           {"breakGroupType":0},
-          {"beamSpring":1000,"beamDamp":20},
+          {"beamSpring":867.850646,"beamDamp":17.357013},
           {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           {"optional":true},
           ["f4l","f4r", {"name":"fuelTank","containerBeam": "fuelTank"}],

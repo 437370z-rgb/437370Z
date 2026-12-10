@@ -224,7 +224,7 @@
           ["id1:", "id2:"],
           {"beamStrength":"FLT_MAX","beamDeform":1000000000000000},
           {"beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
-          {"beamSpring":20001000,"beamDamp":500},
+          {"beamSpring":17357880.77815,"beamDamp":433.925323},
           {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           //engine
           {"deformGroup":"mainEngine", "deformationTriggerRatio":0.001}
@@ -266,7 +266,7 @@
           {"breakGroup":""},
 
           //radhose and intake breaking beams
-          {"beamSpring":4000,"beamDamp":20},
+          {"beamSpring":3471.402586,"beamDamp":17.357013},
           {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           {"deformGroup":"radtube_break","deformationTriggerRatio":0.01},
           ["f15", "e4l"],
@@ -278,7 +278,7 @@
           {"deformGroup":""},
 
           //engine mount nodes
-          {"beamSpring":3400000,"beamDamp":150},
+          {"beamSpring":2950692.197676,"beamDamp":130.177597},
           {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           ["em1r","e3l"],
           ["em1r","e3r"],
@@ -338,7 +338,7 @@
           {"beamPrecompression":1, "beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
 
           //oilpan node
-          {"beamSpring":1501000,"beamDamp":250},
+          {"beamSpring":1302643.820209,"beamDamp":216.962662},
           {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           {"deformGroup":"oilpan_damage","deformationTriggerRatio":0.005},
           ["oilpan", "e1r"],
@@ -352,7 +352,7 @@
           {"deformGroup":""},
 
           //oil ref
-          {"beamSpring":1001000,"beamDamp":1000},
+          {"beamSpring":868718.497022,"beamDamp":867.850646},
           {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           ["oilref", "e1r"],
           ["oilref", "e1l"],
@@ -405,7 +405,7 @@
           {"beamPrecompression":1, "beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
 
           //oilpan node
-          {"beamSpring":1501000,"beamDamp":250},
+          {"beamSpring":1302643.820209,"beamDamp":216.962662},
           {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           {"deformGroup":"oilpan_damage","deformationTriggerRatio":0.005},
           ["oilpan", "e1r"],
@@ -419,7 +419,7 @@
           {"deformGroup":""},
 
           //oil ref
-          {"beamSpring":1001000,"beamDamp":150},
+          {"beamSpring":868718.497022,"beamDamp":130.177597},
           {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           ["oilref", "e1r"],
           ["oilref", "e1l"],
@@ -591,7 +591,7 @@
           {"beamPrecompression":1, "beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
 
           //exhaust manifold
-          {"beamSpring":2750550,"beamDamp":125},
+          {"beamSpring":2387066.595387,"beamDamp":108.481331},
           {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           ["exm1r", "e1r"],
           ["exm1r", "e1l"],
@@ -603,7 +603,7 @@
           ["exm1r", "e4l"],
 
           //airbox
-          {"beamSpring":101000,"beamDamp":300},
+          {"beamSpring":87652.915284,"beamDamp":260.355194},
           {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           {"deformGroup":"mainEngine_intake", "deformationTriggerRatio":0.01}
           ["airb1", "e3r"],
@@ -769,7 +769,7 @@
           {"beamPrecompression":1, "beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
 
           //turbo
-          {"beamSpring":2750550,"beamDamp":125},
+          {"beamSpring":2387066.595387,"beamDamp":108.481331},
           {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           {"deformLimitExpansion":""},
           {"deformGroup":"mainEngine_turbo", "deformationTriggerRatio":0.001}
@@ -783,7 +783,7 @@
           ["turbo", "e4r", {"isExhaust":"mainEngine"}],
 
           //exhaust manifold
-          {"beamSpring":2750550,"beamDamp":125},
+          {"beamSpring":2387066.595387,"beamDamp":108.481331},
           {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           ["exm1r", "e1r"],
           ["exm1r", "e1l"],
@@ -796,7 +796,7 @@
           ["exm1r", "turbo", {"isExhaust":"mainEngine"}],
 
           //intercooler
-          {"beamSpring":1001000,"beamDamp":100},
+          {"beamSpring":868718.497022,"beamDamp":86.785065},
           {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           {"deformGroup":"mainEngine_intercooler", "deformationTriggerRatio":0.1}
           {"deformLimitExpansion":1.5},
@@ -816,7 +816,7 @@
           {"deformLimitExpansion":""},
 
           //intercooler piping
-          {"beamSpring":501000,"beamDamp":400},
+          {"beamSpring":434793.173834,"beamDamp":347.140259},
           {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           {"deformGroup":"mainEngine_piping", "deformationTriggerRatio":0.01}
           ["interc1l", "e2l"],
@@ -834,7 +834,7 @@
           {"deformGroup":""}
 
           //airbox
-          {"beamSpring":101000,"beamDamp":300},
+          {"beamSpring":87652.915284,"beamDamp":260.355194},
           {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           {"deformGroup":"mainEngine_intake", "deformationTriggerRatio":0.01}
           ["airb1", "e3r"],
@@ -996,7 +996,7 @@
           {"beamPrecompression":1, "beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
 
           //turbo
-          {"beamSpring":2750550,"beamDamp":125},
+          {"beamSpring":2387066.595387,"beamDamp":108.481331},
           {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           {"deformLimitExpansion":""},
           {"deformGroup":"mainEngine_turbo", "deformationTriggerRatio":0.001}
@@ -1010,7 +1010,7 @@
           ["turbo", "e4r", {"isExhaust":"mainEngine"}],
 
           //exhaust manifold
-          {"beamSpring":2750550,"beamDamp":125},
+          {"beamSpring":2387066.595387,"beamDamp":108.481331},
           {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           ["exm1r", "e1r"],
           ["exm1r", "e1l"],
@@ -1023,7 +1023,7 @@
           ["exm1r", "turbo", {"isExhaust":"mainEngine"}],
 
           //intercooler
-          {"beamSpring":1001000,"beamDamp":100},
+          {"beamSpring":868718.497022,"beamDamp":86.785065},
           {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           {"deformGroup":"mainEngine_intercooler", "deformationTriggerRatio":0.1}
           {"deformLimitExpansion":1.5},
@@ -1043,7 +1043,7 @@
           {"deformLimitExpansion":""},
 
           //intercooler piping
-          {"beamSpring":501000,"beamDamp":400},
+          {"beamSpring":434793.173834,"beamDamp":347.140259},
           {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           {"deformGroup":"mainEngine_piping", "deformationTriggerRatio":0.01}
           ["interc1l", "e2l"],
@@ -1061,7 +1061,7 @@
           {"deformGroup":""}
 
           //airbox
-          {"beamSpring":101000,"beamDamp":300},
+          {"beamSpring":87652.915284,"beamDamp":260.355194},
           {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           {"deformGroup":"mainEngine_intake", "deformationTriggerRatio":0.01}
           ["airb1", "e3r"],
@@ -1228,7 +1228,7 @@
           {"beamPrecompression":1, "beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
 
           //turbo
-          {"beamSpring":2750550,"beamDamp":125},
+          {"beamSpring":2387066.595387,"beamDamp":108.481331},
           {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           {"deformLimitExpansion":""},
           {"deformGroup":"mainEngine_turbo", "deformationTriggerRatio":0.001}
@@ -1242,7 +1242,7 @@
           ["turbo", "e4r", {"isExhaust":"mainEngine"}],
 
           //exhaust manifold
-          {"beamSpring":2750550,"beamDamp":125},
+          {"beamSpring":2387066.595387,"beamDamp":108.481331},
           {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           ["exm1r", "e1r"],
           ["exm1r", "e1l"],
@@ -1255,7 +1255,7 @@
           ["exm1r", "turbo", {"isExhaust":"mainEngine"}],
 
           //intercooler
-          {"beamSpring":1001000,"beamDamp":100},
+          {"beamSpring":868718.497022,"beamDamp":86.785065},
           {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           {"deformGroup":"mainEngine_intercooler", "deformationTriggerRatio":0.1}
           {"deformLimitExpansion":1.5},
@@ -1275,7 +1275,7 @@
           {"deformLimitExpansion":""},
 
           //intercooler piping
-          {"beamSpring":501000,"beamDamp":400},
+          {"beamSpring":434793.173834,"beamDamp":347.140259},
           {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           {"deformGroup":"mainEngine_piping", "deformationTriggerRatio":0.01}
           ["interc1l", "e2l"],
@@ -1293,7 +1293,7 @@
           {"deformGroup":""}
 
           //airbox
-          {"beamSpring":101000,"beamDamp":300},
+          {"beamSpring":87652.915284,"beamDamp":260.355194},
           {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           {"deformGroup":"mainEngine_intake", "deformationTriggerRatio":0.01}
           ["airb1", "e3r"],
