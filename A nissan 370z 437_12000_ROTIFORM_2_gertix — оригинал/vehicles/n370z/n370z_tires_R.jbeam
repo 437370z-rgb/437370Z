@@ -1,7 +1,7 @@
 {
 "nissan_tire_R_245_45_18_sport": {
     "information":{
-        "authors":"BeamNG",
+        "authors":"437",
         "name":"245/45R18 Sport Rear Tires",
         "value":340,
     },
@@ -77,7 +77,7 @@
 },
 "nissan_tire_R_245_45_18_race": {
     "information":{
-        "authors":"BeamNG",
+        "authors":"437",
         "name":"245/45R18 Race Rear Tires",
         "value":375,
     },
@@ -154,7 +154,7 @@
 },
 "nissan_tire_R_275_35_19_sport": {
     "information":{
-        "authors":"BeamNG",
+        "authors":"437",
         "name":"275/35R19 Sport Rear Tires",
         "value":410,
     },
@@ -230,7 +230,7 @@
 },
 "nissan_tire_R_275_35_19_race": {
     "information":{
-        "authors":"BeamNG",
+        "authors":"437",
         "name":"275/35R19 Race Rear Tires",
         "value":410,
     },
@@ -307,7 +307,7 @@
 },
 "nissan_tire_R_275_35_19_toyo_slicks": {
     "information":{
-        "authors":"BeamNG",
+        "authors":"437",
         "name":"275/35R19 Toyo Slicks Rear Tires",
         "value":410,
     },
@@ -384,7 +384,7 @@
 },
 "nissan_tire_R_285_35_19_sport": {
     "information":{
-        "authors":"BeamNG",
+        "authors":"437",
         "name":"285/35R19 Sport Rear Tires",
         "value":410,
     },
@@ -460,7 +460,7 @@
 },
 "nissan_tire_R_285_35_19_race": {
     "information":{
-        "authors":"BeamNG",
+        "authors":"437",
         "name":"285/35R19 Race Rear Tires",
         "value":410,
     },
@@ -537,7 +537,7 @@
 },
 "nissan_tire_R_285_35_19_slicks": {
     "information":{
-        "authors":"BeamNG",
+        "authors":"437",
         "name":"285/35R19 Slicks Rear Tires",
         "value":410,
     },
@@ -614,7 +614,7 @@
 },
 "nissan_tire_R_285_35_19_slicks_toyo": {
     "information":{
-        "authors":"BeamNG",
+        "authors":"437",
         "name":"285/35R19 Toyo Slicks Rear Tires",
         "value":410,
     },

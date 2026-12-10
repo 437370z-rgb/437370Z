@@ -1,7 +1,7 @@
 {
 "nissan_tire_F_225_50_18_sport": {
     "information":{
-        "authors":"BeamNG",
+        "authors":"437",
         "name":"225/50R18 Sport Front Tires",
         "value":240,
     },
@@ -77,7 +77,7 @@
 },
 "nissan_tire_F_225_40_18_race": {
     "information":{
-        "authors":"BeamNG",
+        "authors":"437",
         "name":"225/40R18 Race Front Tires",
         "value":420,
     },
@@ -154,7 +154,7 @@
 },
 "nissan_tire_F_245_35_19_sport": {
     "information":{
-        "authors":"BeamNG",
+        "authors":"437",
         "name":"245/35R19 Sport Front Tires",
         "value":390,
     },
@@ -231,7 +231,7 @@
 },
 "nissan_tire_F_245_35_19_race": {
     "information":{
-        "authors":"BeamNG",
+        "authors":"437",
         "name":"245/35R19 Race Front Tires",
         "value":390,
     },
@@ -309,7 +309,7 @@
 },
 "nissan_tire_F_245_35_19_slicks_toyo": {
     "information":{
-        "authors":"BeamNG",
+        "authors":"437",
         "name":"245/35R19 Toyo Slicks Front Tires",
         "value":390,
     },
@@ -387,7 +387,7 @@
 },
 "nissan_tire_F_285_35_19_sport": {
     "information":{
-        "authors":"BeamNG",
+        "authors":"437",
         "name":"285/35R19 Sport Front Tires",
         "value":410,
     },
@@ -463,7 +463,7 @@
 },
 "nissan_tire_F_285_35_19_race": {
     "information":{
-        "authors":"BeamNG",
+        "authors":"437",
         "name":"285/35R19 Race Front Tires",
         "value":410,
     },
@@ -540,7 +540,7 @@
 },
 "nissan_tire_F_285_35_19_slicks": {
     "information":{
-        "authors":"BeamNG",
+        "authors":"437",
         "name":"285/35R19 Slicks Front Tires",
         "value":410,
     },
@@ -617,7 +617,7 @@
 },
 "nissan_tire_F_285_35_19_slicks_toyo": {
     "information":{
-        "authors":"BeamNG",
+        "authors":"437",
         "name":"285/35R19 Toyo Slicks Front Tires",
         "value":410,
     },

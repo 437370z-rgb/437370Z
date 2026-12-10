@@ -1,7 +1,7 @@
 {
     "n370z_DSE_drivemodes_ICE": {
         "information":{
-            "authors":"Diamondback",
+            "authors":"437",
             "name":"Drive Modes (ICE)",
             "value":250,
         },
@@ -157,7 +157,7 @@
 
     "n370z_DSE_drivemodes_Sport": {
         "information":{
-            "authors":"Diamondback",
+            "authors":"437",
             "name":"Sport Plus Mode",
             "value":500,
         },
@@ -170,7 +170,7 @@
 
     "n370z_DSE_drivemodes_default_comfort": {
         "information":{
-            "authors":"Diamondback",
+            "authors":"437",
             "name":"Comfort Mode",
             "value":500,
         },
@@ -183,7 +183,7 @@
 
     "n370z_DSE_drivemodes_default_sport": {
         "information":{
-            "authors":"Diamondback",
+            "authors":"437",
             "name":"Sport Mode",
             "value":500,
         },
@@ -196,7 +196,7 @@
 
     "n370z_DSE_drivemodes_default_Sport": {
         "information":{
-            "authors":"Diamondback",
+            "authors":"437",
             "name":"Sport Plus Mode",
             "value":500,
         },
@@ -209,7 +209,7 @@
 
     "n370z_DSE_drivemodes_default_off": {
         "information":{
-            "authors":"Diamondback",
+            "authors":"437",
             "name":"ESC & TC Off Mode",
             "value":500,
         },

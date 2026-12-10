@@ -1,7 +1,7 @@
 {
 "n370z_fender_R": {
     "information":{
-        "authors":"BeamNG",
+        "authors":"437",
         "name":"Front Right Fender",
         "value":250,
     },
@@ -45,10 +45,11 @@
     ],
     "beams": [
           ["id1:", "id2:"],
+          {"beamStrength":"FLT_MAX","beamDeform":1000000000000000},
           //--FENDER--
           {"beamPrecompression":1, "beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
           {"beamSpring":743050,"beamDamp":60},
-          {"beamDeform":12050,"beamStrength":"FLT_MAX"},
+          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           {"deformationTriggerRatio":0.02},
           //fender main shape
           {"deformLimitExpansion":1.1},
@@ -74,7 +75,7 @@
 
           //surficial crossing
           {"deformLimitExpansion":""},
-          {"beamDeform":7950,"beamStrength":"FLT_MAX"},
+          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           //r
           ["fe1r","fe4r"],
           ["fe2r","fe3r"],
@@ -88,7 +89,7 @@
           ["fe10r","fe12r"],
 
           //corner rigids
-          {"beamDeform":5850,"beamStrength":"FLT_MAX"},
+          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           //r
           ["fe1r","fe7r"],
           ["fe2r","fe8r"],
@@ -101,7 +102,7 @@
 
           //rigidifier
           {"beamSpring":743050,"beamDamp":100},
-          {"beamDeform":3750,"beamStrength":"FLT_MAX"},
+          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           ["fe1r","fe13r"],
           ["fe2r","fe13r"],
           ["fe3r","fe13r"],
@@ -116,7 +117,7 @@
           ["fe12r","fe13r"],
 
           //attach
-          {"beamDeform":15750,"beamStrength":48250},
+          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           {"disableTriangleBreaking":true},
           //firewall
           //r
@@ -131,7 +132,7 @@
           ["fe2r","f1rr"],
 
           //middle
-          {"beamDeform":14250,"beamStrength":48250},
+          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           //r
           {"breakGroup":"fender_b_R"},
           ["fe8r","f14rr"],
@@ -139,7 +140,7 @@
           ["fe10r","f15rr"],
 
           //front
-          {"beamDeform":8550,"beamStrength":48250},
+          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           //r
           {"breakGroup":"fender_c_R"},
           ["fe9r","f15rr"],
@@ -157,7 +158,7 @@
           {"beamType":"|SUPPORT", "beamLongBound":2},
           {"beamSpring":810600.1,"beamDamp":72},
           {"beamPrecompression":0.98},
-          {"beamDeform":24800,"beamStrength":230000},
+          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           ["fe1r","f2rr"],
           ["fe1r","f1r"],
           ["fe2r","f1r"],
@@ -165,7 +166,7 @@
           ["fe3r","f5r"],
           ["fe4r","f5r"],
 
-          {"beamDeform":14900,"beamStrength":230000},
+          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           ["fe8r","f6r"],
           ["fe7r","f6r"],
           ["fe8r","f6rr"],
@@ -187,7 +188,7 @@
           //inter part triangle breaking triggers
           {"beamType":"|SUPPORT", "beamLongBound":1.5},
           {"beamSpring":0,"beamDamp":0},
-          {"beamDeform":1000,"beamStrength":1000},
+          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           {"breakGroup":"fender_bumper_R"},
           {"optional":true},
           //["fb1rr","fe6r"],
@@ -238,7 +239,7 @@
 },
 "n370z_fender_R_cf": {
     "information":{
-        "authors":"BeamNG",
+        "authors":"437",
         "name":"Carbon Front Right Fender",
         "value":250,
     },
@@ -282,10 +283,11 @@
     ],
     "beams": [
           ["id1:", "id2:"],
+          {"beamStrength":"FLT_MAX","beamDeform":1000000000000000},
           //--FENDER--
           {"beamPrecompression":1, "beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
           {"beamSpring":743050,"beamDamp":60},
-          {"beamDeform":12050,"beamStrength":"FLT_MAX"},
+          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           {"deformationTriggerRatio":0.02},
           //fender main shape
           {"deformLimitExpansion":1.1},
@@ -311,7 +313,7 @@
 
           //surficial crossing
           {"deformLimitExpansion":""},
-          {"beamDeform":7950,"beamStrength":"FLT_MAX"},
+          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           //r
           ["fe1r","fe4r"],
           ["fe2r","fe3r"],
@@ -325,7 +327,7 @@
           ["fe10r","fe12r"],
 
           //corner rigids
-          {"beamDeform":5850,"beamStrength":"FLT_MAX"},
+          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           //r
           ["fe1r","fe7r"],
           ["fe2r","fe8r"],
@@ -338,7 +340,7 @@
 
           //rigidifier
           {"beamSpring":743050,"beamDamp":100},
-          {"beamDeform":3750,"beamStrength":"FLT_MAX"},
+          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           ["fe1r","fe13r"],
           ["fe2r","fe13r"],
           ["fe3r","fe13r"],
@@ -353,7 +355,7 @@
           ["fe12r","fe13r"],
 
           //attach
-          {"beamDeform":15750,"beamStrength":48250},
+          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           {"disableTriangleBreaking":true},
           //firewall
           //r
@@ -368,7 +370,7 @@
           ["fe2r","f1rr"],
 
           //middle
-          {"beamDeform":14250,"beamStrength":48250},
+          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           //r
           {"breakGroup":"fender_b_R"},
           ["fe8r","f14rr"],
@@ -376,7 +378,7 @@
           ["fe10r","f15rr"],
 
           //front
-          {"beamDeform":8550,"beamStrength":48250},
+          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           //r
           {"breakGroup":"fender_c_R"},
           ["fe9r","f15rr"],
@@ -394,7 +396,7 @@
           {"beamType":"|SUPPORT", "beamLongBound":2},
           {"beamSpring":810600.1,"beamDamp":72},
           {"beamPrecompression":0.98},
-          {"beamDeform":24800,"beamStrength":230000},
+          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           ["fe1r","f2rr"],
           ["fe1r","f1r"],
           ["fe2r","f1r"],
@@ -402,7 +404,7 @@
           ["fe3r","f5r"],
           ["fe4r","f5r"],
 
-          {"beamDeform":14900,"beamStrength":230000},
+          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           ["fe8r","f6r"],
           ["fe7r","f6r"],
           ["fe8r","f6rr"],
@@ -424,7 +426,7 @@
           //inter part triangle breaking triggers
           {"beamType":"|SUPPORT", "beamLongBound":1.5},
           {"beamSpring":0,"beamDamp":0},
-          {"beamDeform":1000,"beamStrength":1000},
+          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           {"breakGroup":"fender_bumper_R"},
           {"optional":true},
           //["fb1rr","fe6r"],
@@ -475,7 +477,7 @@
 },
 "n370z_fender_L": {
     "information":{
-        "authors":"BeamNG",
+        "authors":"437",
         "name":"Front Left Fender",
         "value":250,
     },
@@ -518,10 +520,11 @@
     ],
     "beams": [
           ["id1:", "id2:"],
+          {"beamStrength":"FLT_MAX","beamDeform":1000000000000000},
           //--FENDER--
           {"beamPrecompression":1, "beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
           {"beamSpring":743050,"beamDamp":60},
-          {"beamDeform":12050,"beamStrength":"FLT_MAX"},
+          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           {"deformationTriggerRatio":0.02},
           //fender main shape
           {"deformLimitExpansion":1.1},
@@ -547,7 +550,7 @@
 
           //surficial crossing
           {"deformLimitExpansion":""},
-          {"beamDeform":7950,"beamStrength":"FLT_MAX"},
+          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           //l
           ["fe1l","fe4l"],
           ["fe2l","fe3l"],
@@ -561,7 +564,7 @@
           ["fe10l","fe12l"],
 
           //corner rigids
-          {"beamDeform":5850,"beamStrength":"FLT_MAX"},
+          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           //l
           ["fe1l","fe7l"],
           ["fe2l","fe8l"],
@@ -574,7 +577,7 @@
 
           //rigidifier
           {"beamSpring":743050,"beamDamp":100},
-          {"beamDeform":3750,"beamStrength":"FLT_MAX"},
+          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           ["fe1l","fe13l"],
           ["fe2l","fe13l"],
           ["fe3l","fe13l"],
@@ -589,7 +592,7 @@
           ["fe12l","fe13l"],
 
           //attach
-          {"beamDeform":15750,"beamStrength":48250},
+          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           {"disableTriangleBreaking":true},
           //firewall
           //l
@@ -604,7 +607,7 @@
           ["fe2l","f1ll"],
 
           //middle
-          {"beamDeform":14250,"beamStrength":48250},
+          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           //l
           {"breakGroup":"fender_b_L"},
           ["fe8l","f14ll"],
@@ -612,7 +615,7 @@
           ["fe10l","f15ll"],
 
           //front
-          {"beamDeform":8550,"beamStrength":48250},
+          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           //l
           {"breakGroup":"fender_c_L"},
           ["fe9l","f15ll"],
@@ -630,7 +633,7 @@
           {"beamType":"|SUPPORT", "beamLongBound":2},
           {"beamSpring":810600.1,"beamDamp":72},
           {"beamPrecompression":0.98},
-          {"beamDeform":24800,"beamStrength":230000},
+          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           ["fe1l","f2ll"],
           ["fe1l","f1l"],
           ["fe2l","f1l"],
@@ -638,7 +641,7 @@
           ["fe3l","f5l"],
           ["fe4l","f5l"],
 
-          {"beamDeform":14900,"beamStrength":230000},
+          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           ["fe8l","f6l"],
           ["fe7l","f6l"],
           ["fe8l","f6ll"],
@@ -660,7 +663,7 @@
           //inter part triangle breaking triggers
           {"beamType":"|SUPPORT", "beamLongBound":1.5},
           {"beamSpring":0,"beamDamp":0},
-          {"beamDeform":1000,"beamStrength":1000},
+          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           {"breakGroup":"fender_bumper_L"},
           {"optional":true},
           //["fb1ll","fe6l"],
@@ -712,7 +715,7 @@
 },
 "n370z_fender_L_cf": {
     "information":{
-        "authors":"BeamNG",
+        "authors":"437",
         "name":"Carbon Front Left Fender",
         "value":250,
     },
@@ -755,10 +758,11 @@
     ],
     "beams": [
           ["id1:", "id2:"],
+          {"beamStrength":"FLT_MAX","beamDeform":1000000000000000},
           //--FENDER--
           {"beamPrecompression":1, "beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
           {"beamSpring":743050,"beamDamp":60},
-          {"beamDeform":12050,"beamStrength":"FLT_MAX"},
+          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           {"deformationTriggerRatio":0.02},
           //fender main shape
           {"deformLimitExpansion":1.1},
@@ -784,7 +788,7 @@
 
           //surficial crossing
           {"deformLimitExpansion":""},
-          {"beamDeform":7950,"beamStrength":"FLT_MAX"},
+          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           //l
           ["fe1l","fe4l"],
           ["fe2l","fe3l"],
@@ -798,7 +802,7 @@
           ["fe10l","fe12l"],
 
           //corner rigids
-          {"beamDeform":5850,"beamStrength":"FLT_MAX"},
+          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           //l
           ["fe1l","fe7l"],
           ["fe2l","fe8l"],
@@ -811,7 +815,7 @@
 
           //rigidifier
           {"beamSpring":743050,"beamDamp":100},
-          {"beamDeform":3750,"beamStrength":"FLT_MAX"},
+          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           ["fe1l","fe13l"],
           ["fe2l","fe13l"],
           ["fe3l","fe13l"],
@@ -826,7 +830,7 @@
           ["fe12l","fe13l"],
 
           //attach
-          {"beamDeform":15750,"beamStrength":48250},
+          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           {"disableTriangleBreaking":true},
           //firewall
           //l
@@ -841,7 +845,7 @@
           ["fe2l","f1ll"],
 
           //middle
-          {"beamDeform":14250,"beamStrength":48250},
+          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           //l
           {"breakGroup":"fender_b_L"},
           ["fe8l","f14ll"],
@@ -849,7 +853,7 @@
           ["fe10l","f15ll"],
 
           //front
-          {"beamDeform":8550,"beamStrength":48250},
+          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           //l
           {"breakGroup":"fender_c_L"},
           ["fe9l","f15ll"],
@@ -867,7 +871,7 @@
           {"beamType":"|SUPPORT", "beamLongBound":2},
           {"beamSpring":810600.1,"beamDamp":72},
           {"beamPrecompression":0.98},
-          {"beamDeform":24800,"beamStrength":230000},
+          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           ["fe1l","f2ll"],
           ["fe1l","f1l"],
           ["fe2l","f1l"],
@@ -875,7 +879,7 @@
           ["fe3l","f5l"],
           ["fe4l","f5l"],
 
-          {"beamDeform":14900,"beamStrength":230000},
+          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           ["fe8l","f6l"],
           ["fe7l","f6l"],
           ["fe8l","f6ll"],
@@ -897,7 +901,7 @@
           //inter part triangle breaking triggers
           {"beamType":"|SUPPORT", "beamLongBound":1.5},
           {"beamSpring":0,"beamDamp":0},
-          {"beamDeform":1000,"beamStrength":1000},
+          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           {"breakGroup":"fender_bumper_L"},
           {"optional":true},
           //["fb1ll","fe6l"],

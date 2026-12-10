@@ -1,7 +1,7 @@
 {
 "n370z_wheel_01a_18x8_F": {
     "information":{
-        "authors":"BeamNG",
+        "authors":"437",
         "name":"Nissan 370Z 18x8 Front Wheels",
         "value":1200,
     },
@@ -39,9 +39,10 @@
     ],
     "beams": [
         ["id1:", "id2:"],
+        {"beamStrength":"FLT_MAX","beamDeform":1000000000000000},
         {"beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
         {"breakGroup":""},
-        {"beamDeform":78500,"beamStrength":434000},
+        {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
         {"beamSpring":1501000,"beamDamp":25},
         //front wheel
         ["fw1r","fw1rr"],
@@ -70,7 +71,7 @@
 },
 "n370z_wheel_02a_19x9_F": {
     "information":{
-        "authors":"BeamNG",
+        "authors":"437",
         "name":"Nissan 370Z Sport 19x9 Front Wheels",
         "value":1150,
     },
@@ -107,9 +108,10 @@
     ],
     "beams": [
         ["id1:", "id2:"],
+        {"beamStrength":"FLT_MAX","beamDeform":1000000000000000},
         {"beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
         {"breakGroup":""},
-        {"beamDeform":78500,"beamStrength":434000},
+        {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
         {"beamSpring":1501000,"beamDamp":25},
         //front wheel
         ["fw1r","fw1rr"],
@@ -138,7 +140,7 @@
 },
 "n370z_wheel_03a_19x9_F": {
     "information":{
-        "authors":"BeamNG",
+        "authors":"437",
         "name":"RAYS 370Z Nismo 19x9.5 Front Wheels",
         "value":1150,
     },
@@ -175,9 +177,10 @@
     ],
     "beams": [
         ["id1:", "id2:"],
+        {"beamStrength":"FLT_MAX","beamDeform":1000000000000000},
         {"beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
         {"breakGroup":""},
-        {"beamDeform":78500,"beamStrength":434000},
+        {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
         {"beamSpring":1501000,"beamDamp":25},
         //front wheel
         ["fw1r","fw1rr"],
@@ -206,7 +209,7 @@
 },
 "n370z_wheel_04a_19x9_F": {
     "information":{
-        "authors":"BeamNG",
+        "authors":"437",
         "name":"RAYS 370Z Sport 19x9 Front Wheels",
         "value":1150,
     },
@@ -243,9 +246,10 @@
     ],
     "beams": [
         ["id1:", "id2:"],
+        {"beamStrength":"FLT_MAX","beamDeform":1000000000000000},
         {"beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
         {"breakGroup":""},
-        {"beamDeform":78500,"beamStrength":434000},
+        {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
         {"beamSpring":1501000,"beamDamp":25},
         //front wheel
         ["fw1r","fw1rr"],
@@ -274,7 +278,7 @@
 },
 "n370z_wheel_05a_18x8_F": {
     "information":{
-        "authors":"BeamNG",
+        "authors":"437",
         "name":"RAYS 370Z 18x8 Front Wheels",
         "value":1200,
     },
@@ -312,9 +316,10 @@
     ],
     "beams": [
         ["id1:", "id2:"],
+        {"beamStrength":"FLT_MAX","beamDeform":1000000000000000},
         {"beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
         {"breakGroup":""},
-        {"beamDeform":78500,"beamStrength":434000},
+        {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
         {"beamSpring":1501000,"beamDamp":25},
         //front wheel
         ["fw1r","fw1rr"],

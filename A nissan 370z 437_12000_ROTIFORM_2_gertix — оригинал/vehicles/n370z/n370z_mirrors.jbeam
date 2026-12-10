@@ -1,7 +1,7 @@
 {
 "n370z_mirror_L": {
     "information":{
-        "authors":"BeamNG",
+        "authors":"437",
         "name":"Left Mirror",
         "value":100,
     },
@@ -33,11 +33,12 @@
     ],
     "beams": [
           ["id1:", "id2:"],
+          {"beamStrength":"FLT_MAX","beamDeform":1000000000000000},
           {"beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
           //--MIRRORS--
           {"deformGroup":"mirrorsignal_L_break", "deformationTriggerRatio":0.1},
           {"beamSpring":401000,"beamDamp":25},
-          {"beamDeform":4000,"beamStrength":62500},
+          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           //mirror
           {"deformLimitExpansion":1.1},
           //l
@@ -54,7 +55,7 @@
 
           //attach
           {"deformLimitExpansion":""},
-          {"beamDeform":3000,"beamStrength":7000},
+          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           {"breakGroup":"mirror_L"},
           ["mi1l","mi7l"],
           ["mi2l","mi7l"],
@@ -68,7 +69,7 @@
           ["mi4l","mi6l"],
           ["mi5l","mi6l"],
 
-          {"beamDeform":2000,"beamStrength":6000},
+          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           {"beamSpring":101000,"beamDamp":120},
           {"breakGroupType":1},
           ["mi2l","d8l"],
@@ -92,7 +93,7 @@
           {"breakGroup":""},
 
           {"beamSpring":601000,"beamDamp":30},
-          {"beamDeform":12000,"beamStrength":"FLT_MAX"},
+          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           ["mi6l","mi7l"],
           ["mi6l","d4l"],
           ["mi7l","d4l"],
@@ -127,7 +128,7 @@
 },
 "n370z_mirror_R": {
     "information":{
-        "authors":"BeamNG",
+        "authors":"437",
         "name":"Right Mirror",
         "value":100,
     },
@@ -159,11 +160,12 @@
     ],
     "beams": [
           ["id1:", "id2:"],
+          {"beamStrength":"FLT_MAX","beamDeform":1000000000000000},
           {"beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
           //--MIRRORS--
           {"beamSpring":401000,"beamDamp":25},
           {"deformGroup":"mirrorsignal_R_break", "deformationTriggerRatio":0.1},
-          {"beamDeform":4000,"beamStrength":62500},
+          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           //mirror
           {"deformLimitExpansion":1.1},
           //r
@@ -180,7 +182,7 @@
 
           //attach
           {"deformLimitExpansion":""},
-          {"beamDeform":3000,"beamStrength":7000},
+          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           {"breakGroup":"mirror_R"},
           ["mi1r","mi7r"],
           ["mi2r","mi7r"],
@@ -195,7 +197,7 @@
           ["mi5r","mi6r"],
 
           {"beamSpring":101000,"beamDamp":120},
-          {"beamDeform":2000,"beamStrength":6000},
+          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           {"breakGroupType":1},
           ["mi2r","d8r"],
           ["mi4r","d8r"],
@@ -218,7 +220,7 @@
           {"breakGroup":""},
 
           {"beamSpring":601000,"beamDamp":30},
-          {"beamDeform":12000,"beamStrength":"FLT_MAX"},
+          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           ["mi6r","mi7r"],
           ["mi6r","d4r"],
           ["mi7r","d4r"],
@@ -253,7 +255,7 @@
 },
 "n370z_mirror_L_cf": {
     "information":{
-        "authors":"BeamNG",
+        "authors":"437",
         "name":"Carbon Left Mirror",
         "value":100,
     },
@@ -287,11 +289,12 @@
     ],
     "beams": [
           ["id1:", "id2:"],
+          {"beamStrength":"FLT_MAX","beamDeform":1000000000000000},
           {"beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
           //--MIRRORS--
           {"deformGroup":"mirrorsignal_L_break", "deformationTriggerRatio":0.1},
           {"beamSpring":401000,"beamDamp":25},
-          {"beamDeform":4000,"beamStrength":62500},
+          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           //mirror
           {"deformLimitExpansion":1.1},
           //l
@@ -308,7 +311,7 @@
 
           //attach
           {"deformLimitExpansion":""},
-          {"beamDeform":3000,"beamStrength":7000},
+          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           {"breakGroup":"mirror_L"},
           ["mi1l","mi7l"],
           ["mi2l","mi7l"],
@@ -322,7 +325,7 @@
           ["mi4l","mi6l"],
           ["mi5l","mi6l"],
 
-          {"beamDeform":2000,"beamStrength":6000},
+          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           {"beamSpring":101000,"beamDamp":120},
           {"breakGroupType":1},
           ["mi2l","d8l"],
@@ -346,7 +349,7 @@
           {"breakGroup":""},
 
           {"beamSpring":601000,"beamDamp":30},
-          {"beamDeform":12000,"beamStrength":"FLT_MAX"},
+          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           ["mi6l","mi7l"],
           ["mi6l","d4l"],
           ["mi7l","d4l"],
@@ -381,7 +384,7 @@
 },
 "n370z_mirror_R_cf": {
     "information":{
-        "authors":"BeamNG",
+        "authors":"437",
         "name":"Carbon Right Mirror",
         "value":100,
     },
@@ -415,11 +418,12 @@
     ],
     "beams": [
           ["id1:", "id2:"],
+          {"beamStrength":"FLT_MAX","beamDeform":1000000000000000},
           {"beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
           //--MIRRORS--
           {"beamSpring":401000,"beamDamp":25},
           {"deformGroup":"mirrorsignal_R_break", "deformationTriggerRatio":0.1},
-          {"beamDeform":4000,"beamStrength":62500},
+          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           //mirror
           {"deformLimitExpansion":1.1},
           //r
@@ -436,7 +440,7 @@
 
           //attach
           {"deformLimitExpansion":""},
-          {"beamDeform":3000,"beamStrength":7000},
+          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           {"breakGroup":"mirror_R"},
           ["mi1r","mi7r"],
           ["mi2r","mi7r"],
@@ -451,7 +455,7 @@
           ["mi5r","mi6r"],
 
           {"beamSpring":101000,"beamDamp":120},
-          {"beamDeform":2000,"beamStrength":6000},
+          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           {"breakGroupType":1},
           ["mi2r","d8r"],
           ["mi4r","d8r"],
@@ -474,7 +478,7 @@
           {"breakGroup":""},
 
           {"beamSpring":601000,"beamDamp":30},
-          {"beamDeform":12000,"beamStrength":"FLT_MAX"},
+          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           ["mi6r","mi7r"],
           ["mi6r","d4r"],
           ["mi7r","d4r"],

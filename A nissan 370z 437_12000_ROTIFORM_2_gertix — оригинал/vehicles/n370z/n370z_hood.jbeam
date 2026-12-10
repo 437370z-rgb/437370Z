@@ -1,7 +1,7 @@
 {
 "n370z_hood": {
     "information":{
-        "authors":"BeamNG",
+        "authors":"437",
         "name":"Hood",
         "value":80,
     },
@@ -49,10 +49,11 @@
     ],
     "beams": [
           ["id1:", "id2:"],
+          {"beamStrength":"FLT_MAX","beamDeform":1000000000000000},
           //--HOOD--
           {"beamPrecompression":1, "beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
           {"beamSpring":1001000,"beamDamp":45},
-          {"beamDeform":35000,"beamStrength":"FLT_MAX"},
+          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           //hood main shape
           {"deformLimitExpansion":1.1},
           ["h1rr","h2rr"],
@@ -87,7 +88,7 @@
 
           //surficial crossing
           {"deformLimitExpansion":""},
-          {"beamDeform":13000,"beamStrength":"FLT_MAX"},
+          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           ["h1rr","h2r"],
           ["h1r","h2rr"],
           ["h1r","h2l"],
@@ -118,7 +119,7 @@
           //extra
           //rigids
           {"beamSpring":501000,"beamDamp":50},
-          {"beamDeform":2000,"beamStrength":"FLT_MAX"},
+          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           //lengthwise
           /*
           ["h1rr","h3rr"],
@@ -166,7 +167,7 @@
 
           //rigidifier
           {"beamSpring":1001000,"beamDamp":100},
-          {"beamDeform":3000,"beamStrength":"FLT_MAX"},
+          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           ["h6","h1rr"],
           ["h6","h2rr"],
           ["h6","h3rr"],
@@ -189,7 +190,7 @@
           //hood hinge
           {"beamPrecompression":1, "beamType":"|NORMAL", "beamLongBound":1, "beamShortBound":1},
           {"beamSpring":801000,"beamDamp":60},
-          {"beamDeform":12500,"beamStrength":90000},
+          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           {"breakGroupType":0},
           {"breakGroup":"hoodhinge_R"},
           //r
@@ -197,18 +198,18 @@
           ["h1ll","f6l"],
           ["h1ll","f5ll"],
           ["h1rr","f5r"],
-          ["h1rr","f14rr", {"beamDeform":4000,"beamStrength":145000}],
+          ["h1rr","f14rr", {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"}],
           {"breakGroup":"hoodhinge_L"},
           //l
           ["h1ll","f6ll"],
           ["h1rr","f6r"],
           ["h1rr","f5rr"],
           ["h1ll","f5l"],
-          ["h1ll","f14ll", {"beamDeform":4000,"beamStrength":145000}],
+          ["h1ll","f14ll", {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"}],
           {"breakGroup":""},
 
           //hood latch
-          {"beamDeform":8500,"beamStrength":25500},
+          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           {"breakGroup":"hoodlatch"},
           ["h4r","f15"],
           ["h4","f15"],
@@ -220,7 +221,7 @@
           {"breakGroup":""},
 
           //damping
-          {"beamDeform":27600,"beamStrength":225000},
+          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           {"beamSpring":0,"beamDamp":30},
           {"breakGroup":"hoodhinge_R"},
           ["h4rr","f13rr"],
@@ -231,7 +232,7 @@
           //hood support beams
           {"beamType":"|SUPPORT", "beamLongBound":8},
           {"beamSpring":601000,"beamDamp":100},
-          {"beamDeform":13500,"beamStrength":1250000},
+          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           {"disableTriangleBreaking":true},
           ["h1rr","f5rr"],
           ["h1r","f5r"],
@@ -284,7 +285,7 @@
           //inter part triangle breaking triggers
           {"beamType":"|SUPPORT", "beamLongBound":1.5},
           {"beamSpring":0,"beamDamp":0},
-          {"beamDeform":1000,"beamStrength":1000},
+          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           {"breakGroup":"hood_bumper"},
           {"optional":true},
           //["h4r","fb1r"],
@@ -347,7 +348,7 @@
 },
 "n370z_hood_cf": {
     "information":{
-        "authors":"BeamNG",
+        "authors":"437",
         "name":"Carbon Hood",
         "value":80,
     },
@@ -395,10 +396,11 @@
     ],
     "beams": [
           ["id1:", "id2:"],
+          {"beamStrength":"FLT_MAX","beamDeform":1000000000000000},
           //--HOOD--
           {"beamPrecompression":1, "beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
           {"beamSpring":901000,"beamDamp":25},
-          {"beamDeform":58000,"beamStrength":"65000"},
+          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           //hood main shape
           {"deformLimitExpansion":1.1},
           ["h1rr","h2rr"],
@@ -433,7 +435,7 @@
 
           //surficial crossing
           {"deformLimitExpansion":""},
-          {"beamDeform":13000,"beamStrength":"FLT_MAX"},
+          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           ["h1rr","h2r"],
           ["h1r","h2rr"],
           ["h1r","h2l"],
@@ -464,7 +466,7 @@
           //extra
           //rigids
           {"beamSpring":501000,"beamDamp":50},
-          {"beamDeform":2000,"beamStrength":"FLT_MAX"},
+          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           //lengthwise
           /*
           ["h1rr","h3rr"],
@@ -512,7 +514,7 @@
 
           //rigidifier
           {"beamSpring":1001000,"beamDamp":100},
-          {"beamDeform":3000,"beamStrength":"FLT_MAX"},
+          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           ["h6","h1rr"],
           ["h6","h2rr"],
           ["h6","h3rr"],
@@ -535,7 +537,7 @@
           //hood hinge
           {"beamPrecompression":1, "beamType":"|NORMAL", "beamLongBound":1, "beamShortBound":1},
           {"beamSpring":801000,"beamDamp":60},
-          {"beamDeform":12500,"beamStrength":90000},
+          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           {"breakGroupType":0},
           {"breakGroup":"hoodhinge_R"},
           //r
@@ -543,18 +545,18 @@
           ["h1ll","f6l"],
           ["h1ll","f5ll"],
           ["h1rr","f5r"],
-          ["h1rr","f14rr", {"beamDeform":4000,"beamStrength":145000}],
+          ["h1rr","f14rr", {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"}],
           {"breakGroup":"hoodhinge_L"},
           //l
           ["h1ll","f6ll"],
           ["h1rr","f6r"],
           ["h1rr","f5rr"],
           ["h1ll","f5l"],
-          ["h1ll","f14ll", {"beamDeform":4000,"beamStrength":145000}],
+          ["h1ll","f14ll", {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"}],
           {"breakGroup":""},
 
           //hood latch
-          {"beamDeform":8500,"beamStrength":25500},
+          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           {"breakGroup":"hoodlatch"},
           ["h4r","f15"],
           ["h4","f15"],
@@ -566,7 +568,7 @@
           {"breakGroup":""},
 
           //damping
-          {"beamDeform":27600,"beamStrength":225000},
+          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           {"beamSpring":0,"beamDamp":30},
           {"breakGroup":"hoodhinge_R"},
           ["h4rr","f13rr"],
@@ -577,7 +579,7 @@
           //hood support beams
           {"beamType":"|SUPPORT", "beamLongBound":8},
           {"beamSpring":601000,"beamDamp":100},
-          {"beamDeform":13500,"beamStrength":1250000},
+          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           {"disableTriangleBreaking":true},
           ["h1rr","f5rr"],
           ["h1r","f5r"],
@@ -630,7 +632,7 @@
           //inter part triangle breaking triggers
           {"beamType":"|SUPPORT", "beamLongBound":1.5},
           {"beamSpring":0,"beamDamp":0},
-          {"beamDeform":1000,"beamStrength":1000},
+          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           {"breakGroup":"hood_bumper"},
           {"optional":true},
           //["h4r","fb1r"],

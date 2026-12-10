@@ -1,7 +1,7 @@
 {
 "n370z_radiator": {
     "information":{
-        "authors":"BeamNG",
+        "authors":"437",
         "name":"Radiator",
         "value":180,
     },
@@ -38,9 +38,10 @@
     ],
     "beams": [
         ["id1:", "id2:"],
+        {"beamStrength":"FLT_MAX","beamDeform":1000000000000000},
         {"beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
         {"beamSpring":1000000,"beamDamp":150},
-        {"beamDeform":7500,"beamStrength":"FLT_MAX"},
+        {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
         {"deformGroup":"radiator_damage","deformationTriggerRatio":0.05},
         //radiator
         {"deformLimitExpansion":""},
@@ -61,7 +62,7 @@
         ["rad2", "f13ll"],
         //to Engine
         {"beamSpring":14000,"beamDamp":300},
-        {"beamDeform":1450,"beamStrength":3600},
+        {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
         {"optional":true},
         //duplicate beams for better flexbody breaking
         ["rad1","e4r"],
@@ -77,7 +78,7 @@
 },
 "n370z_radiator_race": {
     "information":{
-        "authors":"BeamNG",
+        "authors":"437",
         "name":"High Performance Radiator",
         "value":280,
     },
@@ -114,9 +115,10 @@
     ],
     "beams": [
         ["id1:", "id2:"],
+        {"beamStrength":"FLT_MAX","beamDeform":1000000000000000},
         {"beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
         {"beamSpring":1000000,"beamDamp":150},
-        {"beamDeform":7500,"beamStrength":"FLT_MAX"},
+        {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
         {"deformGroup":"radiator_damage","deformationTriggerRatio":0.05},
         //radiator
         {"deformLimitExpansion":""},
@@ -137,7 +139,7 @@
         ["rad2", "f13ll"],
         //to Engine
         {"beamSpring":14000,"beamDamp":300},
-        {"beamDeform":1450,"beamStrength":3600},
+        {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
         {"optional":true},
         //duplicate beams for better flexbody breaking
         ["rad1","e4r"],
@@ -153,7 +155,7 @@
 },
 "n370z_radiator_race_ultra": {
     "information":{
-        "authors":"BeamNG",
+        "authors":"437",
         "name":"Ultra High Performance Radiator",
         "value":280,
     },
@@ -190,9 +192,10 @@
     ],
     "beams": [
         ["id1:", "id2:"],
+        {"beamStrength":"FLT_MAX","beamDeform":1000000000000000},
         {"beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
         {"beamSpring":1000000,"beamDamp":150},
-        {"beamDeform":7500,"beamStrength":"FLT_MAX"},
+        {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
         {"deformGroup":"radiator_damage","deformationTriggerRatio":0.05},
         //radiator
         {"deformLimitExpansion":""},
@@ -213,7 +216,7 @@
         ["rad2", "f13ll"],
         //to Engine
         {"beamSpring":14000,"beamDamp":300},
-        {"beamDeform":1450,"beamStrength":3600},
+        {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
         {"optional":true},
         //duplicate beams for better flexbody breaking
         ["rad1","e4r"],
@@ -229,7 +232,7 @@
 },
 "n370z_radiator_race_built": {
     "information":{
-        "authors":"BeamNG",
+        "authors":"437",
         "name":"Race Built Performance Radiator",
         "value":280,
     },
@@ -266,9 +269,10 @@
     ],
     "beams": [
         ["id1:", "id2:"],
+        {"beamStrength":"FLT_MAX","beamDeform":1000000000000000},
         {"beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
         {"beamSpring":1000000,"beamDamp":150},
-        {"beamDeform":7500,"beamStrength":"FLT_MAX"},
+        {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
         {"deformGroup":"radiator_damage","deformationTriggerRatio":0.05},
         //radiator
         {"deformLimitExpansion":""},
@@ -289,7 +293,7 @@
         ["rad2", "f13ll"],
         //to Engine
         {"beamSpring":14000,"beamDamp":300},
-        {"beamDeform":1450,"beamStrength":3600},
+        {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
         {"optional":true},
         //duplicate beams for better flexbody breaking
         ["rad1","e4r"],

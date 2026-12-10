@@ -1,7 +1,7 @@
 {
 "n370z_trunk": {
     "information":{
-        "authors":"BeamNG",
+        "authors":"437",
         "name":"Trunk",
         "value":350,
     },
@@ -54,10 +54,11 @@
     ],
     "beams": [
           ["id1:", "id2:"],
+          {"beamStrength":"FLT_MAX","beamDeform":1000000000000000},
           //--TRUNK--
           {"beamPrecompression":1, "beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
           {"beamSpring":901000,"beamDamp":40},
-          {"beamDeform":22000,"beamStrength":"FLT_MAX"},
+          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           {"deformationTriggerRatio":0.03},
           //trunk main shape
           {"deformLimitExpansion":1.1},
@@ -106,7 +107,7 @@
 
           //surficial crossing
           {"deformLimitExpansion":""},
-          {"beamDeform":13000,"beamStrength":"FLT_MAX"},
+          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           ["t1rr","t2r"],
           ["t1ll","t2l"],
           ["t1","t2rr"],
@@ -131,7 +132,7 @@
 
           //rigids
           {"beamSpring":501000,"beamDamp":30},
-          {"beamDeform":3000,"beamStrength":"FLT_MAX"},
+          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           ["t1rr","t1ll"],
           ["t2rr","t2l"],
           ["t2r","t2ll"],
@@ -167,7 +168,7 @@
           {"deformGroup":""},
 
           //rigidifier
-          {"beamDeform":3000,"beamStrength":"FLT_MAX"},
+          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           {"beamSpring":1001000,"beamDamp":80},
           ["t1rr","t5"],
           ["t1","t5"],
@@ -197,7 +198,7 @@
           //trunk hinge
           {"beamPrecompression":1, "beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
           {"beamSpring":1001000,"beamDamp":100},
-          {"beamDeform":15000,"beamStrength":35000},
+          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           {"disableTriangleBreaking":true},
           {"breakGroup":"trunkhinge_R"},
           {"deformGroup":"trunklight_R_break"},
@@ -218,7 +219,7 @@
           {"deformGroup":""},
 
           //trunk latch
-          {"beamDeform":3600,"beamStrength":7500},
+          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           {"breakGroup":"trunklatch"},
           ["t4rr","r7"],
           ["t4r","r7"],
@@ -236,7 +237,7 @@
           //pop open
           {"breakGroupType":1},
           {"beamSpring":300,"beamDamp":100},
-          {"beamDeform":4350,"beamStrength":10000},
+          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           {"beamPrecompression":3},
           {"breakGroup":"trunkhinge_R"},
           ["t3r","q13r"],
@@ -246,7 +247,7 @@
           {"breakGroupType":0},
 
           //damping
-          {"beamDeform":27600,"beamStrength":225000},
+          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           {"beamSpring":0,"beamDamp":30},
           {"breakGroup":"trunkhinge_R"},
           ["t3rr","q13r"],
@@ -257,7 +258,7 @@
           //trunk support beams
           {"beamType":"|SUPPORT", "beamLongBound":6},
           {"beamSpring":601000,"beamDamp":50},
-          {"beamDeform":15000,"beamStrength":1250000},
+          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
 
           ["t1rr","r5rr"],
           ["t1ll","r5ll"],
@@ -285,7 +286,7 @@
           ["t4l","q12l"],
 
           //weak
-          {"beamDeform":9000,"beamStrength":1250000},
+          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           ["t4rr","r6rr"],
           ["t4ll","r6ll"],
           ["t4","r6"],
@@ -295,7 +296,7 @@
           //inter part triangle breaking triggers
           {"beamType":"|SUPPORT", "beamLongBound":1.0},
           {"beamSpring":0,"beamDamp":0},
-          {"beamDeform":1000,"beamStrength":1000},
+          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           {"breakGroup":"tailgate_bumper"},
           {"optional":true},
           //["t3","rb1"],
@@ -355,7 +356,7 @@
 },
 "n370z_trunk_nismo": {
     "information":{
-        "authors":"BeamNG",
+        "authors":"437",
         "name":"Trunk (higher decklid)",
         "value":350,
     },
@@ -403,10 +404,11 @@
 	],
     "beams": [
           ["id1:", "id2:"],
+          {"beamStrength":"FLT_MAX","beamDeform":1000000000000000},
           //--TRUNK--
           {"beamPrecompression":1, "beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
           {"beamSpring":901000,"beamDamp":40},
-          {"beamDeform":22000,"beamStrength":"FLT_MAX"},
+          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           {"deformationTriggerRatio":0.03},
           //trunk main shape
           {"deformLimitExpansion":1.1},
@@ -455,7 +457,7 @@
 
           //surficial crossing
           {"deformLimitExpansion":""},
-          {"beamDeform":13000,"beamStrength":"FLT_MAX"},
+          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           ["t1rr","t2r"],
           ["t1ll","t2l"],
           ["t1","t2rr"],
@@ -480,7 +482,7 @@
 
           //rigids
           {"beamSpring":501000,"beamDamp":30},
-          {"beamDeform":3000,"beamStrength":"FLT_MAX"},
+          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           ["t1rr","t1ll"],
           ["t2rr","t2l"],
           ["t2r","t2ll"],
@@ -516,7 +518,7 @@
           {"deformGroup":""},
 
           //rigidifier
-          {"beamDeform":3000,"beamStrength":"FLT_MAX"},
+          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           {"beamSpring":1001000,"beamDamp":80},
           ["t1rr","t5"],
           ["t1","t5"],
@@ -546,7 +548,7 @@
           //trunk hinge
           {"beamPrecompression":1, "beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
           {"beamSpring":1001000,"beamDamp":100},
-          {"beamDeform":15000,"beamStrength":35000},
+          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           {"disableTriangleBreaking":true},
           {"breakGroup":"trunkhinge_R"},
           {"deformGroup":"trunklight_R_break"},
@@ -567,7 +569,7 @@
           {"deformGroup":""},
 
           //trunk latch
-          {"beamDeform":3600,"beamStrength":7500},
+          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           {"breakGroup":"trunklatch"},
           ["t4rr","r7"],
           ["t4r","r7"],
@@ -585,7 +587,7 @@
           //pop open
           {"breakGroupType":1},
           {"beamSpring":300,"beamDamp":100},
-          {"beamDeform":4350,"beamStrength":10000},
+          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           {"beamPrecompression":3},
           {"breakGroup":"trunkhinge_R"},
           ["t3r","q13r"],
@@ -595,7 +597,7 @@
           {"breakGroupType":0},
 
           //damping
-          {"beamDeform":27600,"beamStrength":225000},
+          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           {"beamSpring":0,"beamDamp":30},
           {"breakGroup":"trunkhinge_R"},
           ["t3rr","q13r"],
@@ -606,7 +608,7 @@
           //trunk support beams
           {"beamType":"|SUPPORT", "beamLongBound":6},
           {"beamSpring":601000,"beamDamp":50},
-          {"beamDeform":15000,"beamStrength":1250000},
+          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
 
           ["t1rr","r5rr"],
           ["t1ll","r5ll"],
@@ -634,7 +636,7 @@
           ["t4l","q12l"],
 
           //weak
-          {"beamDeform":9000,"beamStrength":1250000},
+          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           ["t4rr","r6rr"],
           ["t4ll","r6ll"],
           ["t4","r6"],
@@ -644,7 +646,7 @@
           //inter part triangle breaking triggers
           {"beamType":"|SUPPORT", "beamLongBound":1.0},
           {"beamSpring":0,"beamDamp":0},
-          {"beamDeform":1000,"beamStrength":1000},
+          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           {"breakGroup":"tailgate_bumper"},
           {"optional":true},
           //["t3","rb1"],
@@ -704,7 +706,7 @@
 },
 "n370z_trunk_nismo_cf": {
     "information":{
-        "authors":"BeamNG",
+        "authors":"437",
         "name":"Carbon Trunk (higher decklid)",
         "value":350,
     },
@@ -752,10 +754,11 @@
 	],
     "beams": [
           ["id1:", "id2:"],
+          {"beamStrength":"FLT_MAX","beamDeform":1000000000000000},
           //--TRUNK--
           {"beamPrecompression":1, "beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
           {"beamSpring":901000,"beamDamp":40},
-          {"beamDeform":22000,"beamStrength":"FLT_MAX"},
+          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           {"deformationTriggerRatio":0.03},
           //trunk main shape
           {"deformLimitExpansion":1.1},
@@ -804,7 +807,7 @@
 
           //surficial crossing
           {"deformLimitExpansion":""},
-          {"beamDeform":13000,"beamStrength":"FLT_MAX"},
+          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           ["t1rr","t2r"],
           ["t1ll","t2l"],
           ["t1","t2rr"],
@@ -829,7 +832,7 @@
 
           //rigids
           {"beamSpring":501000,"beamDamp":30},
-          {"beamDeform":3000,"beamStrength":"FLT_MAX"},
+          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           ["t1rr","t1ll"],
           ["t2rr","t2l"],
           ["t2r","t2ll"],
@@ -865,7 +868,7 @@
           {"deformGroup":""},
 
           //rigidifier
-          {"beamDeform":3000,"beamStrength":"FLT_MAX"},
+          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           {"beamSpring":1001000,"beamDamp":80},
           ["t1rr","t5"],
           ["t1","t5"],
@@ -895,7 +898,7 @@
           //trunk hinge
           {"beamPrecompression":1, "beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
           {"beamSpring":1001000,"beamDamp":100},
-          {"beamDeform":15000,"beamStrength":35000},
+          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           {"disableTriangleBreaking":true},
           {"breakGroup":"trunkhinge_R"},
           {"deformGroup":"trunklight_R_break"},
@@ -916,7 +919,7 @@
           {"deformGroup":""},
 
           //trunk latch
-          {"beamDeform":3600,"beamStrength":7500},
+          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           {"breakGroup":"trunklatch"},
           ["t4rr","r7"],
           ["t4r","r7"],
@@ -934,7 +937,7 @@
           //pop open
           {"breakGroupType":1},
           {"beamSpring":300,"beamDamp":100},
-          {"beamDeform":4350,"beamStrength":10000},
+          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           {"beamPrecompression":3},
           {"breakGroup":"trunkhinge_R"},
           ["t3r","q13r"],
@@ -944,7 +947,7 @@
           {"breakGroupType":0},
 
           //damping
-          {"beamDeform":27600,"beamStrength":225000},
+          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           {"beamSpring":0,"beamDamp":30},
           {"breakGroup":"trunkhinge_R"},
           ["t3rr","q13r"],
@@ -955,7 +958,7 @@
           //trunk support beams
           {"beamType":"|SUPPORT", "beamLongBound":6},
           {"beamSpring":601000,"beamDamp":50},
-          {"beamDeform":15000,"beamStrength":1250000},
+          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
 
           ["t1rr","r5rr"],
           ["t1ll","r5ll"],
@@ -983,7 +986,7 @@
           ["t4l","q12l"],
 
           //weak
-          {"beamDeform":9000,"beamStrength":1250000},
+          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           ["t4rr","r6rr"],
           ["t4ll","r6ll"],
           ["t4","r6"],
@@ -993,7 +996,7 @@
           //inter part triangle breaking triggers
           {"beamType":"|SUPPORT", "beamLongBound":1.0},
           {"beamSpring":0,"beamDamp":0},
-          {"beamDeform":1000,"beamStrength":1000},
+          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           {"breakGroup":"tailgate_bumper"},
           {"optional":true},
           //["t3","rb1"],

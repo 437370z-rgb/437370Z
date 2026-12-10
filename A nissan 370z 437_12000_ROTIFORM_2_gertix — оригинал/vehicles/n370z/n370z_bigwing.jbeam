@@ -1,7 +1,7 @@
 {
 "n370z_wing_sport": {
     "information":{
-        "authors":"BeamNG",
+        "authors":"437",
         "name":"Sport Wing",
         "value":650,
     },
@@ -13,7 +13,7 @@
 },
 "n370z_wing_kit": {
     "information":{
-        "authors":"BeamNG",
+        "authors":"437",
         "name":"Aftermarket Wing",
         "value":650,
     },
@@ -25,7 +25,7 @@
 },
 "n370z_wing_nismo": {
     "information":{
-        "authors":"BeamNG",
+        "authors":"437",
         "name":"Nismo Wing",
         "value":650,
     },
@@ -37,7 +37,7 @@
 },
 "n370z_wing_nismo_cf": {
     "information":{
-        "authors":"BeamNG",
+        "authors":"437",
         "name":"Carbon Nismo Wing",
         "value":650,
     },
@@ -49,7 +49,7 @@
 },
 "n370z_wing_A": {
     "information":{
-        "authors":"BeamNG",
+        "authors":"437",
         "name":"Big Wing",
         "value":650,
     },
@@ -116,10 +116,11 @@
     ],
     "beams": [
           ["id1:", "id2:"],
+          {"beamStrength":"FLT_MAX","beamDeform":1000000000000000},
           {"beamPrecompression":1, "beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
           //wing reinf
           {"beamSpring":141000,"beamDamp":25},
-          {"beamDeform":1000,"beamStrength":"FLT_MAX"},
+          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           ["wing2", "wing0"],
           ["wing1", "wing0"],
           ["wing2l", "wing0"],
@@ -133,7 +134,7 @@
 
           //left wing support
           {"beamSpring":351000,"beamDamp":20},
-          {"beamDeform":10000,"beamStrength":"FLT_MAX"},
+          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           ["sp1l","sp2l"],
           ["sp1l","sp3l"],
           ["sp2l","sp3l"],
@@ -166,7 +167,7 @@
 
           //left wing
           {"beamSpring":121000,"beamDamp":20},
-          {"beamDeform":4000,"beamStrength":25000},
+          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           ["wing1l","wing1"],
           ["wing1l","wing2"],
           ["wing1l","wing2l"],
@@ -222,7 +223,7 @@
 
           //0 length beam to prevent aero normals from being bent
           {"beamSpring":51000,"beamDamp":25},
-          {"beamDeform":"FLT_MAX","beamStrength":"FLT_MAX"},
+          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           ["wing2ll","wing2ll2", {"optional":true}],
           ["wing1ll","wing1ll2", {"optional":true}],
 
@@ -230,7 +231,7 @@
           ["wing1rr","wing1rr2", {"optional":true}],
 
           //cross-wing stiffeners
-          {"beamDeform":1000,"beamStrength":21000},
+          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           {"beamSpring":51000,"beamDamp":20},
           ["wing3rr","wing3ll"],
           ["wing3rr","wing4ll"],
@@ -261,7 +262,7 @@
           //left support trunk attach
           {"breakGroup":"spoiler_trunk_L"},
           {"beamSpring":501000,"beamDamp":25},
-          {"beamDeform":2000,"beamStrength":5600},
+          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           ["sp1l","t1"],
           ["sp1l","t3"],
           ["sp1l","t3l"],
@@ -300,7 +301,7 @@
 
           //left support trunk rigidifiers
           {"beamSpring":101000,"beamDamp":40},
-          {"beamDeform":2000,"beamStrength":5600},
+          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           {"breakGroup":"spoiler_trunk_L"},
           ["sp3l","t1"],
           ["sp3l","t3"],
@@ -317,7 +318,7 @@
 
           //left support wing attach
           {"beamSpring":301000,"beamDamp":25},
-          {"beamDeform":5000,"beamStrength":"FLT_MAX"},
+          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           //{"breakGroup":"spoiler_L"},
           ["sp3l","wing1l"],
           ["sp3l","wing2l"],
@@ -367,7 +368,7 @@
           ["sp4r","wing0"],
 
 
-          {"beamDeform":1500,"beamStrength":"FLT_MAX"},
+          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           {"beamSpring":81000,"beamDamp":50},
             ["wing1ll", "sp1l"],
             ["wing1rr", "sp1r"],
@@ -388,7 +389,7 @@
 
           //height-adjustable struts
           {"beamSpring":1001000,"beamDamp":30},
-          {"beamDeform":5000,"beamStrength":25000},
+          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           {"breakGroup":"spoiler_R"},
           {"disableMeshBreaking":true},
           ["sp2r","sp4r", {"beamPrecompression":"$=$spoiler_angle_R/64+0.8125","beamPrecompressionTime":0.5}],
@@ -425,7 +426,7 @@
 },
 "n370z_wing_C": {
     "information":{
-        "authors":"BeamNG",
+        "authors":"437",
         "name":"Huge Wing",
         "value":650,
     },
@@ -492,10 +493,11 @@
     ],
     "beams": [
           ["id1:", "id2:"],
+          {"beamStrength":"FLT_MAX","beamDeform":1000000000000000},
           {"beamPrecompression":1, "beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
           //wing reinf
           {"beamSpring":141000,"beamDamp":25},
-          {"beamDeform":1000,"beamStrength":"FLT_MAX"},
+          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           ["wing2", "wing0"],
           ["wing1", "wing0"],
           ["wing2l", "wing0"],
@@ -509,7 +511,7 @@
 
           //left wing support
           {"beamSpring":351000,"beamDamp":20},
-          {"beamDeform":10000,"beamStrength":"FLT_MAX"},
+          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           ["sp1l","sp2l"],
           ["sp1l","sp3l"],
           ["sp2l","sp3l"],
@@ -542,7 +544,7 @@
 
           //left wing
           {"beamSpring":121000,"beamDamp":20},
-          {"beamDeform":4000,"beamStrength":25000},
+          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           ["wing1l","wing1"],
           ["wing1l","wing2"],
           ["wing1l","wing2l"],
@@ -598,7 +600,7 @@
 
           //0 length beam to prevent aero normals from being bent
           {"beamSpring":51000,"beamDamp":25},
-          {"beamDeform":"FLT_MAX","beamStrength":"FLT_MAX"},
+          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           ["wing2ll","wing2ll2", {"optional":true}],
           ["wing1ll","wing1ll2", {"optional":true}],
 
@@ -606,7 +608,7 @@
           ["wing1rr","wing1rr2", {"optional":true}],
 
           //cross-wing stiffeners
-          {"beamDeform":1000,"beamStrength":21000},
+          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           {"beamSpring":51000,"beamDamp":20},
           ["wing3rr","wing3ll"],
           ["wing3rr","wing4ll"],
@@ -637,7 +639,7 @@
           //left support trunk attach
           {"breakGroup":"spoiler_trunk_L"},
           {"beamSpring":501000,"beamDamp":25},
-          {"beamDeform":2000,"beamStrength":5600},
+          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           ["sp1l","t1"],
           ["sp1l","t3"],
           ["sp1l","t3l"],
@@ -676,7 +678,7 @@
 
           //left support trunk rigidifiers
           {"beamSpring":101000,"beamDamp":40},
-          {"beamDeform":2000,"beamStrength":5600},
+          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           {"breakGroup":"spoiler_trunk_L"},
           ["sp3l","t1"],
           ["sp3l","t3"],
@@ -693,7 +695,7 @@
 
           //left support wing attach
           {"beamSpring":301000,"beamDamp":25},
-          {"beamDeform":5000,"beamStrength":"FLT_MAX"},
+          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           //{"breakGroup":"spoiler_L"},
           ["sp3l","wing1l"],
           ["sp3l","wing2l"],
@@ -743,7 +745,7 @@
           ["sp4r","wing0"],
 
 
-          {"beamDeform":1500,"beamStrength":"FLT_MAX"},
+          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           {"beamSpring":81000,"beamDamp":50},
             ["wing1ll", "sp1l"],
             ["wing1rr", "sp1r"],
@@ -764,7 +766,7 @@
 
           //height-adjustable struts
           {"beamSpring":1001000,"beamDamp":30},
-          {"beamDeform":5000,"beamStrength":25000},
+          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           {"breakGroup":"spoiler_R"},
           {"disableMeshBreaking":true},
           ["sp2r","sp4r", {"beamPrecompression":"$=$spoiler_angle_R/64+0.8125","beamPrecompressionTime":0.5}],
@@ -801,7 +803,7 @@
 },
 "n370z_wing_B": {
     "information":{
-        "authors":"BeamNG",
+        "authors":"437",
         "name":"Defuq Wing",
         "value":650,
     },
@@ -868,10 +870,11 @@
     ],
     "beams": [
           ["id1:", "id2:"],
+          {"beamStrength":"FLT_MAX","beamDeform":1000000000000000},
           {"beamPrecompression":1, "beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
           //wing reinf
           {"beamSpring":141000,"beamDamp":25},
-          {"beamDeform":1000,"beamStrength":"FLT_MAX"},
+          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           ["wing2", "wing0"],
           ["wing1", "wing0"],
           ["wing2l", "wing0"],
@@ -885,7 +888,7 @@
 
           //left wing support
           {"beamSpring":351000,"beamDamp":20},
-          {"beamDeform":10000,"beamStrength":"FLT_MAX"},
+          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           ["sp1l","sp2l"],
           ["sp1l","sp3l"],
           ["sp2l","sp3l"],
@@ -918,7 +921,7 @@
 
           //left wing
           {"beamSpring":121000,"beamDamp":20},
-          {"beamDeform":4000,"beamStrength":25000},
+          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           ["wing1l","wing1"],
           ["wing1l","wing2"],
           ["wing1l","wing2l"],
@@ -974,7 +977,7 @@
 
           //0 length beam to prevent aero normals from being bent
           {"beamSpring":51000,"beamDamp":25},
-          {"beamDeform":"FLT_MAX","beamStrength":"FLT_MAX"},
+          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           ["wing2ll","wing2ll2", {"optional":true}],
           ["wing1ll","wing1ll2", {"optional":true}],
 
@@ -982,7 +985,7 @@
           ["wing1rr","wing1rr2", {"optional":true}],
 
           //cross-wing stiffeners
-          {"beamDeform":1000,"beamStrength":21000},
+          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           {"beamSpring":51000,"beamDamp":20},
           ["wing3rr","wing3ll"],
           ["wing3rr","wing4ll"],
@@ -1013,7 +1016,7 @@
           //left support trunk attach
           {"breakGroup":"spoiler_trunk_L"},
           {"beamSpring":501000,"beamDamp":25},
-          {"beamDeform":2000,"beamStrength":5600},
+          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           ["sp1l","t1"],
           ["sp1l","t3"],
           ["sp1l","t3l"],
@@ -1052,7 +1055,7 @@
 
           //left support trunk rigidifiers
           {"beamSpring":101000,"beamDamp":40},
-          {"beamDeform":2000,"beamStrength":5600},
+          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           {"breakGroup":"spoiler_trunk_L"},
           ["sp3l","t1"],
           ["sp3l","t3"],
@@ -1069,7 +1072,7 @@
 
           //left support wing attach
           {"beamSpring":301000,"beamDamp":25},
-          {"beamDeform":5000,"beamStrength":"FLT_MAX"},
+          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           //{"breakGroup":"spoiler_L"},
           ["sp3l","wing1l"],
           ["sp3l","wing2l"],
@@ -1119,7 +1122,7 @@
           ["sp4r","wing0"],
 
 
-          {"beamDeform":1500,"beamStrength":"FLT_MAX"},
+          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           {"beamSpring":81000,"beamDamp":50},
             ["wing1ll", "sp1l"],
             ["wing1rr", "sp1r"],
@@ -1140,7 +1143,7 @@
 
           //height-adjustable struts
           {"beamSpring":1001000,"beamDamp":30},
-          {"beamDeform":5000,"beamStrength":25000},
+          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           {"breakGroup":"spoiler_R"},
           {"disableMeshBreaking":true},
           ["sp2r","sp4r", {"beamPrecompression":"$=$spoiler_angle_R/64+0.8125","beamPrecompressionTime":0.5}],

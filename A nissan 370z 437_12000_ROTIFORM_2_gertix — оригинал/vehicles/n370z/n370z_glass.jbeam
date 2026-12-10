@@ -1,7 +1,7 @@
 {
 "n370z_glass": {
     "information":{
-        "authors":"BeamNG",
+        "authors":"437",
         "name":"Glass",
         "value":1500,
     },
@@ -53,11 +53,12 @@
     ],
     "beams": [
           ["id1:", "id2:"],
+          {"beamStrength":"FLT_MAX","beamDeform":1000000000000000},
           {"beamPrecompression":1, "beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
           //windshield node
           {"disableMeshBreaking":true,"disableTriangleBreaking":true},
           {"beamSpring":1348050,"beamDamp":50},
-          {"beamDeform":3750,"beamStrength":"FLT_MAX"},
+          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           {"deformGroup":"windshield_break", "deformationTriggerRatio":0.01},
           {"deformLimitExpansion":""},
           ["wi1","rf1r"],
@@ -77,7 +78,7 @@
           ["wi1","p2rr"],
           ["wi1","p2ll"],
 
-          {"beamDeform":4050,"beamStrength":10250},
+          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           ["f6rr","rf1"],
           ["f6ll","rf1"],
 
@@ -87,7 +88,7 @@
 
           //brittle glass beams
           {"beamSpring":1238050,"beamDamp":50},
-          {"beamDeform":8000,"beamStrength":8000},
+          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           {"disableMeshBreaking":true,"disableTriangleBreaking":true},
           //side glass
           {"deformGroup":"sideglass_R_break", "deformationTriggerRatio":0.03},
@@ -112,7 +113,7 @@
 
           //rear window
           {"beamSpring":1238050,"beamDamp":50},
-          {"beamDeform":10000,"beamStrength":10000},
+          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           {"deformGroup":"backlight_break", "deformationTriggerRatio":0.1},
           {"breakGroup":"backlight"},
           ["rf4","tb1"],
@@ -138,7 +139,7 @@
 },
 "n370z_doorglass_R": {
     "information":{
-        "authors":"BeamNG",
+        "authors":"437",
         "name":"Right Door Glass",
         "value":80,
     },
@@ -166,21 +167,22 @@
     ],
     "beams": [
           ["id1:", "id2:"],
+          {"beamStrength":"FLT_MAX","beamDeform":1000000000000000},
           {"beamType":"|NORMAL", "beamPrecompression":1, "beamLongBound":1.0, "beamShortBound":1.0},
           {"disableMeshBreaking":true,"disableTriangleBreaking":true},
           //right door glass
           {"beamSpring":2001000,"beamDamp":125},
-          {"beamDeform":7800,"beamStrength":"FLT_MAX"},
+          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           {"deformGroup":"doorglass_R_break","deformationTriggerRatio":0.02},
           {"deformLimitExpansion":""},
           ["d10r","d11r"],
 
-          ["d10r","d9r", {"beamStrength":5000,"breakGroup":"doorglass_R_break"}],
+          ["d10r","d9r", {"beamStrength":"FLT_MAX","breakGroup":"doorglass_R_break"}],
           ["d10r","d8r"],
           ["d10r","d7r"],
           ["d11r","d9r"],
           ["d11r","d8r"],
-          ["d11r","d7r", {"beamStrength":5000,"breakGroup":"doorglass_R_break"}],
+          ["d11r","d7r", {"beamStrength":"FLT_MAX","breakGroup":"doorglass_R_break"}],
 
           ["d10r","d14r"],
           ["d11r","d14r"],
@@ -207,7 +209,7 @@
 },
 "n370z_doorglass_L": {
     "information":{
-        "authors":"BeamNG",
+        "authors":"437",
         "name":"Left Door Glass",
         "value":80,
     },
@@ -235,21 +237,22 @@
     ],
     "beams": [
           ["id1:", "id2:"],
+          {"beamStrength":"FLT_MAX","beamDeform":1000000000000000},
           {"beamType":"|NORMAL", "beamPrecompression":1, "beamLongBound":1.0, "beamShortBound":1.0},
           {"disableMeshBreaking":true,"disableTriangleBreaking":true},
           //glass
           {"beamSpring":2001000,"beamDamp":125},
-          {"beamDeform":7800,"beamStrength":"FLT_MAX"},
+          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           {"deformGroup":"doorglass_L_break","deformationTriggerRatio":0.02},
           {"deformLimitExpansion":""},
           ["d10l","d11l"],
 
-          ["d10l","d9l", {"beamStrength":5000,"breakGroup":"doorglass_L_break"}],
+          ["d10l","d9l", {"beamStrength":"FLT_MAX","breakGroup":"doorglass_L_break"}],
           ["d10l","d8l"],
           ["d10l","d7l"],
           ["d11l","d9l"],
           ["d11l","d8l"],
-          ["d11l","d7l", {"beamStrength":5000,"breakGroup":"doorglass_L_break"}],
+          ["d11l","d7l", {"beamStrength":"FLT_MAX","breakGroup":"doorglass_L_break"}],
 
           ["d10l","d14l"],
           ["d11l","d14l"],

@@ -1,7 +1,7 @@
 {
 "n370z_suspension_R": {
     "information":{
-        "authors":"BeamNG",
+        "authors":"437",
         "name":"Independent Rear Suspension",
         "value":1000,
     },
@@ -88,7 +88,7 @@
     ],
     "torsionbars": [
         ["id1:", "id2:", "id3:", "id4:"],
-        {"spring":150000, "damp":0, "deform":35000, "strength":100000},
+        {"spring":150000, "damp":0, "deform":1000000000000000, "strength":1000000000000000},
         //rigidify steering arm
         ["rw1rr", "rw1r", "rh3r", "rh2r"],
         ["rw1ll", "rw1l", "rh3l", "rh2l"],
@@ -97,10 +97,11 @@
     ],
     "beams": [
           ["id1:", "id2:"],
+          {"beamStrength":"FLT_MAX","beamDeform":1000000000000000},
           //--REAR SUBFRAME--
           {"beamPrecompression":1, "beamType":"|NORMAL", "beamLongBound":1, "beamShortBound":1},
           {"beamSpring":8001000,"beamDamp":100},
-          {"beamDeform":35000,"beamStrength":"FLT_MAX"},
+          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           //rear suspension axis points
           {"deformLimitExpansion":1.1},
           ["rx1r","rx1l"],
@@ -119,7 +120,7 @@
           ["rx1l","rx5l"],
 
           {"deformLimitExpansion":""},
-          {"beamDeform":25000,"beamStrength":"FLT_MAX"},
+          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           ["rx2r","rx3r"],
           ["rx2l","rx3l"],
           ["rx2r","rx4r"],
@@ -169,7 +170,7 @@
 
           //attach
           {"beamSpring":3001000,"beamDamp":150},
-          {"beamDeform":8500,"beamStrength":"FLT_MAX"},
+          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           ["rx2r","r2rr"],
           ["rx2l","r2ll"],
 
@@ -197,7 +198,7 @@
 
           //attach
           {"beamSpring":4001000,"beamDamp":150},
-          {"beamDeform":15000,"beamStrength":"FLT_MAX"},
+          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           ["rx2r","f4r"],
           ["rx2l","f4l"],
           ["rx2r","f4l"],
@@ -237,7 +238,7 @@
           ["rx5r","r1rr"],
           ["rx5l","r1ll"],
 
-          {"beamDeform":11000,"beamStrength":"FLT_MAX"},
+          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           ["rx5r","r5rr"],
           ["rx5l","r5ll"],
           ["rx5r","r3rr"],
@@ -251,7 +252,7 @@
           ["rx4l","r1ll"],
 
           {"beamSpring":3001000,"beamDamp":150},
-          {"beamDeform":6000,"beamStrength":"FLT_MAX"},
+          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           ["rx1r", "f4l"],
           ["rx1l", "f4r"],
           ["rx3r","f4r"],
@@ -264,7 +265,7 @@
           //--REAR RUNNING GEAR--
           //multilink suspension
           {"beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
-          {"beamDeform":105000,"beamStrength":350000},
+          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           {"beamSpring":8501000,"beamDamp":100},
           //rear hub
           {"deformLimitExpansion":1.1},
@@ -306,7 +307,7 @@
 
           //attach to wheel
           {"beamSpring":8501000,"beamDamp":100},
-          {"beamDeform":75000,"beamStrength":205000},
+          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           {"optional":true},
           {"breakGroup":"wheel_RR"},
           ["rh1r","rw1r"],
@@ -342,7 +343,7 @@
 
           //lower arms
           {"beamSpring":12001000,"beamDamp":1500},
-          {"beamDeform":65000,"beamStrength":550000},
+          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           {"deformGroup":"suspensionR", "deformationTriggerRatio":0.01}
           ["rx1r","rh1r", {"dampCutoffHz":500}],
           ["rx1l","rh1l", {"dampCutoffHz":500}],
@@ -367,7 +368,7 @@
 
           //bushing damping
           {"beamSpring":0,"beamDamp":3500},
-          {"beamDeform":15000,"beamStrength":55000},
+          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           ["f4l","rh1l", {"dampCutoffHz":500}],
           ["f4r","rh1r", {"dampCutoffHz":500}],
           ["f9l","rh4l", {"dampCutoffHz":500}],
@@ -379,7 +380,7 @@
           //rear limiters
           {"deformLimitExpansion":""},
           {"beamPrecompression":1, "beamType":"|BOUNDED", "beamLongBound":0.25, "beamShortBound":0.25},
-          {"beamSpring":0,"beamDamp":0,"beamDeform":30000,"beamStrength":400000},
+          {"beamSpring":0,"beamDamp":0,"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           {"beamLimitSpring":3001000,"beamLimitDamp":500},
           {"breakGroupType":1},
           {"breakGroup":"wheel_RR"},
@@ -397,7 +398,7 @@
 
           //upper arm anti-invert
           {"beamPrecompression":1, "beamType":"|BOUNDED", "beamLongBound":0.5, "beamShortBound":0.5},
-          {"beamSpring":0,"beamDamp":0,"beamDeform":45000,"beamStrength":450000},
+          {"beamSpring":0,"beamDamp":0,"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           {"beamLimitSpring":3001000,"beamLimitDamp":500},
           ["rh4r","rx1r"],
           ["rh4r","rx2r"],
@@ -429,7 +430,7 @@
 
           //suspension travel hard limit
           {"beamPrecompression":1, "beamType":"|BOUNDED", "beamLongBound":1, "beamShortBound":1},
-          {"beamSpring":0,"beamDamp":0,"beamDeform":15000,"beamStrength":150000},
+          {"beamSpring":0,"beamDamp":0,"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           {"beamLimitSpring":1001000,"beamLimitDamp":1000},
           ["rh1r","r1rr", {"longBoundRange":0.11,"shortBoundRange":0.10,"boundZone":0.025,"beamLimitDampRebound":0,"dampCutoffHz":500}],
           ["rh1l","r1ll", {"longBoundRange":0.11,"shortBoundRange":0.10,"boundZone":0.025,"beamLimitDampRebound":0,"dampCutoffHz":500}],
@@ -477,7 +478,7 @@
 },
 "n370z_wheeldata_R": {
     "information":{
-        "authors":"BeamNG",
+        "authors":"437",
         "name":"Rear Spindles",
         "value":0,
     },
@@ -522,7 +523,7 @@
 },
 "n370z_spring_R": {
     "information":{
-        "authors":"BeamNG",
+        "authors":"437",
         "name":"Rear Springs",
         "value":250,
     },
@@ -533,9 +534,10 @@
     ],
     "beams": [
           ["id1:", "id2:"],
+          {"beamStrength":"FLT_MAX","beamDeform":1000000000000000},
           //rear progressive springs
           {"beamPrecompression":1, "beamType":"|BOUNDED", "beamLongBound":1, "beamShortBound":1},
-          {"beamDeform":15000,"beamStrength":150000},
+          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           {"beamSpring":32000,"beamDamp":0},
           {"beamLimitSpring":38400,"beamLimitDamp":0},
           ["rh1l","r1ll", {"precompressionRange":0.040,"longBoundRange":1,"shortBoundRange":0.042,"boundZone":0.1,
@@ -547,7 +549,7 @@
 },
 "n370z_spring_R_sport": {
     "information":{
-        "authors":"BeamNG",
+        "authors":"437",
         "name":"Nismo Rear Springs",
         "value":350,
     },
@@ -558,9 +560,10 @@
     ],
     "beams": [
           ["id1:", "id2:"],
+          {"beamStrength":"FLT_MAX","beamDeform":1000000000000000},
           //rear progressive springs
           {"beamPrecompression":1, "beamType":"|BOUNDED", "beamLongBound":1, "beamShortBound":1},
-          {"beamDeform":15000,"beamStrength":150000},
+          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           {"beamSpring":38000,"beamDamp":0},
           {"beamLimitSpring":45600,"beamLimitDamp":0},
           ["rh1l","r1ll", {"precompressionRange":0.025,"longBoundRange":1,"shortBoundRange":0.027,"boundZone":0.08,
@@ -572,7 +575,7 @@
 },
 "n370z_spring_R_slammed": {
     "information":{
-        "authors":"BeamNG",
+        "authors":"437",
         "name":"Slammed Rear Springs",
         "value":350,
     },
@@ -583,9 +586,10 @@
     ],
     "beams": [
           ["id1:", "id2:"],
+          {"beamStrength":"FLT_MAX","beamDeform":1000000000000000},
           //rear progressive springs
           {"beamPrecompression":1, "beamType":"|BOUNDED", "beamLongBound":1, "beamShortBound":1},
-          {"beamDeform":15000,"beamStrength":150000},
+          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           {"beamSpring":48000,"beamDamp":0},
           {"beamLimitSpring":55600,"beamLimitDamp":0},
           ["rh1l","r1ll", {"precompressionRange":0.0,"longBoundRange":1,"shortBoundRange":0.027,"boundZone":0.08,
@@ -597,7 +601,7 @@
 },
 "n370z_spring_R_race": {
     "information":{
-        "authors":"BeamNG",
+        "authors":"437",
         "name":"Race Rear Springs",
         "value":550,
     },
@@ -613,9 +617,10 @@
     ],
     "beams": [
           ["id1:", "id2:"],
+          {"beamStrength":"FLT_MAX","beamDeform":1000000000000000},
           //rear springs without soft bumpstop
           {"beamType":"|NORMAL"},
-          {"beamDeform":15000,"beamStrength":15000},
+          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           {"beamSpring":"$spring_R","beamDamp":0},
           //{"beamSpring":0,"beamDamp":0},
           //IMPORTANT: if precompressionRange is ~= nil then it supersedes beamPrecompression.
@@ -630,7 +635,7 @@
 },
 "n370z_spring_R_rally": {
     "information":{
-        "authors":"BeamNG",
+        "authors":"437",
         "name":"Rally Rear Springs",
         "value":650,
     },
@@ -646,9 +651,10 @@
     ],
     "beams": [
           ["id1:", "id2:"],
+          {"beamStrength":"FLT_MAX","beamDeform":1000000000000000},
           //rear springs without soft bumpstop
           {"beamType":"|NORMAL"},
-          {"beamDeform":20000,"beamStrength":200000},
+          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           {"beamSpring":"$spring_R","beamDamp":0},
           //{"beamSpring":0,"beamDamp":0},
           //IMPORTANT: if precompressionRange is ~= nil then it supersedes beamPrecompression.
@@ -663,7 +669,7 @@
 },
 "n370z_shock_R": {
     "information":{
-        "authors":"BeamNG",
+        "authors":"437",
         "name":"Rear Shocks",
         "value":300,
     },
@@ -674,9 +680,10 @@
     ],
     "beams": [
           ["id1:", "id2:"],
+          {"beamStrength":"FLT_MAX","beamDeform":1000000000000000},
           //rear shocks
           {"beamPrecompression":1.0, "beamType":"|BOUNDED", "beamLongBound":1.0, "beamShortBound":1.0},
-          {"beamDeform":15000,"beamStrength":175000},
+          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           {"beamLimitSpring":0,"beamLimitDamp":0},
           {"beamSpring":0,"beamDamp":5500},
           ["rh1r","r1rr", {"beamDampFast":1833,"beamDampRebound":7500,"beamDampReboundFast":2500,"beamDampVelocitySplit":0.08,"dampCutoffHz":500}],
@@ -696,7 +703,7 @@
 },
 "n370z_shock_R_sport": {
     "information":{
-        "authors":"BeamNG",
+        "authors":"437",
         "name":"Nismo Rear Shocks",
         "value":450,
     },
@@ -707,9 +714,10 @@
     ],
     "beams": [
           ["id1:", "id2:"],
+          {"beamStrength":"FLT_MAX","beamDeform":1000000000000000},
           //rear shocks
           {"beamPrecompression":1.0, "beamType":"|BOUNDED", "beamLongBound":1.0, "beamShortBound":1.0},
-          {"beamDeform":15000,"beamStrength":175000},
+          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           {"beamLimitSpring":0,"beamLimitDamp":0},
           {"beamSpring":0,"beamDamp":6000},
           ["rh1r","r1rr", {"beamDampFast":1500,"beamDampRebound":8500,"beamDampReboundFast":2833,"beamDampVelocitySplit":0.08,"dampCutoffHz":500}],
@@ -729,7 +737,7 @@
 },
 "n370z_shock_R_race": {
     "information":{
-        "authors":"BeamNG",
+        "authors":"437",
         "name":"Race Rear Shocks",
         "value":700,
     },
@@ -745,9 +753,10 @@
     ],
     "beams": [
           ["id1:", "id2:"],
+          {"beamStrength":"FLT_MAX","beamDeform":1000000000000000},
           //rear dampers
           {"beamPrecompression":1, "beamType":"|BOUNDED","beamLongBound":1.0,"beamShortBound":1.0},
-          {"beamDeform":15000,"beamStrength":175000},
+          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           {"beamLimitSpring":0,"beamLimitDamp":0},
           {"beamSpring":0,"beamDamp":"$damp_bump_R"},
           ["rh1l","r1ll", {"beamDampRebound":"$damp_rebound_R","beamDampVelocitySplit":0.15,"beamDampFast":"$=$damp_bump_R / 3","beamDampReboundFast":"$=$damp_rebound_R / 3","dampCutoffHz":500}],
@@ -763,7 +772,7 @@
 },
 "n370z_shock_R_rally": {
     "information":{
-        "authors":"BeamNG",
+        "authors":"437",
         "name":"Rally Rear Shocks",
         "value":950,
     },
@@ -780,9 +789,10 @@
     ],
     "beams": [
           ["id1:", "id2:"],
+          {"beamStrength":"FLT_MAX","beamDeform":1000000000000000},
           //rear dampers
           {"beamPrecompression":1, "beamType":"|BOUNDED","beamLongBound":1.0,"beamShortBound":1.0},
-          {"beamDeform":25000,"beamStrength":250000},
+          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           {"beamLimitSpring":0,"beamLimitDamp":0},
           {"beamSpring":0,"beamDamp":"$damp_bump_R"},
           ["rh1l","r1ll", {"beamDampRebound":"$damp_rebound_R","beamDampVelocitySplit":1.5,"beamDampFast":"$damp_bump_R_fast","beamDampReboundFast":"$damp_rebound_R","dampCutoffHz":500}],
@@ -797,7 +807,7 @@
 },
 "n370z_swaybar_R": {
     "information":{
-        "authors":"BeamNG",
+        "authors":"437",
         "name":"Rear Sway Bar",
         "value":350,
     },
@@ -826,15 +836,16 @@
         //15mm 667
         //16mm 864
         //17mm 1101
-        {"spring":506, "damp":10, "deform":1000, "strength":9999999},
+        {"spring":506, "damp":10, "deform":1000000000000000, "strength":1000000000000000},
         ["arbrr", "rx4r", "rx4l", "arbrl"],
     ],
     "beams": [
           ["id1:", "id2:"],
+          {"beamStrength":"FLT_MAX","beamDeform":1000000000000000},
           //--ANTI-ROLL--
           {"beamPrecompression":1, "beamType":"|NORMAL", "beamLongBound":1, "beamShortBound":1},
           {"beamSpring":2501000,"beamDamp":100},
-          {"beamDeform":15000,"beamStrength":350000},
+          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           //end links
           ["arbrr","rh1r"],
           ["arbrl","rh1l"],
@@ -848,7 +859,7 @@
 },
 "n370z_swaybar_R_sport": {
     "information":{
-        "authors":"BeamNG",
+        "authors":"437",
         "name":"Sport Rear Sway Bar",
         "value":550,
     },
@@ -877,15 +888,16 @@
         //15mm 667
         //16mm 864
         //17mm 1101
-        {"spring":667, "damp":10, "deform":1000, "strength":9999999},
+        {"spring":667, "damp":10, "deform":1000000000000000, "strength":1000000000000000},
         ["arbrr", "rx4r", "rx4l", "arbrl"],
     ],
     "beams": [
           ["id1:", "id2:"],
+          {"beamStrength":"FLT_MAX","beamDeform":1000000000000000},
           //--ANTI-ROLL--
           {"beamPrecompression":1, "beamType":"|NORMAL", "beamLongBound":1, "beamShortBound":1},
           {"beamSpring":2501000,"beamDamp":100},
-          {"beamDeform":15000,"beamStrength":350000},
+          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           //end links
           ["arbrr","rh1r"],
           ["arbrl","rh1l"],
@@ -899,7 +911,7 @@
 },
 "n370z_swaybar_R_race": {
     "information":{
-        "authors":"BeamNG",
+        "authors":"437",
         "name":"Race Rear Sway Bar",
         "value":900,
     },
@@ -930,15 +942,16 @@
         ["id1:", "id2:", "id3:", "id4:"],
         //motion ratio 1 (difference between real and jbeam sway bar)
         //arm length 0.206
-        {"spring":"$=$arb_spring_R*0.206*0.206", "damp":10, "deform":5000, "strength":9999999},
+        {"spring":"$=$arb_spring_R*0.206*0.206", "damp":10, "deform":1000000000000000, "strength":1000000000000000},
         ["arbrr", "rx4r", "rx4l", "arbrl"],
     ],
     "beams": [
           ["id1:", "id2:"],
+          {"beamStrength":"FLT_MAX","beamDeform":1000000000000000},
           //--ANTI-ROLL--
           {"beamPrecompression":1, "beamType":"|NORMAL", "beamLongBound":1, "beamShortBound":1},
           {"beamSpring":2501000,"beamDamp":100},
-          {"beamDeform":15000,"beamStrength":350000},
+          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           //end links
           ["arbrr","rh1r"],
           ["arbrl","rh1l"],

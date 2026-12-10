@@ -1,7 +1,7 @@
 {
   "n370z_suspension_F": {
     "information": {
-      "authors": "BeamNG",
+      "authors": "437",
       "name": "Independent Front Suspension",
       "value": 800
     },
@@ -104,25 +104,26 @@
     "torsionbars": [
       ["id1:", "id2:", "id3:", "id4:"],
       // MOD: stronger steering arm rigidifier, still deformable
-      {"spring": 250000, "damp": 0, "deform": 35000, "strength": 250000},
+      {"spring": 250000, "damp": 0, "deform":1000000000000000, "strength":1000000000000000},
       //rigidify steering arm
       ["fw1rr", "fw1r", "fh1r", "fh3r"],
       ["fw1ll", "fw1l", "fh1l", "fh3l"]
     ],
     "beams": [
       ["id1:", "id2:"],
+      {"beamStrength":"FLT_MAX","beamDeform":1000000000000000},
       //--FRONT SUBFRAME--
       {"beamPrecompression": 1, "beamType": "|NORMAL", "beamLongBound": 1, "beamShortBound": 1},
       {"beamSpring": 7501000, "beamDamp": 180},
-      {"beamDeform": 25000, "beamStrength": "FLT_MAX"},
+      {"beamDeform":1000000000000000, "beamStrength":"FLT_MAX"},
       {"deformLimitExpansion": 1.1},
       //main shape length
       ["fx1r", "fx2r"],
       ["fx1l", "fx2l"],
-      {"beamDeform": 19000, "beamStrength": "FLT_MAX"},
+      {"beamDeform":1000000000000000, "beamStrength":"FLT_MAX"},
       ["fx2r", "fx4r"],
       ["fx2l", "fx4l"],
-      {"beamDeform": 18000, "beamStrength": "FLT_MAX"},
+      {"beamDeform":1000000000000000, "beamStrength":"FLT_MAX"},
       ["fx1r", "fx1l"],
       ["fx2r", "fx2l"],
       //center mount
@@ -134,34 +135,34 @@
       //crossing
       {"beamSpring": 6501000, "beamDamp": 140},
       {"deformLimitExpansion": ""},
-      {"beamDeform": 18000, "beamStrength": "FLT_MAX"},
+      {"beamDeform":1000000000000000, "beamStrength":"FLT_MAX"},
       ["fx6r", "fx2l"],
       ["fx6r", "fx1l"],
       ["fx6l", "fx2r"],
       ["fx6l", "fx1r"],
       ["fx1r", "fx2l"],
       ["fx2r", "fx1l"],
-      {"beamDeform": 9000, "beamStrength": "FLT_MAX"},
+      {"beamDeform":1000000000000000, "beamStrength":"FLT_MAX"},
       ["fx2r", "fx4l"],
       ["fx4r", "fx2l"],
 
       //rigids
-      {"beamDeform": 12000, "beamStrength": "FLT_MAX"},
+      {"beamDeform":1000000000000000, "beamStrength":"FLT_MAX"},
       ["fx6r", "fx6l"],
-      {"beamDeform": 9500, "beamStrength": "FLT_MAX"},
+      {"beamDeform":1000000000000000, "beamStrength":"FLT_MAX"},
       ["fx6r", "fx4r"],
       ["fx6l", "fx4l"],
-      {"beamDeform": 5500, "beamStrength": "FLT_MAX"},
+      {"beamDeform":1000000000000000, "beamStrength":"FLT_MAX"},
       ["fx4l", "fx1l"],
       ["fx4r", "fx1r"],
 
       //steering box
       {"beamSpring": 6501000, "beamDamp": 180},
-      {"beamDeform": 45000, "beamStrength": "FLT_MAX"},
+      {"beamDeform":1000000000000000, "beamStrength":"FLT_MAX"},
       {"deformLimitExpansion": 1.1},
       ["fx5r", "fx5l"],
 
-      {"beamDeform": 25000, "beamStrength": "FLT_MAX"},
+      {"beamDeform":1000000000000000, "beamStrength":"FLT_MAX"},
       ["fx5r", "fx1r"],
       ["fx5l", "fx1l"],
       ["fx5r", "fx2r"],
@@ -179,7 +180,7 @@
       //attach to body
       //front
       {"beamSpring": 6001000, "beamDamp": 200},
-      {"beamDeform": 20000, "beamStrength": 180000},
+      {"beamDeform":1000000000000000, "beamStrength":"FLT_MAX"},
       {"breakGroup": "subframemount_FFR"},
       ["fx6r", "f10rr"],
       ["fx6r", "f12rr"],
@@ -200,7 +201,7 @@
       ["fx1l", "f11rr"],
       //rear
       {"beamSpring": 7001000, "beamDamp": 200},
-      {"beamDeform": 20000, "beamStrength": 180000},
+      {"beamDeform":1000000000000000, "beamStrength":"FLT_MAX"},
       {"breakGroup": "subframemount_FRR"},
       ["fx4r", "f1r"],
       ["fx4r", "f1rr"],
@@ -217,7 +218,7 @@
 
       //crunchiness beams
       {"beamSpring": 501000, "beamDamp": 100},
-      {"beamDeform": 4000, "beamStrength": 250000},
+      {"beamDeform":1000000000000000, "beamStrength":"FLT_MAX"},
       ["fx2l", "f2l"],
       ["fx2r", "f2r"],
       ["fx2l", "f2r"],
@@ -230,7 +231,7 @@
       //limiter
       {"beamPrecompression": 1.0, "beamType": "|SUPPORT", "beamLongBound": 2},
       {"beamSpring": 4001000, "beamDamp": 180},
-      {"beamDeform": 9000, "beamStrength": 80000},
+      {"beamDeform":1000000000000000, "beamStrength":"FLT_MAX"},
       ["fx2r", "f6rr"],
       ["fx2l", "f6ll"],
       ["fx4r", "f6r"],
@@ -245,7 +246,7 @@
       {"beamType": "|NORMAL", "beamLongBound": 1.0, "beamShortBound": 1.0},
 
       // MOD: strengthen hub/knuckle structure (more impact survival)
-      {"beamDeform": 140000, "beamStrength": 650000},
+      {"beamDeform":1000000000000000, "beamStrength":"FLT_MAX"},
       {"beamSpring": 7401000, "beamDamp": 100},
 
       //front hub
@@ -278,7 +279,7 @@
 
       //attach to wheel
       // MOD: stronger wheel attachment beams to keep wheels on during hits
-      {"beamDeform": 180000, "beamStrength": 900000},
+      {"beamDeform":1000000000000000, "beamStrength":"FLT_MAX"},
 
       {"breakGroup": "wheel_FR"},
       ["fh1r", "fw1r", {"name": "axle_FR"}],
@@ -315,19 +316,19 @@
       {"deformGroup": "suspensionF", "deformationTriggerRatio": 0.01},
 
       // MOD: stronger arms (strength/deform up, spring unchanged to avoid sim instability)
-      {"beamDeform": 85000, "beamStrength": 800000},
+      {"beamDeform":1000000000000000, "beamStrength":"FLT_MAX"},
       {"beamSpring": 20001000, "beamDamp": 2000},
       ["fx2r", "fh1r", {"dampCutoffHz": 500}],
       ["fx2l", "fh1l", {"dampCutoffHz": 500}],
 
-      {"beamDeform": 110000, "beamStrength": 900000},
+      {"beamDeform":1000000000000000, "beamStrength":"FLT_MAX"},
       {"beamSpring": 15001000, "beamDamp": 4000},
       ["fx1r", "fw2r", {"beamPrecompression": "$caster_FR", "beamPrecompressionTime": 0.5, "dampCutoffHz": 500}],
       ["fx1l", "fw2l", {"beamPrecompression": "$caster_FR", "beamPrecompressionTime": 0.5, "dampCutoffHz": 500}],
       {"deformGroup": ""},
 
       //strut structure stuff
-      {"beamSpring": 1501000, "beamDamp": 125, "beamDeform": 37500, "beamStrength": 127500},
+      {"beamSpring": 1501000, "beamDamp": 125, "beamDeform":1000000000000000, "beamStrength":"FLT_MAX"},
       ["fh4r", "fs2r"],
       ["fh4l", "fs2l"],
       ["fh3r", "fs2r"],
@@ -345,7 +346,7 @@
       //front limiters
       {"deformLimitExpansion": ""},
       {"beamPrecompression": 0.7, "beamType": "|SUPPORT", "beamLongBound": 3},
-      {"beamSpring": 8001000, "beamDamp": 600, "beamDeform": 165000, "beamStrength": "FLT_MAX"},
+      {"beamSpring": 8001000, "beamDamp": 600, "beamDeform":1000000000000000, "beamStrength":"FLT_MAX"},
       //firewall
       {"optional": true},
       ["fw1rr", "f19rr", {"beamPrecompression": 0.65}],
@@ -380,7 +381,7 @@
 
       //steering limit
       {"beamPrecompression": 1, "beamType": "|SUPPORT", "beamLongBound": 3},
-      {"beamSpring": 5001000, "beamDamp": 500, "beamDeform": 120000, "beamStrength": 600000},
+      {"beamSpring": 5001000, "beamDamp": 500, "beamDeform":1000000000000000, "beamStrength":"FLT_MAX"},
       {"beamPrecompression": 0.58},
       ["fh3r", "fx2r"],
       ["fh3l", "fx2l"],
@@ -391,7 +392,7 @@
 
       //suspension travel hard limit
       {"beamPrecompression": 1.0, "beamType": "|BOUNDED", "beamLongBound": 1, "beamShortBound": 1},
-      {"beamSpring": 0, "beamDamp": 100, "beamDeform": 15000, "beamStrength": 150000},
+      {"beamSpring": 0, "beamDamp": 100, "beamDeform":1000000000000000, "beamStrength":"FLT_MAX"},
       {"beamLimitSpring": 1001000, "beamLimitDamp": 1000},
       ["fh1r", "fs1r", {"longBoundRange": 0.11, "shortBoundRange": 0.10, "boundZone": 0.025, "beamLimitDampRebound": 0, "dampCutoffHz": 500}],
       ["fh1l", "fs1l", {"longBoundRange": 0.11, "shortBoundRange": 0.10, "boundZone": 0.025, "beamLimitDampRebound": 0, "dampCutoffHz": 500}],
@@ -434,7 +435,7 @@
 
   "n370z_wheeldata_F": {
     "information": {
-      "authors": "BeamNG",
+      "authors": "437",
       "name": "Front Spindles",
       "value": 0
     },
@@ -478,7 +479,7 @@
 
   "n370z_strut_F": {
     "information": {
-      "authors": "BeamNG",
+      "authors": "437",
       "name": "Front Struts",
       "value": 550
     },
@@ -489,9 +490,10 @@
     ],
     "beams": [
       ["id1:", "id2:"],
+      {"beamStrength":"FLT_MAX","beamDeform":1000000000000000},
       //front springs
       {"beamPrecompression": 1, "beamType": "|NORMAL"},
-      {"beamDeform": 15000, "beamStrength": 150000},
+      {"beamDeform":1000000000000000, "beamStrength":"FLT_MAX"},
       {"beamSpring": 26000, "beamDamp": 0},
       ["fh4r", "fs1r", {"name": "spring_FR", "precompressionRange": 0.03, "soundFile": "event:>Vehicle>Suspension>car_modn_med_01>spring_compress_01", "colorFactor": 0.5, "attackFactor": 30, "volumeFactor": 1.6, "decayFactor": 6, "pitchFactor": 0.2, "maxStress": 5300}],
       ["fh4l", "fs1l", {"name": "spring_FL", "precompressionRange": 0.03, "soundFile": "event:>Vehicle>Suspension>car_modn_med_01>spring_compress_01", "colorFactor": 0.5, "attackFactor": 30, "volumeFactor": 1.6, "decayFactor": 6, "pitchFactor": 0.2, "maxStress": 5300}],
@@ -517,7 +519,7 @@
 
   "n370z_strut_F_sport": {
     "information": {
-      "authors": "BeamNG",
+      "authors": "437",
       "name": "Nismo Front Struts",
       "value": 850
     },
@@ -528,9 +530,10 @@
     ],
     "beams": [
       ["id1:", "id2:"],
+      {"beamStrength":"FLT_MAX","beamDeform":1000000000000000},
       //front progressive springs
       {"beamPrecompression": 1, "beamType": "|BOUNDED", "beamLongBound": 1, "beamShortBound": 1},
-      {"beamDeform": 15000, "beamStrength": 150000},
+      {"beamDeform":1000000000000000, "beamStrength":"FLT_MAX"},
       {"beamSpring": 45000, "beamDamp": 0},
       {"beamLimitSpring": 54000, "beamLimitDamp": 0},
       ["fh4r", "fs1r", {"precompressionRange": 0.015, "longBoundRange": 1, "shortBoundRange": 0.01, "boundZone": 0.08, "soundFile": "event:>Vehicle>Suspension>car_modn_med_01>spring_compress_01", "colorFactor": 0.5, "attackFactor": 10, "volumeFactor": 1.6, "decayMode": 1, "decayFactor": 7, "pitchFactor": 0.35, "maxStress": 5600}],
@@ -556,7 +559,7 @@
 
   "n370z_strut_F_slammed": {
     "information": {
-      "authors": "BeamNG",
+      "authors": "437",
       "name": "Slammed Front Struts",
       "value": 850
     },
@@ -567,9 +570,10 @@
     ],
     "beams": [
       ["id1:", "id2:"],
+      {"beamStrength":"FLT_MAX","beamDeform":1000000000000000},
       //front progressive springs
       {"beamPrecompression": 1, "beamType": "|BOUNDED", "beamLongBound": 1, "beamShortBound": 1},
-      {"beamDeform": 15000, "beamStrength": 150000},
+      {"beamDeform":1000000000000000, "beamStrength":"FLT_MAX"},
       {"beamSpring": 55000, "beamDamp": 0},
       {"beamLimitSpring": 64000, "beamLimitDamp": 0},
       ["fh4r", "fs1r", {"precompressionRange": 0.0, "longBoundRange": 1, "shortBoundRange": 0.01, "boundZone": 0.08, "soundFile": "event:>Vehicle>Suspension>car_modn_med_01>spring_compress_01", "colorFactor": 0.5, "attackFactor": 10, "volumeFactor": 1.6, "decayMode": 1, "decayFactor": 7, "pitchFactor": 0.35, "maxStress": 6600}],
@@ -595,7 +599,7 @@
 
   "n370z_strut_F_race": {
     "information": {
-      "authors": "BeamNG",
+      "authors": "437",
       "name": "Race Front Coilovers",
       "value": 1300
     },
@@ -613,9 +617,10 @@
     ],
     "beams": [
       ["id1:", "id2:"],
+      {"beamStrength":"FLT_MAX","beamDeform":1000000000000000},
       //front springs without soft bump stop
       {"beamType": "|NORMAL"},
-      {"beamDeform": 15000, "beamStrength": 150000},
+      {"beamDeform":1000000000000000, "beamStrength":"FLT_MAX"},
       {"beamSpring": "$spring_F", "beamDamp": 0},
       //IMPORTANT: if precompressionRange is ~= nil then it supersedes beamPrecompression.
       //The case() is for backwards compatibility for old configs containing the "rideheight_F" variable.
@@ -624,7 +629,7 @@
       ["fh4l", "fs1l", {"beamPrecompression": "$=$rideheight_F", "precompressionRange": "$=case($rideheight_F == nil, $springheight_F - 0.015, '')", "soundFile": "event:>Vehicle>Suspension>car_modn_med_01>spring_compress_01", "colorFactor": 0.5, "attackFactor": 10, "volumeFactor": 1.6, "decayMode": 1, "decayFactor": 9, "pitchFactor": 0.35, "maxStress": 4500}],
       //dampers
       {"beamPrecompression": 1.0, "beamType": "|BOUNDED", "beamLongBound": 1.0, "beamShortBound": 1.0},
-      {"beamDeform": 127500, "beamStrength": 167500},
+      {"beamDeform":1000000000000000, "beamStrength":"FLT_MAX"},
       {"beamLimitSpring": 0, "beamLimitDamp": 0},
       {"beamSpring": 0, "beamDamp": "$damp_bump_F"},
       ["fh1r", "fs1r", {"beamDampRebound": "$damp_rebound_F", "beamDampVelocitySplit": 0.15, "beamDampFast": "$=$damp_bump_F / 3", "beamDampReboundFast": "$=$damp_rebound_F / 3", "dampCutoffHz": 500}],
@@ -641,7 +646,7 @@
 
   "n370z_strut_F_rally": {
     "information": {
-      "authors": "BeamNG",
+      "authors": "437",
       "name": "Rally Front Coilovers",
       "value": 1550
     },
@@ -660,9 +665,10 @@
     ],
     "beams": [
       ["id1:", "id2:"],
+      {"beamStrength":"FLT_MAX","beamDeform":1000000000000000},
       //front springs without soft bump stop
       {"beamType": "|NORMAL"},
-      {"beamDeform": 25000, "beamStrength": 250000},
+      {"beamDeform":1000000000000000, "beamStrength":"FLT_MAX"},
       {"beamSpring": "$spring_F", "beamDamp": 0},
       //IMPORTANT: if precompressionRange is ~= nil then it supersedes beamPrecompression.
       //The case() is for backwards compatibility for old configs containing the "rideheight_F" variable.
@@ -687,7 +693,7 @@
 
   "n370z_swaybar_F": {
     "information": {
-      "authors": "BeamNG",
+      "authors": "437",
       "name": "Front Sway Bar",
       "value": 400
     },
@@ -712,15 +718,16 @@
     ],
     "torsionbars": [
       ["id1:", "id2:", "id3:", "id4:"],
-      {"spring": 4073, "damp": 10, "deform": 10000, "strength": 9999999},
+      {"spring": 4073, "damp": 10, "deform":1000000000000000, "strength":1000000000000000},
       ["arbfr", "fx1r", "fx1l", "arbfl"]
     ],
     "beams": [
       ["id1:", "id2:"],
+      {"beamStrength":"FLT_MAX","beamDeform":1000000000000000},
       //--ANTI-ROLL--
       {"beamPrecompression": 1, "beamType": "|NORMAL", "beamLongBound": 1, "beamShortBound": 1},
       {"beamSpring": 2501000, "beamDamp": 100},
-      {"beamDeform": 15000, "beamStrength": 350000},
+      {"beamDeform":1000000000000000, "beamStrength":"FLT_MAX"},
       //end links
       ["arbfr", "fh4r"],
       ["arbfl", "fh4l"],
@@ -735,7 +742,7 @@
 
   "n370z_swaybar_F_sport": {
     "information": {
-      "authors": "BeamNG",
+      "authors": "437",
       "name": "Sport Front Sway Bar",
       "value": 650
     },
@@ -760,15 +767,16 @@
     ],
     "torsionbars": [
       ["id1:", "id2:", "id3:", "id4:"],
-      {"spring": 4710, "damp": 10, "deform": 10000, "strength": 9999999},
+      {"spring": 4710, "damp": 10, "deform":1000000000000000, "strength":1000000000000000},
       ["arbfr", "fx1r", "fx1l", "arbfl"]
     ],
     "beams": [
       ["id1:", "id2:"],
+      {"beamStrength":"FLT_MAX","beamDeform":1000000000000000},
       //--ANTI-ROLL--
       {"beamPrecompression": 1, "beamType": "|NORMAL", "beamLongBound": 1, "beamShortBound": 1},
       {"beamSpring": 2501000, "beamDamp": 100},
-      {"beamDeform": 15000, "beamStrength": 350000},
+      {"beamDeform":1000000000000000, "beamStrength":"FLT_MAX"},
       //end links
       ["arbfr", "fh4r"],
       ["arbfl", "fh4l"],
@@ -783,7 +791,7 @@
 
   "n370z_swaybar_F_race": {
     "information": {
-      "authors": "BeamNG",
+      "authors": "437",
       "name": "Race Front Sway Bar",
       "value": 1000
     },
@@ -812,15 +820,16 @@
     ],
     "torsionbars": [
       ["id1:", "id2:", "id3:", "id4:"],
-      {"spring": "$=$arb_spring_F*0.321*0.321", "damp": 10, "deform": 10000, "strength": 9999999},
+      {"spring": "$=$arb_spring_F*0.321*0.321", "damp": 10, "deform":1000000000000000, "strength":1000000000000000},
       ["arbfr", "fx1r", "fx1l", "arbfl"]
     ],
     "beams": [
       ["id1:", "id2:"],
+      {"beamStrength":"FLT_MAX","beamDeform":1000000000000000},
       //--ANTI-ROLL--
       {"beamPrecompression": 1, "beamType": "|NORMAL", "beamLongBound": 1, "beamShortBound": 1},
       {"beamSpring": 2501000, "beamDamp": 100},
-      {"beamDeform": 15000, "beamStrength": 350000},
+      {"beamDeform":1000000000000000, "beamStrength":"FLT_MAX"},
       //end links
       ["arbfr", "fh4r"],
       ["arbfl", "fh4l"],
@@ -835,7 +844,7 @@
 
   "n370z_steering": {
     "information": {
-      "authors": "BeamNG",
+      "authors": "437",
       "name": "Steering",
       "value": 500
     },
@@ -877,11 +886,12 @@
     ],
     "beams": [
       ["id1:", "id2:"],
+      {"beamStrength":"FLT_MAX","beamDeform":1000000000000000},
       {"beamPrecompression": 1.0, "beamType": "|NORMAL", "beamLongBound": 1, "beamShortBound": 1},
-      {"beamSpring": 10001000, "beamDamp": 150, "beamDeform": 100000, "beamStrength": 275000},
+      {"beamSpring": 10001000, "beamDamp": 150, "beamDeform":1000000000000000, "beamStrength":"FLT_MAX"},
       ["fh6r", "fh6l", {"deformGroup": "steeringF", "deformationTriggerRatio": 0.005}],
       //toe out
-      {"beamSpring": 19001000, "beamDamp": 150, "beamDeform": 55000, "beamStrength": 275000},
+      {"beamSpring": 19001000, "beamDamp": 150, "beamDeform":1000000000000000, "beamStrength":"FLT_MAX"},
       ["fh3r", "fh6r", {"beamPrecompression": "$=$toe_FR+$steer_center_F", "beamPrecompressionTime": 0.5, "deformGroup": "steeringF", "deformationTriggerRatio": 0.01}],
       ["fh3l", "fh6l", {"beamPrecompression": "$=$toe_FR-$steer_center_F", "beamPrecompressionTime": 0.5, "deformGroup": "steeringF", "deformationTriggerRatio": 0.01}],
       //steering damper
@@ -909,7 +919,7 @@
     "hydros": [
       ["id1:", "id2:"],
       {"beamPrecompression": 1.0, "beamType": "|NORMAL", "beamLongBound": 1, "beamShortBound": 1},
-      {"beamSpring": 8001000, "beamDamp": 50, "beamDeform": "FLT_MAX", "beamStrength": 125000},
+      {"beamSpring": 8001000, "beamDamp": 50, "beamDeform":1000000000000000, "beamStrength":"FLT_MAX"},
       ["fh6r", "fx5l", {"factor": 0.135, "steeringWheelLock": 500, "inRate": 1.15, "outRate": 1.15, "deformGroup": "steeringF", "deformationTriggerRatio": 0.005}],
       ["fh6l", "fx5r", {"factor": -0.135, "steeringWheelLock": 500, "inRate": 1.15, "outRate": 1.15, "deformGroup": "steeringF", "deformationTriggerRatio": 0.005}],
       {"beamPrecompression": 1.0, "beamType": "|NORMAL", "beamLongBound": 1, "beamShortBound": 1}
@@ -921,7 +931,7 @@
 
   "n370z_steering_sport": {
     "information": {
-      "authors": "BeamNG",
+      "authors": "437",
       "name": "Quick Ratio Steering",
       "value": 500
     },
@@ -963,11 +973,12 @@
     ],
     "beams": [
       ["id1:", "id2:"],
+      {"beamStrength":"FLT_MAX","beamDeform":1000000000000000},
       {"beamPrecompression": 1.0, "beamType": "|NORMAL", "beamLongBound": 1, "beamShortBound": 1},
-      {"beamSpring": 10001000, "beamDamp": 150, "beamDeform": 100000, "beamStrength": 275000},
+      {"beamSpring": 10001000, "beamDamp": 150, "beamDeform":1000000000000000, "beamStrength":"FLT_MAX"},
       ["fh6r", "fh6l", {"deformGroup": "steeringF", "deformationTriggerRatio": 0.005}],
       //toe out
-      {"beamSpring": 19001000, "beamDamp": 150, "beamDeform": 55000, "beamStrength": 275000},
+      {"beamSpring": 19001000, "beamDamp": 150, "beamDeform":1000000000000000, "beamStrength":"FLT_MAX"},
       ["fh3r", "fh6r", {"beamPrecompression": "$=$toe_FR+$steer_center_F", "beamPrecompressionTime": 0.5, "deformGroup": "steeringF", "deformationTriggerRatio": 0.01}],
       ["fh3l", "fh6l", {"beamPrecompression": "$=$toe_FR-$steer_center_F", "beamPrecompressionTime": 0.5, "deformGroup": "steeringF", "deformationTriggerRatio": 0.01}],
       //steering damper
@@ -995,7 +1006,7 @@
     "hydros": [
       ["id1:", "id2:"],
       {"beamPrecompression": 1.0, "beamType": "|NORMAL", "beamLongBound": 1, "beamShortBound": 1},
-      {"beamSpring": 8001000, "beamDamp": 50, "beamDeform": "FLT_MAX", "beamStrength": 125000},
+      {"beamSpring": 8001000, "beamDamp": 50, "beamDeform":1000000000000000, "beamStrength":"FLT_MAX"},
       ["fh6r", "fx5l", {"factor": 0.140, "steeringWheelLock": 500, "inRate": 1.25, "outRate": 1.25, "deformGroup": "steeringF", "deformationTriggerRatio": 0.005}],
       ["fh6l", "fx5r", {"factor": -0.140, "steeringWheelLock": 500, "inRate": 1.25, "outRate": 1.25, "deformGroup": "steeringF", "deformationTriggerRatio": 0.005}],
       {"beamPrecompression": 1.0, "beamType": "|NORMAL", "beamLongBound": 1, "beamShortBound": 1}
@@ -1007,7 +1018,7 @@
 
 "n370z_steering_drift": {
   "information": {
-    "authors": "BeamNG",
+    "authors": "437",
     "name": "Quick Ratio Drift Steering",
     "value": 630
   },
@@ -1051,12 +1062,13 @@
   ],
   "beams": [
     ["id1:", "id2:"],
+    {"beamStrength":"FLT_MAX","beamDeform":1000000000000000},
     {"beamPrecompression": 1.0, "beamType": "|NORMAL", "beamLongBound": 1, "beamShortBound": 1},
 
-    {"beamSpring": 15001000, "beamDamp": 320, "beamDeform": 300000, "beamStrength": 1300000},
+    {"beamSpring": 15001000, "beamDamp": 320, "beamDeform":1000000000000000, "beamStrength":"FLT_MAX"},
     ["fh6r", "fh6l"],
 
-    {"beamSpring": 21001000, "beamDamp": 320, "beamDeform": 260000, "beamStrength": 1250000},
+    {"beamSpring": 21001000, "beamDamp": 320, "beamDeform":1000000000000000, "beamStrength":"FLT_MAX"},
     ["fh3r", "fh6r", {"beamPrecompression": "$=$toe_FR+$steer_center_F", "beamPrecompressionTime": 0.5}],
     ["fh3l", "fh6l", {"beamPrecompression": "$=$toe_FR-$steer_center_F", "beamPrecompressionTime": 0.5}],
 
@@ -1084,7 +1096,7 @@
   "hydros": [
     ["id1:", "id2:"],
     {"beamPrecompression": 1.0, "beamType": "|NORMAL", "beamLongBound": 1, "beamShortBound": 1},
-    {"beamSpring": 10001000, "beamDamp": 180, "beamDeform": 350000, "beamStrength": 1100000},
+    {"beamSpring": 10001000, "beamDamp": 180, "beamDeform":1000000000000000, "beamStrength":"FLT_MAX"},
 
     ["fh6r", "fx5l", {"factor": 0.190, "steeringWheelLock": 420, "inRate": 1.05, "outRate": 1.05}],
     ["fh6l", "fx5r", {"factor": -0.190, "steeringWheelLock": 420, "inRate": 1.05, "outRate": 1.05}],
@@ -1098,7 +1110,7 @@
 
   "n370z_power_steering": {
     "information": {
-      "authors": "BeamNG",
+      "authors": "437",
       "name": "Power Steering",
       "value": 600
     },

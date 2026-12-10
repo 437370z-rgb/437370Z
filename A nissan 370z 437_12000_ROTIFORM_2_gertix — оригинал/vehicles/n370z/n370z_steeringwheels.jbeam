@@ -1,7 +1,7 @@
 {
 "n370z_steer": {
     "information":{
-        "authors":"BeamNG",
+        "authors":"437",
         "name":"Steering Wheel",
         "value":600,
     },
@@ -14,7 +14,7 @@
 },
 "n370z_steer_paddles": {
     "information":{
-        "authors":"BeamNG",
+        "authors":"437",
         "name":"Steering Wheel with Paddle Shifters",
         "value":800,
     },
@@ -28,7 +28,7 @@
 },
 "n370z_steer_nismo": {
     "information":{
-        "authors":"BeamNG",
+        "authors":"437",
         "name":"Nismo Steering Wheel",
         "value":600,
     },
@@ -42,7 +42,7 @@
 },
 "n370z_steer_nismo_paddles": {
     "information":{
-        "authors":"BeamNG",
+        "authors":"437",
         "name":"Nismo Steering Wheel with Paddle Shifters",
         "value":800,
     },

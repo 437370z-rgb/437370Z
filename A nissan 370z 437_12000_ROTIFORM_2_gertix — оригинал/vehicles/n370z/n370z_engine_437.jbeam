@@ -1,7 +1,7 @@
 {
 "n370z_engine_built": {
     "information":{
-        "authors":"BeamNG",
+        "authors":"437",
         "name":"437 VHR 3.7L V6 Engine",
         "value":5600,
     },
@@ -203,9 +203,10 @@
     ],
     "beams": [
           ["id1:", "id2:"],
+          {"beamStrength":"FLT_MAX","beamDeform":1000000000000000},
           {"beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
           {"beamSpring":20001000,"beamDamp":500},
-          {"beamDeform":250000,"beamStrength":"FLT_MAX"},
+          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           //engine
           {"deformGroup":"mainEngine", "deformationTriggerRatio":0.001}
           ["e1r","e1l"],
@@ -247,7 +248,7 @@
 
           //radhose and intake breaking beams
           {"beamSpring":4000,"beamDamp":20},
-          {"beamDeform":1000,"beamStrength":2000},
+          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           {"deformGroup":"radtube_break","deformationTriggerRatio":0.01},
           ["f15", "e4l"],
           ["f15r", "e4l"],
@@ -259,7 +260,7 @@
 
           //engine mount nodes
           {"beamSpring":3400000,"beamDamp":150},
-          {"beamDeform":90000,"beamStrength":"FLT_MAX"},
+          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           ["em1r","e3l"],
           ["em1r","e3r"],
           ["em1r","e4l"],

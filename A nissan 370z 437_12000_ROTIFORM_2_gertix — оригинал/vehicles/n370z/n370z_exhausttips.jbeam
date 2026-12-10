@@ -1,7 +1,7 @@
 {
 "n370z_muffler": {
     "information":{
-        "authors":"BeamNG",
+        "authors":"437",
         "name":"Muffler",
         "value":150,
     },
@@ -13,7 +13,7 @@
 },
 "n370z_muffler_nismo": {
     "information":{
-        "authors":"BeamNG",
+        "authors":"437",
         "name":"Nismo Muffler",
         "value":150,
     },
@@ -25,7 +25,7 @@
 },
 "n370z_muffler_race": {
     "information":{
-        "authors":"BeamNG",
+        "authors":"437",
         "name":"Race Muffler",
         "value":150,
     },
@@ -37,7 +37,7 @@
 },
 "n370z_muffler_titanium": {
     "information":{
-        "authors":"BeamNG",
+        "authors":"437",
         "name":"Tomei Exhaust",
         "value":150,
     },
@@ -49,7 +49,7 @@
 },
 "n370z_muffler_titanium_nismo": {
     "information":{
-        "authors":"BeamNG",
+        "authors":"437",
         "name":"Nismo Tomei Exhaust",
         "value":150,
     },

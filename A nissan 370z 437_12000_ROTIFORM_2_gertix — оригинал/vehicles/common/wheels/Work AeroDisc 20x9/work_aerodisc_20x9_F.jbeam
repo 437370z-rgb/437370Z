@@ -1,7 +1,7 @@
 {
 "work_aerodisc_20x9_F": {
     "information":{
-        "authors":"Moosbach",
+        "authors":"437",
         "name":"M 20x9 Work AeroDisc Front",
         "value":1150,
     },
@@ -39,9 +39,10 @@
     ],
     "beams": [
         ["id1:", "id2:"],
+        {"beamStrength":"FLT_MAX","beamDeform":1000000000000000},
         {"beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
         {"breakGroup":""},
-        {"beamDeform":78500,"beamStrength":434000},
+        {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
         {"beamSpring":1501000,"beamDamp":25},
         //front wheel
         ["fw1r","fw1rr"],

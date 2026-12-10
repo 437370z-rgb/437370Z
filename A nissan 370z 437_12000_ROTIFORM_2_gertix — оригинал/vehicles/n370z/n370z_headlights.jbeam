@@ -1,7 +1,7 @@
 {
 "n370z_headlight_R": {
     "information":{
-        "authors":"BeamNG",
+        "authors":"437",
         "name":"Right Headlight",
         "value":350,
     },
@@ -67,10 +67,11 @@
     ],
     "beams": [
           ["id1:", "id2:"],
+          {"beamStrength":"FLT_MAX","beamDeform":1000000000000000},
           {"beamPrecompression":1, "beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
           //--HEADLIGHT--
           {"beamSpring":1001000,"beamDamp":60},
-          {"beamDeform":12000,"beamStrength":62000},
+          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           //headlight main shape
           {"deformGroup":"headlightglass_R_break", "deformationTriggerRatio":0.01},
           //r
@@ -90,7 +91,7 @@
           //attach
           {"deformLimitExpansion":""},
           {"beamSpring":301000,"beamDamp":60},
-          {"beamDeform":3000,"beamStrength":24000},
+          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           //r
           {"breakGroup":"headlight_R"},
           ["he5r","f15rr"],
@@ -98,7 +99,7 @@
           ["he2r","f15rr"],
           ["he4r","f15rr"],
           ["he4r","f11rr"],
-          {"beamDeform":3000,"beamStrength":24000},
+          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           {"breakGroup":"headlight_R"},
           ["he1r","f15r"],
           ["he1r","f15rr"],
@@ -106,7 +107,7 @@
           ["he3r","f13rr"],
           //["he1r","f13rr"],
 
-          {"beamDeform":1500,"beamStrength":46000},
+          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           ["he2r","f11rr"],
           ["he4r","f11rr"],
           ["he3r","f11rr"],
@@ -116,7 +117,7 @@
           //headlight support beams
           {"beamType":"|SUPPORT", "beamLongBound":4},
           {"beamSpring":601000,"beamDamp":90},
-          {"beamDeform":13000,"beamStrength":330000},
+          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           {"optional":true},
           ["he2r","h4"],
           ["he4r","h4"],
@@ -142,7 +143,7 @@
 },
 "n370z_headlight_L": {
     "information":{
-        "authors":"BeamNG",
+        "authors":"437",
         "name":"Left Headlight",
         "value":350,
     },
@@ -208,10 +209,11 @@
     ],
     "beams": [
           ["id1:", "id2:"],
+          {"beamStrength":"FLT_MAX","beamDeform":1000000000000000},
           {"beamPrecompression":1, "beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
           //--HEADLIGHT--
           {"beamSpring":1001000,"beamDamp":60},
-          {"beamDeform":12000,"beamStrength":128000},
+          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           //headlight main shape
           {"deformLimitExpansion":1.1},
           {"deformGroup":"headlightglass_L_break", "deformationTriggerRatio":0.01},
@@ -231,7 +233,7 @@
           //attach
           {"deformLimitExpansion":""},
           {"beamSpring":301000,"beamDamp":60},
-          {"beamDeform":3000,"beamStrength":28000},
+          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           //l
           {"breakGroup":"headlight_L"},
           ["he5l","f15ll"],
@@ -240,7 +242,7 @@
           ["he4l","f15ll"],
           ["he4l","f11ll"],
 
-          {"beamDeform":3000,"beamStrength":28000},
+          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           {"breakGroup":"headlight_L"},
           ["he1l","f15ll"],
           ["he1l","f15l"],
@@ -248,7 +250,7 @@
           ["he3l","f13ll"],
           //["he1l","f13ll"],
 
-          {"beamDeform":1500,"beamStrength":46000},
+          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           ["he2l","f11ll"],
           ["he4l","f11ll"],
           ["he3l","f11ll"],
@@ -258,7 +260,7 @@
           //headlight support beams
           {"beamType":"|SUPPORT", "beamLongBound":4},
           {"beamSpring":600600,"beamDamp":90},
-          {"beamDeform":13200,"beamStrength":330000},
+          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           {"optional":true},
           ["he2l","h4"],
           ["he4l","h4"],
@@ -284,7 +286,7 @@
 },
 "n370z_headlight_R_alt": {
     "information":{
-        "authors":"BeamNG",
+        "authors":"437",
         "name":"Facelift Right Headlight",
         "value":350,
     },
@@ -350,10 +352,11 @@
     ],
     "beams": [
           ["id1:", "id2:"],
+          {"beamStrength":"FLT_MAX","beamDeform":1000000000000000},
           {"beamPrecompression":1, "beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
           //--HEADLIGHT--
           {"beamSpring":1001000,"beamDamp":60},
-          {"beamDeform":12000,"beamStrength":62000},
+          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           //headlight main shape
           {"deformGroup":"headlightglass_R_break", "deformationTriggerRatio":0.01},
           //r
@@ -373,7 +376,7 @@
           //attach
           {"deformLimitExpansion":""},
           {"beamSpring":301000,"beamDamp":60},
-          {"beamDeform":3000,"beamStrength":24000},
+          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           //r
           {"breakGroup":"headlight_R"},
           ["he5r","f15rr"],
@@ -381,7 +384,7 @@
           ["he2r","f15rr"],
           ["he4r","f15rr"],
           ["he4r","f11rr"],
-          {"beamDeform":3000,"beamStrength":24000},
+          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           {"breakGroup":"headlight_R"},
           ["he1r","f15r"],
           ["he1r","f15rr"],
@@ -389,7 +392,7 @@
           ["he3r","f13rr"],
           //["he1r","f13rr"],
 
-          {"beamDeform":1500,"beamStrength":46000},
+          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           ["he2r","f11rr"],
           ["he4r","f11rr"],
           ["he3r","f11rr"],
@@ -399,7 +402,7 @@
           //headlight support beams
           {"beamType":"|SUPPORT", "beamLongBound":4},
           {"beamSpring":601000,"beamDamp":90},
-          {"beamDeform":13000,"beamStrength":330000},
+          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           {"optional":true},
           ["he2r","h4"],
           ["he4r","h4"],
@@ -425,7 +428,7 @@
 },
 "n370z_headlight_L_alt": {
     "information":{
-        "authors":"BeamNG",
+        "authors":"437",
         "name":"Facelift Left Headlight",
         "value":350,
     },
@@ -491,10 +494,11 @@
     ],
     "beams": [
           ["id1:", "id2:"],
+          {"beamStrength":"FLT_MAX","beamDeform":1000000000000000},
           {"beamPrecompression":1, "beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
           //--HEADLIGHT--
           {"beamSpring":1001000,"beamDamp":60},
-          {"beamDeform":12000,"beamStrength":128000},
+          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           //headlight main shape
           {"deformLimitExpansion":1.1},
           {"deformGroup":"headlightglass_L_break", "deformationTriggerRatio":0.01},
@@ -514,7 +518,7 @@
           //attach
           {"deformLimitExpansion":""},
           {"beamSpring":301000,"beamDamp":60},
-          {"beamDeform":3000,"beamStrength":28000},
+          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           //l
           {"breakGroup":"headlight_L"},
           ["he5l","f15ll"],
@@ -523,7 +527,7 @@
           ["he4l","f15ll"],
           ["he4l","f11ll"],
 
-          {"beamDeform":3000,"beamStrength":28000},
+          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           {"breakGroup":"headlight_L"},
           ["he1l","f15ll"],
           ["he1l","f15l"],
@@ -531,7 +535,7 @@
           ["he3l","f13ll"],
           //["he1l","f13ll"],
 
-          {"beamDeform":1500,"beamStrength":46000},
+          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           ["he2l","f11ll"],
           ["he4l","f11ll"],
           ["he3l","f11ll"],
@@ -541,7 +545,7 @@
           //headlight support beams
           {"beamType":"|SUPPORT", "beamLongBound":4},
           {"beamSpring":600600,"beamDamp":90},
-          {"beamDeform":13200,"beamStrength":330000},
+          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           {"optional":true},
           ["he2l","h4"],
           ["he4l","h4"],

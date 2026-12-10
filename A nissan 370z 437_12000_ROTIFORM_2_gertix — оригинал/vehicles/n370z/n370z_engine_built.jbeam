@@ -1,7 +1,7 @@
 {
 "n370z_engine": {
     "information":{
-        "authors":"BeamNG",
+        "authors":"437",
         "name":"Built 437 VHR 3.7L V6 Engine",
         "value":5600,
     },
@@ -222,9 +222,10 @@
     ],
     "beams": [
           ["id1:", "id2:"],
+          {"beamStrength":"FLT_MAX","beamDeform":1000000000000000},
           {"beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
           {"beamSpring":20001000,"beamDamp":500},
-          {"beamDeform":1000000,"beamStrength":5000000},
+          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           //engine
           {"deformGroup":"mainEngine", "deformationTriggerRatio":0.001}
           ["e1r","e1l"],
@@ -266,7 +267,7 @@
 
           //radhose and intake breaking beams
           {"beamSpring":4000,"beamDamp":20},
-          {"beamDeform":1000,"beamStrength":2000},
+          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           {"deformGroup":"radtube_break","deformationTriggerRatio":0.01},
           ["f15", "e4l"],
           ["f15r", "e4l"],
@@ -278,7 +279,7 @@
 
           //engine mount nodes
           {"beamSpring":3400000,"beamDamp":150},
-          {"beamDeform":90000,"beamStrength":5000000},
+          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           ["em1r","e3l"],
           ["em1r","e3r"],
           ["em1r","e4l"],
@@ -301,7 +302,7 @@
 },
 "Nis350Z_oilpan_i6": {
     "information":{
-        "authors":"BeamNG",
+        "authors":"437",
         "name":"Stock Oil Pan",
         "value":200,
     },
@@ -333,11 +334,12 @@
     ],
     "beams": [
           ["id1:", "id2:"],
+          {"beamStrength":"FLT_MAX","beamDeform":1000000000000000},
           {"beamPrecompression":1, "beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
 
           //oilpan node
           {"beamSpring":1501000,"beamDamp":250},
-          {"beamDeform":8000,"beamStrength":5000000},
+          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           {"deformGroup":"oilpan_damage","deformationTriggerRatio":0.005},
           ["oilpan", "e1r"],
           ["oilpan", "e1l"],
@@ -351,7 +353,7 @@
 
           //oil ref
           {"beamSpring":1001000,"beamDamp":1000},
-          {"beamDeform":1000000,"beamStrength":5000000},
+          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           ["oilref", "e1r"],
           ["oilref", "e1l"],
           ["oilref", "e2r"],
@@ -367,7 +369,7 @@
 },
 "Nis350Z_oilpan_i6_race": {
     "information":{
-        "authors":"BeamNG",
+        "authors":"437",
         "name":"Race Oil Pan",
         "value":500,
     },
@@ -399,11 +401,12 @@
     ],
     "beams": [
           ["id1:", "id2:"],
+          {"beamStrength":"FLT_MAX","beamDeform":1000000000000000},
           {"beamPrecompression":1, "beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
 
           //oilpan node
           {"beamSpring":1501000,"beamDamp":250},
-          {"beamDeform":8000,"beamStrength":"FLT_MAX"},
+          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           {"deformGroup":"oilpan_damage","deformationTriggerRatio":0.005},
           ["oilpan", "e1r"],
           ["oilpan", "e1l"],
@@ -417,7 +420,7 @@
 
           //oil ref
           {"beamSpring":1001000,"beamDamp":150},
-          {"beamDeform":25000,"beamStrength":"FLT_MAX"},
+          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           ["oilref", "e1r"],
           ["oilref", "e1l"],
           ["oilref", "e2r"],
@@ -433,7 +436,7 @@
 },
 "Nis350Z_engine_i6_ecu": {
     "information":{
-        "authors":"BeamNG",
+        "authors":"437",
         "name":"Stock ECU",
         "value":2500,
     },
@@ -450,7 +453,7 @@
 },
 "Nis350Z_engine_ecu_i5_2.5_race": {
     "information":{
-        "authors":"BeamNG",
+        "authors":"437",
         "name":"Race ECU",
         "value":7500,
     },
@@ -481,7 +484,7 @@
 },
 "Nis350Z_engine_i6_internals": {
     "information":{
-        "authors":"BeamNG",
+        "authors":"437",
         "name":"Stock Long Block",
         "value":1200,
     },
@@ -491,7 +494,7 @@
 },
 "Nis350Z_engine_i6_internals_heavy": {
     "information":{
-        "authors":"BeamNG",
+        "authors":"437",
         "name":"Heavy Duty Long Block",
         "value":3200,
     },
@@ -514,7 +517,7 @@
 },
 "Nis350Z_engine_i6_internals_stage2": {
     "information":{
-        "authors":"BeamNG",
+        "authors":"437",
         "name":"Stage 2 Performance Long Block",
         "value":3200,
     },
@@ -553,7 +556,7 @@
 },
 "Nis350Z_intake_i6": {
     "information":{
-        "authors":"BeamNG",
+        "authors":"437",
         "name":"Stock Intake",
         "value":850,
     },
@@ -584,11 +587,12 @@
     ],
     "beams": [
           ["id1:", "id2:"],
+          {"beamStrength":"FLT_MAX","beamDeform":1000000000000000},
           {"beamPrecompression":1, "beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
 
           //exhaust manifold
           {"beamSpring":2750550,"beamDamp":125},
-          {"beamDeform":30000,"beamStrength":"FLT_MAX"},
+          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           ["exm1r", "e1r"],
           ["exm1r", "e1l"],
           ["exm1r", "e2r"],
@@ -600,7 +604,7 @@
 
           //airbox
           {"beamSpring":101000,"beamDamp":300},
-          {"beamDeform":3000,"beamStrength":25000},
+          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           {"deformGroup":"mainEngine_intake", "deformationTriggerRatio":0.01}
           ["airb1", "e3r"],
           ["airb1", "e3l"],
@@ -618,7 +622,7 @@
           {"deformGroup":""}
 
            //attach to body
-          {"beamDeform":2000,"beamStrength":15000},
+          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           ["airb2", "f13rr"],
           ["airb2", "f15r"],
           ["airb2", "f15"],
@@ -633,7 +637,7 @@
 },
 "Nis350Z_intake_i6_turbo": {
     "information":{
-        "authors":"BeamNG",
+        "authors":"437",
         "name":"Turbocharger",
         "value":2800,
     },
@@ -761,11 +765,12 @@
     ],
     "beams": [
           ["id1:", "id2:"],
+          {"beamStrength":"FLT_MAX","beamDeform":1000000000000000},
           {"beamPrecompression":1, "beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
 
           //turbo
           {"beamSpring":2750550,"beamDamp":125},
-          {"beamDeform":30000,"beamStrength":"FLT_MAX"},
+          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           {"deformLimitExpansion":""},
           {"deformGroup":"mainEngine_turbo", "deformationTriggerRatio":0.001}
           ["turbo", "e1r"],
@@ -779,7 +784,7 @@
 
           //exhaust manifold
           {"beamSpring":2750550,"beamDamp":125},
-          {"beamDeform":30000,"beamStrength":"FLT_MAX"},
+          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           ["exm1r", "e1r"],
           ["exm1r", "e1l"],
           ["exm1r", "e2r"],
@@ -792,7 +797,7 @@
 
           //intercooler
           {"beamSpring":1001000,"beamDamp":100},
-          {"beamDeform":5000,"beamStrength":"FLT_MAX"},
+          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           {"deformGroup":"mainEngine_intercooler", "deformationTriggerRatio":0.1}
           {"deformLimitExpansion":1.5},
           ["interc1r", "interc1l"],
@@ -812,7 +817,7 @@
 
           //intercooler piping
           {"beamSpring":501000,"beamDamp":400},
-          {"beamDeform":5000,"beamStrength":15000},
+          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           {"deformGroup":"mainEngine_piping", "deformationTriggerRatio":0.01}
           ["interc1l", "e2l"],
           ["interc1l", "e4l"],
@@ -830,7 +835,7 @@
 
           //airbox
           {"beamSpring":101000,"beamDamp":300},
-          {"beamDeform":3000,"beamStrength":25000},
+          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           {"deformGroup":"mainEngine_intake", "deformationTriggerRatio":0.01}
           ["airb1", "e3r"],
           ["airb1", "e3l"],
@@ -848,7 +853,7 @@
           {"deformGroup":""}
 
           //attach to body
-          {"beamDeform":2000,"beamStrength":15000},
+          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           ["airb2", "f13rr"],
           ["airb2", "f15r"],
           ["airb2", "f15"],
@@ -863,7 +868,7 @@
 },
 "Nis350Z_intake_i6_turbo_stage1": {
     "information":{
-        "authors":"BeamNG",
+        "authors":"437",
         "name":"NISSAN Stage 1 Turbocharger",
         "value":4800,
     },
@@ -987,11 +992,12 @@
     ],
     "beams": [
           ["id1:", "id2:"],
+          {"beamStrength":"FLT_MAX","beamDeform":1000000000000000},
           {"beamPrecompression":1, "beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
 
           //turbo
           {"beamSpring":2750550,"beamDamp":125},
-          {"beamDeform":30000,"beamStrength":"FLT_MAX"},
+          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           {"deformLimitExpansion":""},
           {"deformGroup":"mainEngine_turbo", "deformationTriggerRatio":0.001}
           ["turbo", "e1r"],
@@ -1005,7 +1011,7 @@
 
           //exhaust manifold
           {"beamSpring":2750550,"beamDamp":125},
-          {"beamDeform":30000,"beamStrength":"FLT_MAX"},
+          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           ["exm1r", "e1r"],
           ["exm1r", "e1l"],
           ["exm1r", "e2r"],
@@ -1018,7 +1024,7 @@
 
           //intercooler
           {"beamSpring":1001000,"beamDamp":100},
-          {"beamDeform":5000,"beamStrength":"FLT_MAX"},
+          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           {"deformGroup":"mainEngine_intercooler", "deformationTriggerRatio":0.1}
           {"deformLimitExpansion":1.5},
           ["interc1r", "interc1l"],
@@ -1038,7 +1044,7 @@
 
           //intercooler piping
           {"beamSpring":501000,"beamDamp":400},
-          {"beamDeform":5000,"beamStrength":15000},
+          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           {"deformGroup":"mainEngine_piping", "deformationTriggerRatio":0.01}
           ["interc1l", "e2l"],
           ["interc1l", "e4l"],
@@ -1056,7 +1062,7 @@
 
           //airbox
           {"beamSpring":101000,"beamDamp":300},
-          {"beamDeform":3000,"beamStrength":25000},
+          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           {"deformGroup":"mainEngine_intake", "deformationTriggerRatio":0.01}
           ["airb1", "e3r"],
           ["airb1", "e3l"],
@@ -1074,7 +1080,7 @@
           {"deformGroup":""}
 
           //attach to body
-          {"beamDeform":2000,"beamStrength":15000},
+          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           ["airb2", "f13rr"],
           ["airb2", "f15r"],
           ["airb2", "f15"],
@@ -1089,7 +1095,7 @@
 },
 "Nis350Z_intake_i6_turbo_stage3": {
     "information":{
-        "authors":"BeamNG",
+        "authors":"437",
         "name":"NISSAN Stage 3 Turbocharger",
         "value":4800,
     },
@@ -1218,11 +1224,12 @@
     ],
     "beams": [
           ["id1:", "id2:"],
+          {"beamStrength":"FLT_MAX","beamDeform":1000000000000000},
           {"beamPrecompression":1, "beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
 
           //turbo
           {"beamSpring":2750550,"beamDamp":125},
-          {"beamDeform":30000,"beamStrength":"FLT_MAX"},
+          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           {"deformLimitExpansion":""},
           {"deformGroup":"mainEngine_turbo", "deformationTriggerRatio":0.001}
           ["turbo", "e1r"],
@@ -1236,7 +1243,7 @@
 
           //exhaust manifold
           {"beamSpring":2750550,"beamDamp":125},
-          {"beamDeform":30000,"beamStrength":"FLT_MAX"},
+          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           ["exm1r", "e1r"],
           ["exm1r", "e1l"],
           ["exm1r", "e2r"],
@@ -1249,7 +1256,7 @@
 
           //intercooler
           {"beamSpring":1001000,"beamDamp":100},
-          {"beamDeform":5000,"beamStrength":"FLT_MAX"},
+          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           {"deformGroup":"mainEngine_intercooler", "deformationTriggerRatio":0.1}
           {"deformLimitExpansion":1.5},
           ["interc1r", "interc1l"],
@@ -1269,7 +1276,7 @@
 
           //intercooler piping
           {"beamSpring":501000,"beamDamp":400},
-          {"beamDeform":5000,"beamStrength":15000},
+          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           {"deformGroup":"mainEngine_piping", "deformationTriggerRatio":0.01}
           ["interc1l", "e2l"],
           ["interc1l", "e4l"],
@@ -1287,7 +1294,7 @@
 
           //airbox
           {"beamSpring":101000,"beamDamp":300},
-          {"beamDeform":3000,"beamStrength":25000},
+          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           {"deformGroup":"mainEngine_intake", "deformationTriggerRatio":0.01}
           ["airb1", "e3r"],
           ["airb1", "e3l"],
@@ -1305,7 +1312,7 @@
           {"deformGroup":""}
 
           //attach to body
-          {"beamDeform":2000,"beamStrength":15000},
+          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           ["airb2", "f13rr"],
           ["airb2", "f15r"],
           ["airb2", "f15"],

@@ -1,7 +1,7 @@
 {
 "n370z_fueltank": {
     "information":{
-        "authors":"BeamNG",
+        "authors":"437",
         "name":"Gasoline Fuel Tank",
         "value":250,
     },
@@ -51,9 +51,10 @@
     ],
     "beams": [
           ["id1:", "id2:"],
+          {"beamStrength":"FLT_MAX","beamDeform":1000000000000000},
           {"beamPrecompression":1, "beamType":"|NORMAL", "beamLongBound":1, "beamShortBound":1},
           {"beamSpring":200550,"beamDamp":50},
-          {"beamDeform":"FLT_MAX","beamStrength":"FLT_MAX"},
+          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           {"disableMeshBreaking":true,"disableTriangleBreaking":true},
           //connect fuel particles to tank
           {"breakGroupType":1},
@@ -103,7 +104,7 @@
 
           {"breakGroupType":0},
           {"beamSpring":1000,"beamDamp":20},
-          {"beamDeform":"FLT_MAX","beamStrength":240},
+          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           {"optional":true},
           ["f4l","f4r", {"name":"fuelTank","containerBeam": "fuelTank"}],
           ["f4l","r5"],
@@ -116,7 +117,7 @@
 },
 "n370z_fueltank_diesel": {
     "information":{
-        "authors":"BeamNG",
+        "authors":"437",
         "name":"Diesel Fuel Tank",
         "value":250,
     },
@@ -166,9 +167,10 @@
     ],
     "beams": [
           ["id1:", "id2:"],
+          {"beamStrength":"FLT_MAX","beamDeform":1000000000000000},
           {"beamPrecompression":1, "beamType":"|NORMAL", "beamLongBound":1, "beamShortBound":1},
           {"beamSpring":200550,"beamDamp":50},
-          {"beamDeform":"FLT_MAX","beamStrength":"FLT_MAX"},
+          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           {"disableMeshBreaking":true,"disableTriangleBreaking":true},
           //connect fuel particles to tank
           {"breakGroupType":1},
@@ -218,7 +220,7 @@
 
           {"breakGroupType":0},
           {"beamSpring":1000,"beamDamp":20},
-          {"beamDeform":"FLT_MAX","beamStrength":240},
+          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           {"optional":true},
           ["f4l","f4r", {"name":"fuelTank","containerBeam": "fuelTank"}],
           ["f4l","r5"],

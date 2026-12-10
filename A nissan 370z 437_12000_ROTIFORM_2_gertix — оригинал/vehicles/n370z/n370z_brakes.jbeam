@@ -1,7 +1,7 @@
 {
 "n370z_brake_F": {
     "information":{
-        "authors":"BeamNG",
+        "authors":"437",
         "name":"Front Disc Brakes",
         "value":600,
     },
@@ -45,7 +45,7 @@
 },
 "n370z_brake_R": {
     "information":{
-        "authors":"BeamNG",
+        "authors":"437",
         "name":"Rear Disc Brakes",
         "value":500,
     },
@@ -89,7 +89,7 @@
 },
 "n370z_brake_F_sport": {
     "information":{
-        "authors":"BeamNG",
+        "authors":"437",
         "name":"Nismo Front Disc Brakes",
         "value":1200,
     },
@@ -133,7 +133,7 @@
 },
 "n370z_brake_R_sport": {
     "information":{
-        "authors":"BeamNG",
+        "authors":"437",
         "name":"Nismo Rear Disc Brakes",
         "value":1100,
     },
@@ -177,7 +177,7 @@
 },
 "n370z_brake_F_race": {
     "information":{
-        "authors":"BeamNG",
+        "authors":"437",
         "name":"Brembo Front Disc Brakes",
         "value":1600,
     },
@@ -230,7 +230,7 @@
 },
 "n370z_brake_R_race": {
     "information":{
-        "authors":"BeamNG",
+        "authors":"437",
         "name":"Brembo Rear Disc Brakes",
         "value":1500,
     },

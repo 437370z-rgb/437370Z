@@ -1,7 +1,7 @@
 {
 "n370z_exhaust": {
     "information":{
-        "authors":"BeamNG",
+        "authors":"437",
         "name":"Dual Outlet Exhaust",
         "value":2100,
     },
@@ -69,10 +69,11 @@
     ],
     "beams": [
           ["id1:", "id2:"],
+          {"beamStrength":"FLT_MAX","beamDeform":1000000000000000},
           //--EXHAUST--
           {"beamPrecompression":1, "beamType":"|NORMAL", "beamLongBound":1, "beamShortBound":1},
           {"beamSpring":1501000,"beamDamp":200},
-          {"beamDeform":13800,"beamStrength":"FLT_MAX"},
+          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           //r
           {"deformLimitExpansion":""},
           ["ex1r","ex2r", {"isExhaust":"mainEngine", "deformLimitExpansion":1.1}],
@@ -102,7 +103,7 @@
           ["ex5l","ex5ll"],
 
           //r
-          {"beamDeform":3600,"beamStrength":"FLT_MAX"},
+          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           ["ex1r","ex3r"],
           ["ex1rr","ex3r"],
           ["ex2r","ex4r", {"isExhaust":"mainEngine", "deformLimitExpansion":1.1}],
@@ -146,7 +147,7 @@
           ["ex6ll", "ex9r"],
 
           //crossover
-          {"beamDeform":3600,"beamStrength":"FLT_MAX"},
+          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           //["ex5rr","ex5ll"],
           ["ex5r","ex5ll"],
           ["ex5l","ex5rr"],
@@ -161,7 +162,7 @@
 
           //flexbody node
           {"beamSpring":1501000,"beamDamp":100},
-          {"beamDeform":2500,"beamStrength":"FLT_MAX"},
+          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           //["ex1rr","ex9r"],
           //["ex1r","ex9r"],
           ["ex2rr","ex9r"],
@@ -177,7 +178,7 @@
 
           //attach
           {"beamSpring":1501000,"beamDamp":150},
-          {"beamDeform":25000,"beamStrength":75000},
+          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           //r
           {"breakGroup":"exhaust_a_R"},
           ["ex1r","exm1r", {"isExhaust":"mainEngine"}],
@@ -198,7 +199,7 @@
           ["ex1rr","f1r"],
           ["ex2r","f2l"],
 
-          {"beamDeform":3800,"beamStrength":32000},
+          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           {"breakGroup":"exhaust_b_R"},
           ["ex2r","f2r"],
           ["ex2r","f3r"],
@@ -206,7 +207,7 @@
           ["ex7r","f2r"],
           ["ex7r","f3r"],
 
-          {"beamDeform":3800,"beamStrength":32000},
+          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           {"breakGroup":"exhaust_c_R"},
           ["ex3r","f4r"],
           ["ex8r","f4r"],
@@ -221,7 +222,7 @@
           {"breakGroup":""},
 
           //attach
-          {"beamDeform":3800,"beamStrength":32000},
+          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           //l
           {"breakGroup":"exhaust_a_L"},
           ["ex8l","f4l"],
@@ -236,7 +237,7 @@
           //support beams
           {"beamPrecompression":1, "beamType":"|SUPPORT", "beamLongBound":4, "beamShortBound":0},
           {"beamSpring":1001000,"beamDamp":10},
-          {"beamDeform":20800,"beamStrength":151000},
+          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           ["ex5rr","r5"],
           ["ex5ll","r5"],
 
@@ -284,7 +285,7 @@
 },
 "n370z_exhaust_i6_petrol_race": {
     "information":{
-        "authors":"BeamNG",
+        "authors":"437",
         "name":"Dual Outlet Race Exhaust",
         "value":2100,
     },
@@ -352,10 +353,11 @@
     ],
     "beams": [
           ["id1:", "id2:"],
+          {"beamStrength":"FLT_MAX","beamDeform":1000000000000000},
           //--EXHAUST--
           {"beamPrecompression":1, "beamType":"|NORMAL", "beamLongBound":1, "beamShortBound":1},
           {"beamSpring":1501000,"beamDamp":200},
-          {"beamDeform":13800,"beamStrength":"FLT_MAX"},
+          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           //r
           {"deformLimitExpansion":""},
           ["ex1r","ex2r", {"isExhaust":"mainEngine", "deformLimitExpansion":1.1}],
@@ -385,7 +387,7 @@
           ["ex5l","ex5ll"],
 
           //r
-          {"beamDeform":3600,"beamStrength":"FLT_MAX"},
+          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           ["ex1r","ex3r"],
           ["ex1rr","ex3r"],
           ["ex2r","ex4r", {"isExhaust":"mainEngine", "deformLimitExpansion":1.1}],
@@ -429,7 +431,7 @@
           ["ex6ll", "ex9r"],
 
           //crossover
-          {"beamDeform":3600,"beamStrength":"FLT_MAX"},
+          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           //["ex5rr","ex5ll"],
           ["ex5r","ex5ll"],
           ["ex5l","ex5rr"],
@@ -444,7 +446,7 @@
 
           //flexbody node
           {"beamSpring":1501000,"beamDamp":100},
-          {"beamDeform":2500,"beamStrength":"FLT_MAX"},
+          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           //["ex1rr","ex9r"],
           //["ex1r","ex9r"],
           ["ex2rr","ex9r"],
@@ -460,7 +462,7 @@
 
           //attach
           {"beamSpring":1501000,"beamDamp":150},
-          {"beamDeform":25000,"beamStrength":75000},
+          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           //r
           {"breakGroup":"exhaust_a_R"},
           ["ex1r","exm1r", {"isExhaust":"mainEngine"}],
@@ -481,7 +483,7 @@
           ["ex1rr","f1r"],
           ["ex2r","f2l"],
 
-          {"beamDeform":3800,"beamStrength":32000},
+          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           {"breakGroup":"exhaust_b_R"},
           ["ex2r","f2r"],
           ["ex2r","f3r"],
@@ -489,7 +491,7 @@
           ["ex7r","f2r"],
           ["ex7r","f3r"],
 
-          {"beamDeform":3800,"beamStrength":32000},
+          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           {"breakGroup":"exhaust_c_R"},
           ["ex3r","f4r"],
           ["ex8r","f4r"],
@@ -504,7 +506,7 @@
           {"breakGroup":""},
 
           //attach
-          {"beamDeform":3800,"beamStrength":32000},
+          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           //l
           {"breakGroup":"exhaust_a_L"},
           ["ex8l","f4l"],
@@ -519,7 +521,7 @@
           //support beams
           {"beamPrecompression":1, "beamType":"|SUPPORT", "beamLongBound":4, "beamShortBound":0},
           {"beamSpring":1001000,"beamDamp":10},
-          {"beamDeform":20800,"beamStrength":151000},
+          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           ["ex5rr","r5"],
           ["ex5ll","r5"],
 
@@ -567,7 +569,7 @@
 },
 "n370z_exhaust_i6_petrol_sport": {
     "information":{
-        "authors":"BeamNG",
+        "authors":"437",
         "name":"Dual Outlet Sport Exhaust",
         "value":2100,
     },
@@ -635,10 +637,11 @@
     ],
     "beams": [
           ["id1:", "id2:"],
+          {"beamStrength":"FLT_MAX","beamDeform":1000000000000000},
           //--EXHAUST--
           {"beamPrecompression":1, "beamType":"|NORMAL", "beamLongBound":1, "beamShortBound":1},
           {"beamSpring":1501000,"beamDamp":200},
-          {"beamDeform":13800,"beamStrength":"FLT_MAX"},
+          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           //r
           {"deformLimitExpansion":""},
           ["ex1r","ex2r", {"isExhaust":"mainEngine", "deformLimitExpansion":1.1}],
@@ -668,7 +671,7 @@
           ["ex5l","ex5ll"],
 
           //r
-          {"beamDeform":3600,"beamStrength":"FLT_MAX"},
+          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           ["ex1r","ex3r"],
           ["ex1rr","ex3r"],
           ["ex2r","ex4r", {"isExhaust":"mainEngine", "deformLimitExpansion":1.1}],
@@ -712,7 +715,7 @@
           ["ex6ll", "ex9r"],
 
           //crossover
-          {"beamDeform":3600,"beamStrength":"FLT_MAX"},
+          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           //["ex5rr","ex5ll"],
           ["ex5r","ex5ll"],
           ["ex5l","ex5rr"],
@@ -727,7 +730,7 @@
 
           //flexbody node
           {"beamSpring":1501000,"beamDamp":100},
-          {"beamDeform":2500,"beamStrength":"FLT_MAX"},
+          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           //["ex1rr","ex9r"],
           //["ex1r","ex9r"],
           ["ex2rr","ex9r"],
@@ -743,7 +746,7 @@
 
           //attach
           {"beamSpring":1501000,"beamDamp":150},
-          {"beamDeform":25000,"beamStrength":75000},
+          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           //r
           {"breakGroup":"exhaust_a_R"},
           ["ex1r","exm1r", {"isExhaust":"mainEngine"}],
@@ -764,7 +767,7 @@
           ["ex1rr","f1r"],
           ["ex2r","f2l"],
 
-          {"beamDeform":3800,"beamStrength":32000},
+          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           {"breakGroup":"exhaust_b_R"},
           ["ex2r","f2r"],
           ["ex2r","f3r"],
@@ -772,7 +775,7 @@
           ["ex7r","f2r"],
           ["ex7r","f3r"],
 
-          {"beamDeform":3800,"beamStrength":32000},
+          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           {"breakGroup":"exhaust_c_R"},
           ["ex3r","f4r"],
           ["ex8r","f4r"],
@@ -787,7 +790,7 @@
           {"breakGroup":""},
 
           //attach
-          {"beamDeform":3800,"beamStrength":32000},
+          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           //l
           {"breakGroup":"exhaust_a_L"},
           ["ex8l","f4l"],
@@ -802,7 +805,7 @@
           //support beams
           {"beamPrecompression":1, "beamType":"|SUPPORT", "beamLongBound":4, "beamShortBound":0},
           {"beamSpring":1001000,"beamDamp":10},
-          {"beamDeform":20800,"beamStrength":151000},
+          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           ["ex5rr","r5"],
           ["ex5ll","r5"],
 
@@ -850,7 +853,7 @@
 },
 "n370z_exhaust_i6_petrol_titanium": {
     "information":{
-        "authors":"BeamNG",
+        "authors":"437",
         "name":"Dual Outlet Tomei Exhaust",
         "value":2100,
     },
@@ -918,10 +921,11 @@
     ],
     "beams": [
           ["id1:", "id2:"],
+          {"beamStrength":"FLT_MAX","beamDeform":1000000000000000},
           //--EXHAUST--
           {"beamPrecompression":1, "beamType":"|NORMAL", "beamLongBound":1, "beamShortBound":1},
           {"beamSpring":1501000,"beamDamp":200},
-          {"beamDeform":13800,"beamStrength":"FLT_MAX"},
+          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           //r
           {"deformLimitExpansion":""},
           ["ex1r","ex2r", {"isExhaust":"mainEngine", "deformLimitExpansion":1.1}],
@@ -951,7 +955,7 @@
           ["ex5l","ex5ll"],
 
           //r
-          {"beamDeform":3600,"beamStrength":"FLT_MAX"},
+          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           ["ex1r","ex3r"],
           ["ex1rr","ex3r"],
           ["ex2r","ex4r", {"isExhaust":"mainEngine", "deformLimitExpansion":1.1}],
@@ -995,7 +999,7 @@
           ["ex6ll", "ex9r"],
 
           //crossover
-          {"beamDeform":3600,"beamStrength":"FLT_MAX"},
+          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           //["ex5rr","ex5ll"],
           ["ex5r","ex5ll"],
           ["ex5l","ex5rr"],
@@ -1010,7 +1014,7 @@
 
           //flexbody node
           {"beamSpring":1501000,"beamDamp":100},
-          {"beamDeform":2500,"beamStrength":"FLT_MAX"},
+          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           //["ex1rr","ex9r"],
           //["ex1r","ex9r"],
           ["ex2rr","ex9r"],
@@ -1026,7 +1030,7 @@
 
           //attach
           {"beamSpring":1501000,"beamDamp":150},
-          {"beamDeform":25000,"beamStrength":75000},
+          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           //r
           {"breakGroup":"exhaust_a_R"},
           ["ex1r","exm1r", {"isExhaust":"mainEngine"}],
@@ -1047,7 +1051,7 @@
           ["ex1rr","f1r"],
           ["ex2r","f2l"],
 
-          {"beamDeform":3800,"beamStrength":32000},
+          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           {"breakGroup":"exhaust_b_R"},
           ["ex2r","f2r"],
           ["ex2r","f3r"],
@@ -1055,7 +1059,7 @@
           ["ex7r","f2r"],
           ["ex7r","f3r"],
 
-          {"beamDeform":3800,"beamStrength":32000},
+          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           {"breakGroup":"exhaust_c_R"},
           ["ex3r","f4r"],
           ["ex8r","f4r"],
@@ -1070,7 +1074,7 @@
           {"breakGroup":""},
 
           //attach
-          {"beamDeform":3800,"beamStrength":32000},
+          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           //l
           {"breakGroup":"exhaust_a_L"},
           ["ex8l","f4l"],
@@ -1085,7 +1089,7 @@
           //support beams
           {"beamPrecompression":1, "beamType":"|SUPPORT", "beamLongBound":4, "beamShortBound":0},
           {"beamSpring":1001000,"beamDamp":10},
-          {"beamDeform":20800,"beamStrength":151000},
+          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           ["ex5rr","r5"],
           ["ex5ll","r5"],
 
@@ -1133,7 +1137,7 @@
 },
 "n370z_exhaust_fartcan": {
     "information":{
-        "authors":"BeamNG",
+        "authors":"437",
         "name":"Single Race Exhaust",
         "value":1600,
     },
@@ -1186,8 +1190,9 @@
 
     "beams": [
         ["id1:", "id2:"],
+        {"beamStrength":"FLT_MAX","beamDeform":1000000000000000},
         {"beamSpring":501000,"beamDamp":200},
-        {"beamDeform":8000,"beamStrength":"FLT_MAX"},
+        {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
         {"beamPrecompression":1, "beamType":"|NORMAL", "beamLongBound":1, "beamShortBound":1},
         //main shape
         {"deformLimitExpansion":""},
@@ -1199,7 +1204,7 @@
         ["exh10","exh7", {"isExhaust":"mainEngine", "deformLimitExpansion":1.1}],
 
         //lengthwise rigids
-        {"beamDeform":6000,"beamStrength":"FLT_MAX"},
+        {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
         ["exh10","exh9"],
         ["exh3","exh1"],
         ["exh7","exh6"],
@@ -1217,7 +1222,7 @@
         ["exh8", "exh5"],
 
         //rigidifiers
-        {"beamDeform":2000,"beamStrength":"FLT_MAX"},
+        {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
         ["exh2","exh1"],
         ["exh2","exh3"],
         ["exh6","exh2"],
@@ -1244,7 +1249,7 @@
         //front
         {"breakGroup":"exhaust_a"},
         {"beamSpring":1001000,"beamDamp":100},
-        {"beamDeform":12000,"beamStrength":30000},
+        {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
         ["exh0","e2l"],
         ["exh0","exm1r", {"isExhaust":"mainEngine", "deformLimitExpansion":1.1}],
         ["exh0","e3l"],
@@ -1258,7 +1263,7 @@
         ["exh1","tra1", {"optional":true}],
 
         {"beamSpring":60000,"beamDamp":100},
-        {"beamDeform":2500,"beamStrength":11000},
+        {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
         ["exh1", "e1r"],
         ["e1r", "exh0"],
         ["e1r", "exh2"],
@@ -1278,7 +1283,7 @@
         ["exh6","f9l"],
 
         //rear
-        {"beamDeform":2800,"beamStrength":13000},
+        {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
         {"breakGroup":"exhaust_c"},
         ["exh7","r2ll"],
         ["exh7","r3ll"],
@@ -1299,7 +1304,7 @@
         //support beams
         {"beamPrecompression":1, "beamType":"|SUPPORT", "beamLongBound":4, "beamShortBound":0},
         {"beamSpring":501000,"beamDamp":50},
-        {"beamDeform":20000,"beamStrength":75000},
+        {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
         {"beamPrecompression":0.85},
         ["exh7","r2"],
         ["exh8","r3"],

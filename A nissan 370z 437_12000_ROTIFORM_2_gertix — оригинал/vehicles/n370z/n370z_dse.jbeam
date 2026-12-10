@@ -1,7 +1,7 @@
 {
     "n370z_DSE": {
         "information":{
-            "authors":"Diamondback",
+            "authors":"437",
             "name":"Driving & Safety Electronics",
             "value":250,
         },
@@ -37,7 +37,7 @@
     },
     "n370z_DSE_race": {
         "information":{
-            "authors":"Diamondback",
+            "authors":"437",
             "name":"Race Electronics",
             "value":250,
         },

@@ -1,7 +1,7 @@
 {
 "n370z_shifter_M": {
     "information":{
-        "authors":"BeamNG",
+        "authors":"437",
         "name":"Manual Shifter",
         "value":250,
     },
@@ -17,7 +17,7 @@
 },
 "n370z_shifter_bd": {
     "information":{
-        "authors":"BeamNG",
+        "authors":"437",
         "name":"Manual Shifter + Razor",
         "value":250,
     },
@@ -33,7 +33,7 @@
 },
 "n370z_shifter_A": {
     "information":{
-        "authors":"BeamNG",
+        "authors":"437",
         "name":"Automatic Shifter",
         "value":250,
     },
@@ -45,7 +45,7 @@
 },
 "n370z_seat_FL": {
     "information":{
-        "authors":"BeamNG",
+        "authors":"437",
         "name":"Driver Seat",
         "value":1250,
     },
@@ -76,10 +76,11 @@
     ],
     "beams":[
         ["id1:", "id2:"],
+        {"beamStrength":"FLT_MAX","beamDeform":1000000000000000},
         {"beamPrecompression":1, "beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
         //main shape
         {"beamSpring":2501000,"beamDamp":300},
-        {"beamDeform":10000,"beamStrength":"FLT_MAX"},
+        {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
         {"deformLimitExpansion":1.1},
         ["sf1l", "sf1ll"],
         ["sf2l", "sf2ll"],
@@ -89,14 +90,14 @@
         ["sf1ll", "sf2ll"],
         ["sf2ll", "sf3ll"],
         //crossing
-        {"beamDeform":7000,"beamStrength":"FLT_MAX"},
+        {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
         {"deformLimitExpansion":""},
         ["sf1ll", "sf2l"],
         ["sf2ll", "sf1l"],
         ["sf2l", "sf3ll"],
         ["sf3l", "sf2ll"],
         //corners
-        {"beamDeform":3000},
+        {"beamDeform":1000000000000000},
         ["sf3l", "sf1l"],
         ["sf3ll", "sf1ll"],
 
@@ -107,7 +108,7 @@
 
         //attach
         {"beamSpring":282000,"beamDamp":37.6},
-        {"beamDeform":6000,"beamStrength":"FLT_MAX"},
+        {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
         ["sf2l", "f3l"],
         ["sf2l", "f2l"],
         ["sf2l", "f3r"],
@@ -125,7 +126,7 @@
         {"beamType":"|SUPPORT", "beamLongBound":5},
         {"beamSpring":470000,"beamDamp":141},
         {"beamPrecompression":0.9},
-        {"beamDeform":6000,"beamStrength":"FLT_MAX"},
+        {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
         {"optional":true},
         ["sf3l", "int7"],
         ["sf3l", "p7l"],
@@ -160,7 +161,7 @@
 },
 "n370z_seat_FR": {
     "information":{
-        "authors":"BeamNG",
+        "authors":"437",
         "name":"Passenger Seat",
         "value":900,
     },
@@ -191,10 +192,11 @@
     ],
     "beams":[
         ["id1:", "id2:"],
+        {"beamStrength":"FLT_MAX","beamDeform":1000000000000000},
         {"beamPrecompression":1, "beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
         //main shape
         {"beamSpring":2501000,"beamDamp":300},
-        {"beamDeform":10000,"beamStrength":"FLT_MAX"},
+        {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
         {"deformLimitExpansion":1.1},
         ["sf1r", "sf1rr"],
         ["sf2r", "sf2rr"],
@@ -204,14 +206,14 @@
         ["sf1rr", "sf2rr"],
         ["sf2rr", "sf3rr"],
         //crossing
-        {"beamDeform":7000,"beamStrength":"FLT_MAX"},
+        {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
         {"deformLimitExpansion":""},
         ["sf1rr", "sf2r"],
         ["sf2rr", "sf1r"],
         ["sf2r", "sf3rr"],
         ["sf3r", "sf2rr"],
         //corners
-        {"beamDeform":3000},
+        {"beamDeform":1000000000000000},
         ["sf3r", "sf1r"],
         ["sf3rr", "sf1rr"],
 
@@ -222,7 +224,7 @@
 
         //attach
         {"beamSpring":282000,"beamDamp":37.6},
-        {"beamDeform":6000,"beamStrength":"FLT_MAX"},
+        {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
         ["sf2r", "f3l"],
         ["sf2r", "f2l"],
         ["sf2r", "f3r"],
@@ -240,7 +242,7 @@
         {"beamType":"|SUPPORT", "beamLongBound":5},
         {"beamSpring":470000,"beamDamp":141},
         {"beamPrecompression":0.9},
-        {"beamDeform":6000,"beamStrength":"FLT_MAX"},
+        {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
         {"optional":true},
         ["sf3r", "int7"],
         ["sf3r", "p7r"],
@@ -274,7 +276,7 @@
 },
 "n370z_seat_FL_nismo": {
     "information":{
-        "authors":"BeamNG",
+        "authors":"437",
         "name":"Nismo Driver Seat",
         "value":1250,
     },
@@ -305,10 +307,11 @@
     ],
     "beams":[
         ["id1:", "id2:"],
+        {"beamStrength":"FLT_MAX","beamDeform":1000000000000000},
         {"beamPrecompression":1, "beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
         //main shape
         {"beamSpring":2501000,"beamDamp":300},
-        {"beamDeform":10000,"beamStrength":"FLT_MAX"},
+        {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
         {"deformLimitExpansion":1.1},
         ["sf1l", "sf1ll"],
         ["sf2l", "sf2ll"],
@@ -318,14 +321,14 @@
         ["sf1ll", "sf2ll"],
         ["sf2ll", "sf3ll"],
         //crossing
-        {"beamDeform":7000,"beamStrength":"FLT_MAX"},
+        {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
         {"deformLimitExpansion":""},
         ["sf1ll", "sf2l"],
         ["sf2ll", "sf1l"],
         ["sf2l", "sf3ll"],
         ["sf3l", "sf2ll"],
         //corners
-        {"beamDeform":3000},
+        {"beamDeform":1000000000000000},
         ["sf3l", "sf1l"],
         ["sf3ll", "sf1ll"],
 
@@ -336,7 +339,7 @@
 
         //attach
         {"beamSpring":282000,"beamDamp":37.6},
-        {"beamDeform":6000,"beamStrength":"FLT_MAX"},
+        {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
         ["sf2l", "f3l"],
         ["sf2l", "f2l"],
         ["sf2l", "f3r"],
@@ -354,7 +357,7 @@
         {"beamType":"|SUPPORT", "beamLongBound":5},
         {"beamSpring":470000,"beamDamp":141},
         {"beamPrecompression":0.9},
-        {"beamDeform":6000,"beamStrength":"FLT_MAX"},
+        {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
         {"optional":true},
         ["sf3l", "int7"],
         ["sf3l", "p7l"],
@@ -389,7 +392,7 @@
 },
 "n370z_seat_FR_nismo": {
     "information":{
-        "authors":"BeamNG",
+        "authors":"437",
         "name":"Nismo Passenger Seat",
         "value":900,
     },
@@ -420,10 +423,11 @@
     ],
     "beams":[
         ["id1:", "id2:"],
+        {"beamStrength":"FLT_MAX","beamDeform":1000000000000000},
         {"beamPrecompression":1, "beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
         //main shape
         {"beamSpring":2501000,"beamDamp":300},
-        {"beamDeform":10000,"beamStrength":"FLT_MAX"},
+        {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
         {"deformLimitExpansion":1.1},
         ["sf1r", "sf1rr"],
         ["sf2r", "sf2rr"],
@@ -433,14 +437,14 @@
         ["sf1rr", "sf2rr"],
         ["sf2rr", "sf3rr"],
         //crossing
-        {"beamDeform":7000,"beamStrength":"FLT_MAX"},
+        {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
         {"deformLimitExpansion":""},
         ["sf1rr", "sf2r"],
         ["sf2rr", "sf1r"],
         ["sf2r", "sf3rr"],
         ["sf3r", "sf2rr"],
         //corners
-        {"beamDeform":3000},
+        {"beamDeform":1000000000000000},
         ["sf3r", "sf1r"],
         ["sf3rr", "sf1rr"],
 
@@ -451,7 +455,7 @@
 
         //attach
         {"beamSpring":282000,"beamDamp":37.6},
-        {"beamDeform":6000,"beamStrength":"FLT_MAX"},
+        {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
         ["sf2r", "f3l"],
         ["sf2r", "f2l"],
         ["sf2r", "f3r"],
@@ -469,7 +473,7 @@
         {"beamType":"|SUPPORT", "beamLongBound":5},
         {"beamSpring":470000,"beamDamp":141},
         {"beamPrecompression":0.9},
-        {"beamDeform":6000,"beamStrength":"FLT_MAX"},
+        {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
         {"optional":true},
         ["sf3r", "int7"],
         ["sf3r", "p7r"],
@@ -503,7 +507,7 @@
 },
 "n370z_race_seat_FL": {
     "information":{
-        "authors":"BeamNG",
+        "authors":"437",
         "name":"Race Driver Seat",
         "value":1100,
     },
@@ -533,10 +537,11 @@
     ],
     "beams":[
         ["id1:", "id2:"],
+        {"beamStrength":"FLT_MAX","beamDeform":1000000000000000},
         {"beamPrecompression":1, "beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
         //main shape
         {"beamSpring":2501000,"beamDamp":300},
-        {"beamDeform":10000,"beamStrength":"FLT_MAX"},
+        {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
         {"deformLimitExpansion":1.1},
         ["sf1l", "sf1ll"],
         ["sf2l", "sf2ll"],
@@ -546,14 +551,14 @@
         ["sf1ll", "sf2ll"],
         ["sf2ll", "sf3ll"],
         //crossing
-        {"beamDeform":7000,"beamStrength":"FLT_MAX"},
+        {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
         {"deformLimitExpansion":""},
         ["sf1ll", "sf2l"],
         ["sf2ll", "sf1l"],
         ["sf2l", "sf3ll"],
         ["sf3l", "sf2ll"],
         //corners
-        {"beamDeform":9000},
+        {"beamDeform":1000000000000000},
         ["sf3l", "sf1l", {"deformLimitExpansion":1.1}],
         ["sf3ll", "sf1ll", {"deformLimitExpansion":1.1}],
 
@@ -564,7 +569,7 @@
 
         //attach
         {"beamSpring":282000,"beamDamp":37.6},
-        {"beamDeform":6000,"beamStrength":"FLT_MAX"},
+        {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
         ["sf2l", "f3l"],
         ["sf2l", "f2l"],
         ["sf2l", "f3r"],
@@ -582,7 +587,7 @@
         {"beamType":"|SUPPORT", "beamLongBound":5},
         {"beamSpring":470000,"beamDamp":141},
         {"beamPrecompression":0.9},
-        {"beamDeform":6000,"beamStrength":"FLT_MAX"},
+        {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
         {"optional":true},
         ["sf3l", "int7"],
         ["sf3l", "p7l"],
@@ -619,7 +624,7 @@
 },
 "n370z_race_seat_FR": {
     "information":{
-        "authors":"BeamNG",
+        "authors":"437",
         "name":"Race Passenger Seat",
         "value":1100,
     },
@@ -649,10 +654,11 @@
     ],
     "beams":[
         ["id1:", "id2:"],
+        {"beamStrength":"FLT_MAX","beamDeform":1000000000000000},
         {"beamPrecompression":1, "beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
         //main shape
         {"beamSpring":2501000,"beamDamp":300},
-        {"beamDeform":10000,"beamStrength":"FLT_MAX"},
+        {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
         {"deformLimitExpansion":1.1},
         ["sf1r", "sf1rr"],
         ["sf2r", "sf2rr"],
@@ -662,14 +668,14 @@
         ["sf1rr", "sf2rr"],
         ["sf2rr", "sf3rr"],
         //crossing
-        {"beamDeform":7000,"beamStrength":"FLT_MAX"},
+        {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
         {"deformLimitExpansion":""},
         ["sf1rr", "sf2r"],
         ["sf2rr", "sf1r"],
         ["sf2r", "sf3rr"],
         ["sf3r", "sf2rr"],
         //corners
-        {"beamDeform":9000},
+        {"beamDeform":1000000000000000},
         ["sf3r", "sf1r", {"deformLimitExpansion":1.1}],
         ["sf3rr", "sf1rr", {"deformLimitExpansion":1.1}],
 
@@ -680,7 +686,7 @@
 
         //attach
         {"beamSpring":282000,"beamDamp":37.6},
-        {"beamDeform":6000,"beamStrength":"FLT_MAX"},
+        {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
         ["sf2r", "f3l"],
         ["sf2r", "f2l"],
         ["sf2r", "f3r"],
@@ -698,7 +704,7 @@
         {"beamType":"|SUPPORT", "beamLongBound":5},
         {"beamSpring":470000,"beamDamp":141},
         {"beamPrecompression":0.9},
-        {"beamDeform":6000,"beamStrength":"FLT_MAX"},
+        {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
         {"optional":true},
         ["sf3r", "int7"],
         ["sf3r", "p7r"],

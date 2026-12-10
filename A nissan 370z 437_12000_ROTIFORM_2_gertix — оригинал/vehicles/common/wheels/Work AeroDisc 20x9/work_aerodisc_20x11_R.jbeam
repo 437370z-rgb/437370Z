@@ -1,7 +1,7 @@
 {
 "work_aerodisc_20x11_R": {
     "information":{
-        "authors":"Moosbach",
+        "authors":"437",
         "name":"M 20x11 Work AeroDisc Rear",
         "value":1150,
     },
@@ -39,9 +39,10 @@
     ],
     "beams": [
         ["id1:", "id2:"],
+        {"beamStrength":"FLT_MAX","beamDeform":1000000000000000},
         {"beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
         {"breakGroup":""},
-        {"beamDeform":78500,"beamStrength":434000},
+        {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
         {"beamSpring":3501000,"beamDamp":50},
         //rear wheel
         ["rw1r","rw1rr"],

@@ -1,13 +1,14 @@
 {
 "n370z_enginemounts": {
     "information":{
-        "authors":"BeamNG",
+        "authors":"437",
         "name":"Stock Engine Mounts",
         "value":50,
     },
     "slotType" : "n370z_enginemounts",
     "beams": [
           ["id1:", "id2:"],
+          {"beamStrength":"FLT_MAX","beamDeform":1000000000000000},
 
           //engine soft mount
           {"optional":true},
@@ -15,7 +16,7 @@
           {"beamPrecompression":1, "beamType":"|BOUNDED", "beamLongBound":0, "beamShortBound":0},
           {"beamSpring":51000,"beamDamp":1000},
           {"beamLimitSpring":1001000,"beamLimitDamp":500},
-          {"beamDeform":20000,"beamStrength":90000},
+          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           {"dampCutoffHz":500},
           {"boundZone":0.02},
 
@@ -35,7 +36,7 @@
 
           {"beamSpring":151000,"beamDamp":1000},
           {"beamLimitSpring":1001000,"beamLimitDamp":500},
-          {"beamDeform":10000,"beamStrength":90000},
+          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           {"boundZone":0.03},
           {"breakGroup":"transmissionmount"},
           ["tra1", "f7r"],
@@ -51,7 +52,7 @@
 
           //damper
           {"beamPrecompression":1, "beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
-          {"beamDeform":15000,"beamStrength":60000},
+          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           {"beamSpring":51000,"beamDamp":1000},
           ["e3l", "f12rr"],
           ["e4l", "f12rr"],
@@ -63,13 +64,14 @@
 },
 "n370z_enginemounts_heavy": {
     "information":{
-        "authors":"BeamNG",
+        "authors":"437",
         "name":"After Market Engine Mounts",
         "value":220,
     },
     "slotType" : "n370z_enginemounts",
     "beams": [
           ["id1:", "id2:"],
+          {"beamStrength":"FLT_MAX","beamDeform":1000000000000000},
 
           //engine soft mount
           {"optional":true},
@@ -77,7 +79,7 @@
           {"beamPrecompression":1, "beamType":"|BOUNDED", "beamLongBound":0, "beamShortBound":0},
           {"beamSpring":301000,"beamDamp":1000},
           {"beamLimitSpring":1001000,"beamLimitDamp":500},
-          {"beamDeform":30000,"beamStrength":110000},
+          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           {"dampCutoffHz":500},
           {"boundZone":0.01},
 
@@ -97,7 +99,7 @@
 
           {"beamSpring":251000,"beamDamp":1000},
           {"beamLimitSpring":1001000,"beamLimitDamp":500},
-          {"beamDeform":20000,"beamStrength":110000},
+          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           {"boundZone":0.02},
           {"breakGroup":"transmissionmount"},
           ["tra1", "f7r"],
@@ -113,7 +115,7 @@
 
           //damper
           {"beamPrecompression":1, "beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
-          {"beamDeform":15000,"beamStrength":60000},
+          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           {"beamSpring":51000,"beamDamp":1000},
           ["e3l", "f12rr"],
           ["e4l", "f12rr"],
@@ -125,20 +127,21 @@
 },
 "n370z_enginemounts_ultra": {
     "information":{
-        "authors":"BeamNG",
+        "authors":"437",
         "name":"Built Engine Mounts",
         "value":500,
     },
     "slotType" : "n370z_enginemounts",
     "beams": [
           ["id1:", "id2:"],
+          {"beamStrength":"FLT_MAX","beamDeform":1000000000000000},
 
           //engine solid mounts
           {"optional":true},
           {"deformLimitExpansion":""},
           {"beamPrecompression":1, "beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
           {"beamSpring":4001000,"beamDamp":200},
-          {"beamDeform":50000,"beamStrength":150000},
+          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           {"dampCutoffHz":500},
           {"breakGroup":"enginemount_R"},
           ["em1r", "fx5r"],
@@ -155,7 +158,7 @@
           ["em1l", "fx6r"],
 
           {"beamSpring":4001000,"beamDamp":200},
-          {"beamDeform":50000,"beamStrength":150000},
+          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           {"breakGroup":"transmissionmount"},
           ["tra1", "f7r"],
           ["tra1", "f7l"],
@@ -170,7 +173,7 @@
 
           //damper
           {"beamPrecompression":1, "beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
-          {"beamDeform":15000,"beamStrength":60000},
+          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           {"beamSpring":51000,"beamDamp":1000},
           ["e3l", "f12rr"],
           ["e4l", "f12rr"],

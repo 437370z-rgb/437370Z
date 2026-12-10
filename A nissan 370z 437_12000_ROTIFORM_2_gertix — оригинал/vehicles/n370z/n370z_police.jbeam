@@ -1,7 +1,7 @@
 {
 "n370z_lightbar_eu": {
     "information":{
-        "authors":"BeamNG",
+        "authors":"437",
         "name":"EU Light Bar",
         "value":1400,
     },
@@ -109,9 +109,10 @@
 
     "beams": [
           ["id1:", "id2:"],
+          {"beamStrength":"FLT_MAX","beamDeform":1000000000000000},
           {"beamPrecompression":1, "beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
           {"beamSpring":601000,"beamDamp":60},
-          {"beamDeform":20000,"beamStrength":"FLT_MAX"},
+          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           //Main shape
           ["n370z_lightbar_1","n370z_lightbar_2"],
           ["n370z_lightbar_2","n370z_lightbar_3"],
@@ -176,7 +177,7 @@
 
           //To body
           {"beamSpring":301000,"beamDamp":60},
-          {"beamDeform":4000,"beamStrength":8000},
+          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           {"breakGroup":"lightbar_breakl"},
 		  {"deformGroup":"lightbar_break"},
           //["n370z_lightbar_4","rf3"],
@@ -275,7 +276,7 @@
 },
 "n370z_lightbar": {
     "information":{
-        "authors":"BeamNG",
+        "authors":"437",
         "name":"Light Bar With LED Sign",
         "value":1800,
     },
@@ -459,9 +460,10 @@
     ],
     "beams": [
           ["id1:", "id2:"],
+          {"beamStrength":"FLT_MAX","beamDeform":1000000000000000},
           {"beamPrecompression":1, "beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
           {"beamSpring":701000,"beamDamp":60},
-          {"beamDeform":30000,"beamStrength":"FLT_MAX"},
+          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           //Main shape
           ["n370z_lightbar_1","n370z_lightbar_2"],
           ["n370z_lightbar_2","n370z_lightbar_3"],
@@ -525,7 +527,7 @@
           ["n370z_lightbar_2","n370z_lightbar_3r"],
 
           {"beamSpring":301000,"beamDamp":60},
-          {"beamDeform":5000,"beamStrength":12000},
+          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           //To body
           {"breakGroup":"lightbar_breakl"},
           ["n370z_lightbar_2l","rf2l"],
@@ -587,7 +589,7 @@
 },
 "n370z_lightbar_b": {
     "information":{
-        "authors":"BeamNG",
+        "authors":"437",
         "name":"Light Bar",
         "value":1500,
     },
@@ -730,9 +732,10 @@
     ],
     "beams": [
           ["id1:", "id2:"],
+          {"beamStrength":"FLT_MAX","beamDeform":1000000000000000},
           {"beamPrecompression":1, "beamType":"|NORMAL", "beamLongBound":1.0, "beamShortBound":1.0},
           {"beamSpring":701000,"beamDamp":60},
-          {"beamDeform":30000,"beamStrength":"FLT_MAX"},
+          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           //Main shape
           ["n370z_lightbar_1","n370z_lightbar_2"],
           ["n370z_lightbar_2","n370z_lightbar_3"],
@@ -796,7 +799,7 @@
           ["n370z_lightbar_2","n370z_lightbar_3r"],
 
           {"beamSpring":301000,"beamDamp":60},
-          {"beamDeform":5000,"beamStrength":12000},
+          {"beamDeform":1000000000000000,"beamStrength":"FLT_MAX"},
           //To body
           {"breakGroup":"lightbar_breakl"},
           ["n370z_lightbar_2l","rf2l"],

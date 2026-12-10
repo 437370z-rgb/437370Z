@@ -1,7 +1,7 @@
 {
 "n370z": {
     "information":{
-        "authors":"BeamNG",
+        "authors":"437",
         "name":"Nissan 370z-Series",
     },
     "slotType" : "main",
@@ -108,7 +108,7 @@
 },
 "n370z_skin_interior": {
     "information":{
-        "authors":"BeamNG",
+        "authors":"437",
         "name":"Black Interior",
         "value":1200,
     },
@@ -117,7 +117,7 @@
 },
 "n370z_gauges": {
     "information":{
-        "authors":"BeamNG",
+        "authors":"437",
         "name":"Gauges",
         "value":1200,
     },
@@ -134,7 +134,7 @@
 },
 "n370z_gauges_nismo": {
     "information":{
-        "authors":"BeamNG",
+        "authors":"437",
         "name":"Nismo Gauges",
         "value":1200,
     },
@@ -151,7 +151,7 @@
 },
 "n370z_skin_heritage": {
     "information":{
-        "authors":"BeamNG",
+        "authors":"437",
         "name":"Heritage Edition Graphics",
         "value":3600,
     },
